@@ -14,7 +14,8 @@ Elevation: product-wide / end-to-end feature / bounded experience within a featu
 Product / feature / named experience and in/out scope:
 Entry/exit and surrounding dependencies, where relevant:
 Product/feature foundations, decisions and resume sources / revisions:
-Specification source / revision / relevant sections, at any elevation:
+Design spec: design-spec.md, revision and status:
+Earlier specification, if someone brought one: source / revision / relevant sections:
 Missing context and agreed clarification or provisional-exploration path:
 Inherited approved choices / proposals / conflicts and owner resolutions:
 
@@ -22,6 +23,7 @@ Inherited approved choices / proposals / conflicts and owner resolutions:
 Questions asked: 0 of at most 6
 Answered dimensions and transcript/message references:
 Remaining assumptions:
+Searches to run and where:
 
 ## Stable names
 Option One:

@@ -36,9 +36,10 @@ Do **not** run merely because someone asks for a critique, exploration, prototyp
 
 1. Feature name, approved version, and whether approval is explicit or inferred.
 2. Final design source artifact(s): actual prototype file, design file/export, or screenshots. Distinguish **final-version renders** from **inspiration references**.
-3. Known product/design decisions, rejected directions, intended task/outcome, and existing app constraints.
-4. Target repository and technology, **if known**. Otherwise leave them open for the receiving engineer.
-5. Any data/integration caveats that would otherwise lead to misleading behavior.
+3. The feature's `direction/design-spec.md`, if there is one: who it's for, the key moments, what each screen needs, what's out of scope and what's still open. If its status doesn't say it matches the final design, compare the two and ask about what differs, one question at a time.
+4. Known product/design decisions, rejected directions, intended task/outcome, and existing app constraints.
+5. Target repository and technology, **if known**. Otherwise leave them open for the receiving engineer.
+6. Any data/integration caveats that would otherwise lead to misleading behavior.
 
 If a referenced artifact cannot be accessed, do not invent or reproduce it from memory as if it were original. Mark missing, preserve known intent, and state the exact recovery action.
 

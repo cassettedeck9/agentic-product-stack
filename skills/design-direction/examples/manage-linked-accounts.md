@@ -13,10 +13,10 @@ Claude: "Tell me about what the customer should be able to understand or accompl
 A long answer may mention monitoring, stale data, recovery, adding an institution and not
 wanting balances here. Claude extracts those details, preserves nuance, and asks only the
 next unanswered open question. It does not display four options or ask for a Figma export.
-After no more than six questions, it proposes a compact brief with the searches it would run, and asks once:
+After no more than six questions, it writes a one-page design spec, shows it in a few lines with the searches it would run, and asks once:
 "Shall I go ahead and draw five?"
 
-Illustrative brief: existing customers need to see their linked accounts, understand connection
+Illustrative design spec, in short: existing customers need to see their linked accounts, understand connection
 health, resolve issues, and find management controls. Linking another institution is accessible.
 Essential: institutions/accounts, status scope, next action and management discoverability.
 Secondary: access explanations and removal consequences. Excluded: account balances, spending
@@ -28,7 +28,7 @@ Account-versus-institution action semantics remain a technical assumption to con
 Investigate object relationships, recovery scope and disclosure. Keep seven lenses in the
 background; no forced seven-report output. Propose direct bank-connection management,
 adjacent connected-app management and analogous device-health management searches.
-The yes to the brief named these searches, so there's no second pause. Inspect actual available Mobbin tools and images. Record
+The yes to the design spec named these searches, so there's no second pause. Inspect actual available Mobbin tools and images. Record
 source limitations. Without access, explicitly ask to use a heuristic-only exercise; do not
 pretend the sample concepts came from Mobbin.
 

@@ -27,17 +27,18 @@ forcing the designer to inspect a giant menu. Privacy/security copy must match c
 behavior. Removing a connection, hiding an account, deleting data and canceling a payment are
 not interchangeable concepts; confirm their real semantics with implementation owners.
 
-## Reconcile the specification before ticketing
+## One build spec, written after the design
 
-If the session started from a spec, reread its current version and relevant comments before
-amending it, preserving concurrent changes. After the accepted RETURN review, update it with
-agreed interaction/state decisions and exact final Figma frame links. Retain nonvisual goals,
-data rules, authorization constraints, exclusions and acceptance checks. Resolve requirement
+The build spec starts from two things that agree: `design-spec.md`, brought in step with the final
+frame, and the frame itself. Check that the design spec's status says it matches the final design.
+If someone brought an earlier specification, reread its current version and comments, keep its
+nonvisual goals, data rules, authorization constraints, exclusions and acceptance checks, and list
+what the design changed. Don't keep two versions. Resolve requirement
 conflicts explicitly with the owner; do not treat Figma edits as automatic approval to change
 product scope. Record which requirements changed, and keep unresolved blockers visible.
 
-Use the reconciled spec as the input to implementation planning or To Tickets, following the
-configured tracker conventions. Do not duplicate conflicting build plans across artifacts.
+Give whoever writes the build spec the design spec, the final frame, `decisions.md` and that list,
+then follow the configured tracker conventions. Do not duplicate conflicting build plans across artifacts.
 Codex may prepare the spec and Claude Code may ticket/build from it without repeating intake.
 Publishing follows the user's existing authorization; if blocked, supply an unsaved amendment
 and state what remains unsaved. Handoff/spec approval still does not itself authorize app edits.

@@ -123,7 +123,7 @@ People shouldn't have to carry a decision or a correction to another chat. If yo
 
 - **They decide something.** Record it in `decisions.md` in the same turn, if it would still be true after the screen was redrawn.
 - **Another file is now wrong,** because of a decision or something you found. Show one short list, with each file and the line that's out of date, and ask once, "Shall I fix these?" If they already said to fix it, that's the yes, so do it.
-- **With a yes, fix every place that says it,** not only the first one you noticed. That includes the foundations, the roadmap, the story and a draft spec. Change only those lines, and keep the file's own labels. Then open each file again to check, and say what you changed.
+- **With a yes, fix every place that says it,** not only the first one you noticed. That includes the foundations, the roadmap, the story and the design spec. Change only those lines, and keep the file's own labels. Then open each file again to check, and say what you changed.
 - **What you found can correct a fact, with its source.** It can't change something they chose. For that, show both and ask, "Is this still right?" A guess never corrects anything.
 - **Anything left over** goes under Files to update in `decisions.md`, with the skill that would fix it. The next skill reads that list, so they don't have to remember it.
 

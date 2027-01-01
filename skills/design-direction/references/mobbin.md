@@ -5,7 +5,7 @@ no account access. Inspect the actual available schemas and installed official M
 Read the provider's search/best-practice instructions when available. Reuse an existing working
 connection; never duplicate it or copy credentials. Do not assume a slash command is an MCP API.
 
-Execute only the searches the user said yes to, usually as part of the brief. Keep private account details, screenshots,
+Execute only the searches the user said yes to, usually as part of the yes to the design spec. Keep private account details, screenshots,
 customer names and internal product identifiers out of search queries. If tools are unavailable,
 explain the gap and ask whether to use manually supplied references or a clearly labeled
 heuristic-only exploration. Do not automatically install anything or imply unseen screens were
@@ -73,5 +73,5 @@ borrow/adapt/reject decisions with rationale and source IDs. Do not copy brandin
 an unseen flow, or replace judgment with pattern frequency. Carry approved decisions into
 shared essentials, permitted variation and deferrals, not arbitrary features in one concept.
 Save this compact review with the five structural ideas at REFERENCES. When the yes to the
-brief covers it, draw next, and show what shaped each option beside the drawings. Retain reference IDs so
+design spec covers it, draw next, and show what shaped each option beside the drawings. Retain reference IDs so
 a later rationale can identify an actual influence without attaching every screenshot again.

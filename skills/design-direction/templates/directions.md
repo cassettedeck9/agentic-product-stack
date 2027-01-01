@@ -1,6 +1,6 @@
 # References and shared five-option exploration brief · revision [n]
 
-Approved brief and search-plan revisions:
+Approved design spec and search-plan revisions:
 Tools actually available / capability limits:
 Reference review: [embed the compact two-pass entries and borrow/adapt/reject table from
 [reference-review.md](reference-review.md); avoid duplicating a separate report]
@@ -40,5 +40,5 @@ Optional starting artifact: [influence, not obligation]
 
 An explicitly reachable detail can satisfy a task; an omitted path cannot. Record and resolve
 missing coverage before the comparison. This is an agent check, not a user scoring form.
-Covered by the yes to the brief? [yes, so draw next / no, so ask before drawing]
+Covered by the yes to the design spec? [yes, so draw next / no, so ask before drawing]
 To tell the user with the five drawings: what we learned, and what shaped each option.

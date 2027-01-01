@@ -1,6 +1,6 @@
 # Native implementation handoff · revision [n]
 
-Approved brief / structure / visual and FIGMA / RETURN revisions:
+Approved design spec / structure / visual and FIGMA / RETURN revisions:
 Authoritative returned Figma frame link, node/file ID and observed-at time:
 RETURN snapshot path + SHA-256; remote version if available:
 Design decisions superseded by the human-refined frame:
@@ -23,8 +23,9 @@ Acceptance checks: customer tasks, component/unit checks, integration, accessibi
 Not tested / unresolved risks / owners:
 Decision requested: approve handoff. Request separate exact-file authorization before app writes.
 
-Optional reconciled spec: path/issue URL and saved revision:
+Design spec, brought in step with the final frame (path and revision):
+Earlier specification, if someone brought one, and the lines that no longer hold:
 Accepted requirement changes and preserved nonvisual constraints:
-Final Figma links recorded in spec:
-Unresolved blockers / unsaved amendments:
-Next step: implementation planning or To Tickets from the reconciled spec; no automatic build.
+Final Figma links recorded in the design spec:
+Unresolved blockers:
+Next step: one build spec from the design spec and the final frame, then tickets; no automatic build.

@@ -11,6 +11,7 @@ Local immutable returned-design snapshot file + SHA-256:
 |---|---|---|---|
 
 Inherited decisions explicitly superseded by this returned design:
+Lines in design-spec.md this design changed, old and new wording:
 Rules recorded in decisions.md / files that now disagree:
 Focused customer-task review when hierarchy/actions changed:
 Behavior not inferable from visuals / required states / unresolved blockers:

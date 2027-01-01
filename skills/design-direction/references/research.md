@@ -1,7 +1,7 @@
 # Focused research that leads to design decisions
 
 Research answers questions that might change the page's job, content, hierarchy or behavior.
-Use the approved brief to identify the few decision-changing uncertainties. Bound effort;
+Use the approved design spec to identify the few decision-changing uncertainties. Bound effort;
 deepen only when the decision warrants it or the user asks. Do not measure quality by source
 count or produce seven essays. The user remains responsible for priority and scope decisions.
 
@@ -59,7 +59,7 @@ agreement and must remain distinguishable from completed external research.
 Use [research and search template](../templates/research-search.md). Provide a concise table:
 question/pass → finding/type → page implication → evidence/limitation. Propose direct,
 adjacent and analogous Mobbin searches, each tied to a decision and one/both research passes.
-Name the searches in the message that asks for the yes to the brief, so one yes covers both.
+Name the searches in the message that asks for the yes to the design spec, so one yes covers both.
 Without that yes, pause before executing them. Do not pre-commit every query to a favorite layout.
 
 ## REFERENCES deliverable: observation → decision → design implication
@@ -78,7 +78,7 @@ or mark them as ideas to explore. Highlight material disagreement for the user.
 Condense the decisions into a shared prioritized exploration brief: what all five must solve,
 what they may vary/explore, and what is deferred. Source-derived recommendations are proposed,
 not approved requirements. No priority becomes mandatory merely because Claude calls it P0.
-Save it at REFERENCES. When the yes to the brief covers the five layouts, go on and draw them.
+Save it at REFERENCES. When the yes to the design spec covers the five layouts, go on and draw them.
 Stop only if it would change the screen's job, an essential or something already decided.
 
 ## Later and focused work

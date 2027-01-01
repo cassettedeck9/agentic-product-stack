@@ -149,7 +149,11 @@ source. This is design acceptance, not permission to write app files.
 Record any rule the changes settled in `decisions.md`, and list the files that now disagree. See
 the entry skill's **Rules agreed in design go back to the strategy**.
 
-Once confirmed, replace the one "Current design" link in INDEX.md and SESSION.md, as the entry
+Check the frame against `design-spec.md` and show the lines it changed in the same message that
+asks for confirmation. Once confirmed, fix those lines and record them, as the entry skill's **Keep
+the design spec true** describes.
+
+Once confirmed, also replace the one "Current design" link in INDEX.md and SESSION.md, as the entry
 skill's **Where the design is saved** describes, and give the user that link.
 
 ## Scoped changes to a previously accepted frame

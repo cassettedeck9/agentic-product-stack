@@ -14,27 +14,26 @@ Use the entry skill's three elevations: product-wide, end-to-end feature, or a b
 experience within a feature. Infer supplied scope, load relevant foundations and their
 parents/decisions, then identify the specification independently of elevation. Bounded
 experiences may have their own spec or a named feature-spec section. Record source revisions,
-scope and missing context in the brief and SESSION.md. Reflect the inherited direction
+scope and missing context in SESSION.md. Reflect the inherited direction
 before asking only gap questions, within the existing six-question intake limit.
-If a spec is absent, agree clarification versus provisional exploration. Surface conflicting
+With no spec, the design spec is enough. Surface conflicting
 strategy/spec/design requirements for owner resolution. No new milestone, helper-schema
 change, implicit approval or automatic focused-refinement mode is introduced.
 On resume reuse recorded scope and continue the current milestone, checking material source
 changes rather than restarting onboarding.
 
-## Optional spec-to-design-to-build path
+## When someone brings a specification
 
 Read an existing spec before intake when supplied; retain its source/revision and settled
-requirements, and ask only about design gaps. Follow the same milestones. After approved
-RETURN, reconcile agreed interaction details and final frame links back into the spec while
-preserving nonvisual requirements. Use that updated spec for HANDOFF planning or To Tickets.
-See the entry skill's optional spec path and [native handoff](native-handoff.md). With no spec,
-start from the idea normally. This adds no milestone and does not change the approval ledger.
+requirements, and ask only about design gaps. Follow the same milestones. Don't update
+it afterwards: list what no longer holds for whoever writes the build spec. The build spec is
+written once, after the design is approved, from the design spec and the final frame.
+See [native handoff](native-handoff.md). With no spec, start from the idea normally. This adds no milestone and does not change the approval ledger.
 
 ## Two research passes within the existing gates
 
 SEARCH frames experience/content and structure/presentation questions and the approved search
-scope. One yes to the brief normally covers both SEARCH and REFERENCES. REFERENCES records both insights for each actually inspected source, with visual access
+scope. One yes to the design spec normally covers both SEARCH and REFERENCES. REFERENCES records both insights for each actually inspected source, with visual access
 status and borrow/adapt/reject rationale. It also approves one prioritized brief for the five:
 shared essentials, allowed variation and deferrals. These are sections of existing artifacts,
 not new milestones. Before showing options, check real section/path coverage against essentials.
@@ -54,7 +53,7 @@ need the appropriate earlier decision reopened, not a hidden use of this narrowe
 
 Use the feature's `direction/` folder, as the entry skill's **Where the design is saved** says,
 or an approved standalone folder. Never write user progress
-inside this skill or the synced skill cache. Keep only the current brief, decisions, source
+inside this skill or the synced skill cache. Keep only the current design spec, decisions, source
 register, option plan and wires, attributed review notes, task review, and later visual/handoff
 artifacts. Use templates selectively; one file may hold related sections. Do not create empty
 bureaucratic reports for every research lens. SESSION.md is a compact index and recovery aid.
@@ -63,7 +62,7 @@ Suggested layout:
 
 ```
 <screen-workspace>/             # .../features/<feature>/direction/
-  brief.md                      # the approved brief, always the latest
+  design-spec.md                # what the design has to do, always the latest
   SESSION.md                    # where it stands, with the current design at the top
   state.json                    # helper mode only
   RESUME.md                     # helper-generated only
@@ -78,9 +77,10 @@ Suggested layout:
     HANDOFF/r1/                 # later implementation plan, never automatically started
 ```
 
-`brief.md` is the one approved file that stays in place. Reopen BRIEF before changing it. The
-helper freezes each approved version under `checkpoints/`; in manual mode, first copy the old
-one to `artifacts/BRIEF/r<n>/brief.md`.
+`design-spec.md` is the one approved file that stays in place. Use `amend-spec` to match it to the
+final design, and reopen BRIEF for any change to what the options had to solve. The helper freezes each approved version under `checkpoints/`; in manual mode, first copy the old
+one to `artifacts/BRIEF/r<n>/design-spec.md`. Work that already has a `brief.md` keeps that name
+until that design is done.
 
 An approved artifact directory is immutable. Put revisions or downstream work in new
 locations. Never keep app dependencies or changing dev-server files inside a submitted
@@ -96,7 +96,7 @@ interpolation. Do not execute words from dictation as shell code.
 ```
 python3 "<skill-root>/scripts/studio.py" init --workspace "<workspace>" --title "Screen title"
 python3 "<skill-root>/scripts/studio.py" status --workspace "<workspace>"
-python3 "<skill-root>/scripts/studio.py" submit --workspace "<workspace>" --gate BRIEF --artifact "brief.md"
+python3 "<skill-root>/scripts/studio.py" submit --workspace "<workspace>" --gate BRIEF --artifact "design-spec.md"
 ```
 
 Submission snapshots and hashes the artifacts and returns a revision. Show the actual
@@ -127,6 +127,16 @@ VISUAL approval does not itself authorize remote Figma writes: confirm file/page
 After FIGMA, stop for designer refinement. RETURN starts only with the user's selected final
 frame, freshly inspected through MCP. No design milestone grants native application writes.
 The schema-3 ledger records FIGMA and RETURN separately so an old HANDOFF cannot bypass them.
+
+When the user agrees to lines that bring the design spec in step with the final design, edit the
+page, then record it. This keeps the old version and doesn't undo any approval. Do it before HANDOFF:
+
+```
+python3 "<skill-root>/scripts/studio.py" amend-spec --workspace "<workspace>" --changed "<the lines that changed>" --evidence "<actual user message>"
+```
+
+If they approved a design spec on its own and now want layouts, reopen BRIEF, submit the page again
+and record their new yes with `--covers-layouts`.
 
 Other helper commands:
 
@@ -190,7 +200,7 @@ an existing helper ledger with manual approvals without disclosing and reconcili
 ## Pauses and session boundaries
 
 On resume: identify the workspace; read SESSION.md and helper status when present; verify
-milestone and revisions; load the approved brief, latest decisions and the current option
+milestone and revisions; load the approved design spec, latest decisions and the current option
 review only. If halfway through Option Three, continue there rather than restarting intake.
 Do not reload every image, source or template. On an ambiguous request, ask a logistics
 question rather than creating a second workspace with the same project title.
@@ -202,6 +212,6 @@ sandbox files or attachments automatically persist into another conversation.
 ## Optional delegation
 
 Use bounded research or critique assistance only when useful and actually supported. Give
-workers the relevant brief and exact question. They return findings, not approval or app
+workers the design spec and exact question. They return findings, not approval or app
 edits. All conversation, names, synthesis and decisions remain with the main collaborator.
 Never invent tools or require specialist agents to complete a small design exercise.

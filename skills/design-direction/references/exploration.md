@@ -1,6 +1,6 @@
 # Five rough structural alternatives
 
-Start only once REFERENCES is approved, on its own or under the yes to the brief. Create exactly five alternatives by default. A user can
+Start only once REFERENCES is approved, on its own or under the yes to the design spec. Create exactly five alternatives by default. A user can
 explicitly request a different count, but the supplied renderer and review validator intentionally
 support the five-option default; use another artifact method for an agreed different count.
 

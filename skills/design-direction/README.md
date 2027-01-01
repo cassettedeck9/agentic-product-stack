@@ -8,11 +8,12 @@ A designer-led way to get from a design problem to a finished screen. AI researc
 
 - Begin at **product-wide**, **end-to-end feature**, or **bounded experience** scope. Read linked strategy and any applicable specification; no starting wireframe is required.
 - Ask no more than **six adaptive, open-ended questions** one at a time; respect prior decisions.
+- Write a one-page **design spec**: who it's for, the key moments, what each screen needs and what's out of scope. One yes covers it, the research and the five layouts.
 - Research **experience/content** and **structure/presentation**, using authorized reference tools and direct, adjacent, or analogous examples; make borrow/adapt/reject choices explicit.
 - Develop **five meaningfully divergent rough structures** from the same essentials; capture narrated critique and obtain synthesis approval before drawing **Option Six**.
 - Check real customer task scenarios, obtain distinct visual-work approval, refine and conduct embedded design critique.
 - When a write-capable Figma connection is available and authorized, export the six actual options as **editable design layers**, verify the result, and stop for human fine-tuning.
-- On return, freshly inspect the chosen final frame, reconcile accepted changes into the specification, and prepare a build handoff. **No app writes are authorized by design approval alone.**
+- On return, freshly inspect the chosen final frame, bring the design spec in step with it, and prepare a build handoff. **No app writes are authorized by design approval alone.**
 
 ## Usage
 

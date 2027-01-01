@@ -37,7 +37,7 @@ Each step produces something the user can react to. Accept free-form or dictated
 
 ### 1. Agree on the scope
 
-Record the inputs in [the scope template](templates/scope.md), including where files will be saved. Reflect it back briefly. **Checkpoint: the user confirms the scope and search plan before external searches begin.** Skip this pause if they have already specified both.
+If the feature's `direction/design-spec.md` exists, start from it: it already says who it's for, the key moments and what's out of scope, so don't ask for those again. Record the inputs in [the scope template](templates/scope.md), including where files will be saved. Reflect it back briefly. **Checkpoint: the user confirms the scope and search plan before external searches begin.** Skip this pause if they have already specified both.
 
 ### 2. Build the inventory
 
@@ -77,7 +77,7 @@ This step belongs to the user. Start from what the strategy files already say ab
 
 Use the inventory notes and remixes as prompts, but do not lead with your own answer or treat a remix the user liked as a strategic choice. Offer suggestions after they have spoken, labeled as suggestions. Write the result in [the strategy brief](templates/strategy-brief.md) in their language. **Checkpoint: the user confirms the brief.**
 
-Once they have, record the rules they agreed in `decisions.md` and correct any file that now disagrees, such as a draft spec, before you go on. See [Fix the files yourself](#fix-the-files-yourself). Do the same for anything they agree while you edit the page.
+Once they have, record the rules they agreed in `decisions.md` and correct any file that now disagrees, such as the design spec, before you go on. See [Fix the files yourself](#fix-the-files-yourself). Do the same for anything they agree while you edit the page.
 
 ### 7. Edit the remixes
 
@@ -113,7 +113,7 @@ People shouldn't have to carry a decision or a correction to another chat. If yo
 
 - **They decide something.** Record it in `decisions.md` in the same turn, if it would still be true after the screen was redrawn.
 - **Another file is now wrong,** because of a decision or something you found. Show one short list, with each file and the line that's out of date, and ask once, "Shall I fix these?" If they already said to fix it, that's the yes, so do it.
-- **With a yes, fix every place that says it,** not only the first one you noticed. That includes the foundations, the roadmap, the story and a draft spec. Change only those lines, and keep the file's own labels. Then open each file again to check, and say what you changed.
+- **With a yes, fix every place that says it,** not only the first one you noticed. That includes the foundations, the roadmap, the story and the design spec. Change only those lines, and keep the file's own labels. Then open each file again to check, and say what you changed.
 - **What you found can correct a fact, with its source.** It can't change something they chose. For that, show both and ask, "Is this still right?" A guess never corrects anything.
 - **Anything left over** goes under Files to update in `decisions.md`, with the skill that would fix it. The next skill reads that list, so they don't have to remember it.
 
@@ -123,7 +123,7 @@ The line they paste to start the next skill names the skill and a file. It never
 
 When the work is finished, end with one next step: the skill, why it comes next, and a line they can paste into a new chat, with the file to start from. It's a suggestion, not a question. If you still need an answer, get that first. Skip a step that's already done. If they came here in the middle of other work, send them back to it.
 
-- **To take the page further:** Design Direction, to explore and finish the layout.
+- **To take the page further:** Design Direction, to explore and finish the layout. If there's a design spec, it carries on from there.
 - **If they've already approved the page as the design:** Design-to-Build Handoff.
 
 ## Outputs

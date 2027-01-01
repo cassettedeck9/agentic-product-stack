@@ -11,6 +11,7 @@
 - **Design system source:** [location, or "not yet available"]
 - **Platform and screen size:** [for example, iOS at 390 px]
 - **Output format and location:** [HTML pages in the feature's `remix/` folder]
+- **Design spec:** [`direction/design-spec.md` and its status, or "none yet"]
 - **Related strategy:** [Product Foundations or other links]
 - **Out of scope:** [list]
 - **Open questions:** [list]

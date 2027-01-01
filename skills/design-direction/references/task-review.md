@@ -1,6 +1,6 @@
 # Task walkthrough before visual design
 
-Use the approved brief's customer situations, not new invented tasks that make the layout look
+Use the approved design spec's customer situations, not new invented tasks that make the layout look
 good. Start after Option Six has been shown and the designer has had a chance to react. A brief
 approval to walk through tasks is conversational, not a new formal ledger milestone.
 
@@ -16,7 +16,7 @@ empty-state wire for Option Six even if the original comparison used populated c
 
 Then have a separate AI walk the same tasks. Give a helper (a subagent) that hasn't seen this
 conversation [the judge's note](../templates/judge.md) with only the current wire and the approved
-brief. Compare its paths with yours, and add what it found to the walkthrough, marked as the
+design spec. Compare its paths with yours, and add what it found to the walkthrough, marked as the
 judge's. Where it couldn't finish a task that you could, treat that as a barrier until the wire
 shows otherwise. Its findings are proposals for the designer, never changes or approvals. Run it
 again after agreed changes to the structure. If the app has no helpers, go through its questions

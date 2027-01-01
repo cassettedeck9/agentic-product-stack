@@ -23,7 +23,7 @@ from typing import Any, Iterator
 OLD_GATES = ("BRIEF", "SEARCH", "REFERENCES", "SYNTHESIS", "STRUCTURE", "VISUAL", "HANDOFF")
 GATES = ("BRIEF", "SEARCH", "REFERENCES", "SYNTHESIS", "STRUCTURE", "VISUAL", "FIGMA", "RETURN", "HANDOFF")
 LABELS = dict(zip(GATES, (
-    "Provisional experience brief", "Focused research + search plan",
+    "Design spec", "Focused research + search plan",
     "References + five structural hypotheses", "Dictated reviews + synthesis direction",
     "Option Six + task-reviewed structure", "Visual design ready for Figma",
     "Six editable Figma designs + stop for manual refinement", "Fresh designer-refined Figma source", "Native handoff",
@@ -260,16 +260,10 @@ def validate_figma_submission(root: Path, state: dict[str, Any], gate: str, file
         raise StudioError(f"{gate} record validation failed: {exc}") from exc
 
 
-def submit(root: Path, state: dict[str, Any], gate: str, artifacts: list[str]) -> dict[str, Any]:
-    assert_active(state)
-    verify_prior(root, state, gate)
-    require(current(state) == gate, "Only the earliest unapproved gate can be submitted; reopen to revisit earlier work.")
-    g = state["gates"][gate]
-    revision = g["revision"] + 1
+def freeze(root: Path, gate: str, revision: int, files: list[Path]) -> list[dict[str, Any]]:
+    """Copy the files into an immutable checkpoint and return their records."""
     destination = root / "checkpoints" / gate / f"r{revision}"
     require(not destination.exists(), "Checkpoint directory already exists; inspect interrupted submission before retrying.")
-    files = gather(root, artifacts)
-    validate_figma_submission(root, state, gate, files)
     records = []
     try:
         destination.mkdir(parents=True)
@@ -286,6 +280,18 @@ def submit(root: Path, state: dict[str, Any], gate: str, artifacts: list[str]) -
     except Exception:
         shutil.rmtree(destination, ignore_errors=True)
         raise
+    return records
+
+
+def submit(root: Path, state: dict[str, Any], gate: str, artifacts: list[str]) -> dict[str, Any]:
+    assert_active(state)
+    verify_prior(root, state, gate)
+    require(current(state) == gate, "Only the earliest unapproved gate can be submitted; reopen to revisit earlier work.")
+    g = state["gates"][gate]
+    revision = g["revision"] + 1
+    files = gather(root, artifacts)
+    validate_figma_submission(root, state, gate, files)
+    records = freeze(root, gate, revision, files)
     g.update(status="awaiting_approval", revision=revision, artifacts=records, inputs=artifacts, approval=None)
     state["implementation"] = {"status": "not_authorized"}
     event(state, "submitted", gate=gate, revision=revision)
@@ -320,6 +326,36 @@ def approve(root: Path, state: dict[str, Any], gate: str, revision: int, evidenc
     event(state, "approved", gate=gate, revision=revision, user_message=evidence, under_brief=under_brief)
     save(root, state)
     return {"ok": True, "approved": gate, "next_gate": current(state), "app_writes_authorized": False}
+
+
+def amend_spec(root: Path, state: dict[str, Any], changed: str, evidence: str) -> dict[str, Any]:
+    """Record agreed corrections to the approved design spec, keeping later approvals.
+
+    The caller attests that the user agreed to these lines and that what the options had to
+    solve is unchanged. A change to that needs reopen, which invalidates later work.
+    """
+    assert_active(state)
+    require(bool(changed.strip()), "List the lines that changed.")
+    require(bool(evidence.strip()), "Actual explicit user agreement to these lines is required.")
+    g = state["gates"]["BRIEF"]
+    require(g["status"] == "approved", "Only an approved design spec can be amended; edit a pending one and submit it again.")
+    require(state["gates"]["HANDOFF"]["status"] == "not_started", "HANDOFF already uses this design spec. Reopen HANDOFF first.")
+    files = gather(root, g["inputs"])
+    old = {item["path"]: item for item in g["artifacts"]}
+    require({p.relative_to(root).as_posix() for p in files} == set(old), "The design spec's file inventory changed; reopen BRIEF.")
+    require(any(digest(p) != old[p.relative_to(root).as_posix()]["sha256"] for p in files), "The design spec hasn't changed.")
+    for item in g["artifacts"]:
+        kept = relative_path(root, item["snapshot"])
+        require(kept.is_file() and digest(kept) == item["sha256"], "The earlier version's snapshot is missing or changed.")
+    later = integrity(root, state, GATES[1:])
+    require(not later, f"Stale artifact(s): {later}. Resolve those first.")
+    previous, revision = g["revision"], g["revision"] + 1
+    g["artifacts"] = freeze(root, "BRIEF", revision, files)
+    g["revision"] = revision
+    g["approval"].update(revision=revision, amended={"at": now(), "from_revision": previous, "changed": changed, "user_message": evidence})
+    event(state, "design_spec_amended", revision=revision, changed=changed, user_message=evidence, identity_verified=False)
+    save(root, state)
+    return {"ok": True, "gate": "BRIEF", "revision": revision, "current_gate": current(state), "approvals_kept": True}
 
 
 def reopen(root: Path, state: dict[str, Any], gate: str, reason: str) -> dict[str, Any]:
@@ -459,7 +495,7 @@ def migrate_v2(root: Path, evidence: str) -> dict[str, Any]:
 def parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(description=__doc__)
     subs = p.add_subparsers(dest="command", required=True)
-    for name in ("init", "status", "submit", "approve", "reopen", "note", "pause", "resume", "revoke", "authorize", "check-path", "migrate-v2", "refine"):
+    for name in ("init", "status", "submit", "approve", "reopen", "note", "pause", "resume", "revoke", "authorize", "check-path", "migrate-v2", "refine", "amend-spec"):
         s = subs.add_parser(name)
         s.add_argument("--workspace", required=True, help="Absolute or shell-relative screen workspace.")
         if name == "init":
@@ -470,6 +506,9 @@ def parser() -> argparse.ArgumentParser:
             s.add_argument("--gate", choices=REFINABLE_GATES, required=True)
             s.add_argument("--scope", required=True, help="Agreed sections, problem, fixed decisions and allowable changes.")
             s.add_argument("--evidence", required=True, help="Verbatim actual agreement to focused scope; not identity verification.")
+        if name == "amend-spec":
+            s.add_argument("--changed", required=True, help="The lines that changed, old and new wording.")
+            s.add_argument("--evidence", required=True, help="Verbatim actual agreement to those lines; not identity verification.")
         if name == "submit":
             s.add_argument("--artifact", action="append", required=True, help="Workspace-relative file/directory; repeatable.")
         if name in {"approve", "authorize"}:
@@ -507,6 +546,8 @@ def dispatch(args: argparse.Namespace) -> dict[str, Any]:
         state = load(root)
         if args.command == "refine":
             return refine(root, state, args.gate, args.scope, args.evidence)
+        if args.command == "amend-spec":
+            return amend_spec(root, state, args.changed, args.evidence)
         if args.command == "submit":
             return submit(root, state, args.gate, args.artifact)
         if args.command == "approve":

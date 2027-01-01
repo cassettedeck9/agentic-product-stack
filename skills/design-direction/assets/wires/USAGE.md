@@ -14,7 +14,7 @@ python3 scripts/render_wires.py --plan examples/linked-accounts-plan.json --out 
 
 Use an actual NEW workspace output directory, not the placeholder above. It refuses an
 existing output path. Open index.html in a browser or display individual SVGs. No server needed.
-The example is fictional, not the user's approved brief or live Mobbin research. A real project
+The example is fictional, not the user's approved design spec or live Mobbin research. A real project
 must generate its own plan after approval, using its actual goals, sources and directions.
 
 ## Plan vocabulary

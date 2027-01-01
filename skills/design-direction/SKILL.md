@@ -1,11 +1,11 @@
 ---
 name: design-direction
-description: "Designer-led mobile UX: open-ended intake, evidence-led five-option exploration or scoped refinement, dictated review, synthesis, editable Figma handoff and final-frame return before authorized build."
+description: "Designer-led mobile UX: write a one-page design spec, compare five rough layouts, shape a sixth or refine a design, then finish in Figma. Also for just a design spec. Never builds without a yes."
 compatibility: "Codex, Claude or Claude Code. Optional Python 3.10+ helpers; Mobbin and Figma require separately available authorized tools. No npm dependencies for rough-wire exploration."
 metadata:
   version: "2.2.0"
   updated: "2026-11-10"
-  adaptation: "Product Skills library adaptation: strategy-tree onboarding and optional spec handoff"
+  adaptation: "Product Skills library adaptation: strategy-tree onboarding and a design spec"
 ---
 
 # Design Direction · 2.2.0
@@ -69,7 +69,7 @@ invokes Design Direction. Do not begin a long workflow during unrelated coding t
     For a new screen, come up with your own ideas from the strategy first. Then use the matching
     `inspiration/*/board.md` to sharpen them, and name the example behind each choice. For a flow,
     a detail or an agreed design, start with the board. See [Mobbin and the board](references/mobbin.md).
-15. **Five answers to one prioritized brief.** Agree what every option must solve, what may
+15. **Five answers to one prioritized brief.** From the design spec, agree what every option must solve, what may
     vary and what is deferred. Compare all five against the same essential requirements,
     scenario and data. No option wins by adding an unapproved feature or omitting a necessity.
 16. **Focused refinement is opt-in, not a shortcut.** When an approved direction needs a bounded
@@ -127,10 +127,10 @@ feature folder its foundations are in, so there is one folder per feature.
 | End-to-end feature | `docs/product-wiki/products/<product>/features/<feature>/direction/` |
 | Bounded experience within a feature | `docs/product-wiki/products/<product>/features/<feature>/direction/<experience>/` |
 
-This folder is the `<screen-workspace>`. `brief.md` and `SESSION.md` sit at the top of it and
+This folder is the `<screen-workspace>`. `design-spec.md` and `SESSION.md` sit at the top of it and
 the working files go underneath. When the project keeps its strategy somewhere else, use the
 same shape there. When it has no strategy folder, propose this one. Name the folder in plain
-words when aligning the brief, and don't ask about it again. Without a project, use a
+words when you show the design spec, and don't ask about it again. Without a project, use a
 standalone folder the user approves.
 
 **One link to the current design.** Rounds pile up, so the user should never have to work out
@@ -163,15 +163,16 @@ spacing stay with the design.
 
 - **Use the feature's name** under "Applies to", unless the user means the whole product.
 - **Include the feature's `foundations.md`** when looking for what disagrees. A line there
-  still marked `Open` that the rule now answers counts, and so do `behavior.md`, the spec
-  and the Remix brief.
+  still marked `Open` that the rule now answers counts, and so do `behavior.md`, the
+  design spec and the Remix brief.
 - **Check for missed rules** before asking for approval at STRUCTURE and at RETURN. Compare the
-  design, SESSION.md and the Remix brief with `decisions.md`. Record what the user has already
+  design, SESSION.md, the design spec and the Remix brief with `decisions.md`. Record what the user has already
   decided. Anything they haven't is a question, not a decision.
 - **Say it plainly:** which rules you recorded, and the one list of files to fix. A yes to the
   design isn't a yes to change those files, but "just fix it" is, and it lasts for this piece of
   work. Don't edit an approved file in this folder to
-  match; its next revision carries the change.
+  match; its next revision carries the change. The design spec is the exception: see
+  [Keep the design spec true](#keep-the-design-spec-true).
 
 ## Onboarding: design elevation, foundations and specification
 
@@ -209,79 +210,96 @@ document for every interaction or require a full feature design before exploring
    don't copy them.
    Follow parent links, and read relevant `decisions.md` and `session-state.md` files when present.
    Read the product's `research/domain.md` when present: it lists what the team decided applies
-   from its deep dives. Use it as context for the brief.
+   from its deep dives. Use it as context for the design spec.
    Don't rely on a line listed under "Files to update" in `decisions.md`.
    If the foundations still say `DRAFT FOR REVIEW`, nobody has approved what the design will rest
    on. Before drawing options, put the main choices in a few plain lines, say what they're
    betting on, and ask, "Do you approve this strategy?" Make it the only question in the message.
    With a yes, set the status to `APPROVED by [name], [YYYY-MM-DD]` and record the choices in
-   `decisions.md`. If they'd rather carry on, note in the brief
+   `decisions.md`. If they'd rather carry on, note in the design spec
    that the strategy is a draft. This isn't one of the six intake questions.
    In other projects discover equivalent locations; do not assume Finance-specific paths.
    Load only relevant context, not sibling features or the entire wiki. Report missing or
    inaccessible sources explicitly; do not invent their content or approval status.
-3. **Check the specification separately.** Every elevation may have a spec, including a bounded
-   experience. Discover an obvious linked spec first; if none is identified, ask whether there is
-   an existing specification for this scope. A bounded experience may use its own spec or a named
+3. **Use a specification if there is one.** Look for a linked one first. Don't expect it or ask for
+   it: the build spec is normally written after the design is approved. A bounded experience may use its own spec or a named
    section of a larger feature spec. Read the relevant requirements and comments, recording
-   path/issue URL, revision or update time, and section boundaries. Do not infer spec absence
-   just because none was attached. A spec is expected context when available, not a prerequisite.
-   If missing, state that clearly and agree whether to clarify requirements first or explore
-   provisionally with assumptions. Do not silently launch a separate spec-writing workflow.
+   path/issue URL, revision or update time, and section boundaries. With none, the design spec you write at
+   BRIEF is enough.
 4. **Reflect and proceed.** Briefly summarize the design scope, inherited vision/outcome,
    settled requirements, open design questions and available creative latitude. Distinguish
    approved choices from drafts and proposals. Ask only about consequential gaps;
    do not repeat Product Foundations or settled specification discovery.
 5. **Preserve source relationships.** Foundations explain why/for whom and strategic boundaries;
-   the specification supplies concrete requirements; the design brief defines this exercise.
+   a specification, if there is one, supplies concrete requirements; the design spec says what this design has to do.
    Surface conflicts between these sources and proposed designs for an explicit owner decision.
    Do not silently override or rewrite a parent, a feature strategy or an agreed requirement.
    A bounded exercise must preserve surrounding requirements and nonvisual constraints.
 
-Record elevation, in/out scope, source links/revisions and gaps in the brief and SESSION.md.
+Record elevation, source links/revisions and gaps in SESSION.md, and the scope in the design spec too.
 These onboarding questions count within the existing six-question intake limit; this is part
 of BRIEF, not a new milestone or approval ceremony. Reuse loaded context across turns. On
 resume read recorded scope and current sources as needed, surface material changes, and
 continue the pending decision rather than rerun onboarding.
 
-## Optional entry from an existing specification
+## When someone brings a specification
 
-An existing spec is an optional starting point, not a prerequisite. When provided, read it
+It's an optional starting point, not a prerequisite. When provided, read it
 and relevant comments before intake; record its path or issue URL and revision/update time.
 Carry forward agreed goals, customer tasks, constraints, data semantics and scope boundaries.
 Ask only about unresolved design needs; do not repeat Grill Me or reopen settled decisions
-merely to populate intake. Still align the brief using the normal BRIEF checkpoint.
+merely to populate intake. Still write the design spec at the normal BRIEF checkpoint.
 
 Use research and alternatives to explore how the experience works within that scope. If a
 promising design changes an agreed requirement, identify the conflict and proposed change,
 and obtain the owner's decision rather than silently expanding scope. Keep interpretations
 and proposals distinct from agreed requirements.
 
-After the owner selects and refines the design, freshly inspect the final Figma frame through
-the normal RETURN process. Reconcile the spec with agreed interactions, relevant states and
-exact authoritative frame links before implementation planning or To Tickets. Preserve
-requirements outside the interface, such as data isolation, authorization and background
-behavior. Record accepted changes and unresolved blockers; design approval alone does not
-approve a conflicting product requirement or authorize implementation.
+Don't update that specification when the design changes. List the lines that no longer hold, and
+give the list to whoever writes the build spec. Design approval alone does not approve a
+conflicting product requirement or authorize implementation.
 
-Use the reconciled spec as the durable handoff between Codex and Claude Code. Follow the
-project's tracker and publishing conventions and existing authorization; if a spec update
-cannot be saved, provide the proposed amendment and explicitly mark it unsaved. A new agent
-should read the spec, accepted design references and relevant repo context rather than require
-a replay of the interview. With no existing spec, keep the normal idea-first workflow.
+## The design spec
+
+`design-spec.md` is one page that says what the design has to do, from
+[the template](templates/design-spec.md). It never says what it looks like, and it has nothing
+about code. Write it after intake, from what the files and the user have already said. Take what
+each screen needs from `core-experiences.md` and `story-map.md` when they exist, and keep their
+names for things. Keep your sources, assumptions and the search plan in SESSION.md, so the page
+stays easy to read.
+
+**If they only want the design spec,** or want to use Design Remix before any layouts, leave the
+searches and layouts out of the message and ask, "Is this what the design has to do?" With a yes,
+set the status and stop there. When they come back, read anything new, such as the Remix brief.
+Show what it would change in the design spec, and ask the usual question before you draw.
+
+### Keep the design spec true
+
+The build spec is written from this page and the final design, so the two have to agree.
+
+- **When you ask them to approve the final design,** at RETURN, or earlier if they stop there, check
+  it against the design spec. In the same message, list the lines the design changed, with the old
+  and new wording. One yes covers the design and those lines.
+- **Then fix only those lines,** and set the status to `Matches the final design, [date]` with its
+  link. Record it with the helper's `amend-spec`, which keeps the old version and every approval.
+- **If the final design dropped something the spec says it has to have,** that's a question, not an
+  update. Show both, and ask which is right.
+- **If another skill changed the page** with the user's yes, record that the same way, with their
+  words. If the change would alter what the five options had to solve, reopen BRIEF instead.
 
 ## One yes before the five layouts
 
 People want to see layouts, not approve the steps on the way to them. After intake, put it all
 in one short message:
 
-- **The brief:** what the screen is for, what every option has to have, and what stays out.
+- **The design spec:** who it's for, the key moments, what each screen needs and what stays out, in a
+  few lines, with a link to the page.
 - **What you'll research:** the questions, and where you'd look, such as public pages or a
   connected Mobbin. Leave out a search that can't teach anything new, such as a library already
   gone through for this feature.
 - **What they'll get:** five rough layouts in plain boxes.
 
-End with one question: "Shall I go ahead and draw five?" That yes covers the brief, the
+End with one question: "Shall I go ahead and draw five?" That yes covers the design spec, the
 searches you named, choosing the five ideas and drawing them. Nothing runs before it. After
 it, the next thing they see is the five layouts, with a few lines on what you learned and what
 shaped each one. They haven't seen the ideas before, so say those were your call.
@@ -292,7 +310,7 @@ Stop in between only if:
 - you need a tool, a place to search or a cost they haven't said yes to
 - you can't find five that really differ
 
-If they change the brief instead of saying yes, fix it and ask again. If they'd rather see the
+If they change the design spec instead of saying yes, fix it and ask again. If they'd rather see the
 searches or the ideas first, show them. A strategy that's still a draft gets its own yes,
 before this one.
 
@@ -300,9 +318,9 @@ before this one.
 
 | Milestone | Produce / do | Read now | Pause for |
 |---|---|---|---|
-| BRIEF | Open-ended intake; customer outcome; tasks; essential, secondary and out-of-scope items; assumptions | [intake](references/intake.md), [brief](templates/brief.md) | One yes to the brief, the searches and drawing five layouts, asked together |
-| SEARCH | Two-pass research questions (experience/content, structure/presentation), focused evidence and direct/adjacent/analogous Mobbin search descriptions | [research](references/research.md), [search plan](templates/research-search.md) | Nothing, when the yes to the brief covers it |
-| REFERENCES | Two insights per inspected reference, borrow/adapt/reject decisions, shared priorities and five structural ideas | [Mobbin](references/mobbin.md), [reference review](templates/reference-review.md), [directions](templates/directions.md) | Nothing, when the yes to the brief covers it. What shaped the five is shown with them |
+| BRIEF | Open-ended intake; the design spec: who it's for, key moments, what each screen needs, what's out of scope, what's still open | [intake](references/intake.md), [design spec](templates/design-spec.md) | One yes to the design spec, the searches and drawing five layouts, asked together |
+| SEARCH | Two-pass research questions (experience/content, structure/presentation), focused evidence and direct/adjacent/analogous Mobbin search descriptions | [research](references/research.md), [search plan](templates/research-search.md) | Nothing, when the yes to the design spec covers it |
+| REFERENCES | Two insights per inspected reference, borrow/adapt/reject decisions, shared priorities and five structural ideas | [Mobbin](references/mobbin.md), [reference review](templates/reference-review.md), [directions](templates/directions.md) | Nothing, when the yes to the design spec covers it. What shaped the five is shown with them |
 | SYNTHESIS | Render five rough options; show overview; stop for open-ended critique of each; capture feedback; consolidate synthesis brief | [exploration](references/exploration.md), [dictation review](references/dictation-review.md), [review template](templates/reviews.json), [synthesis brief](templates/synthesis-brief.md) | Accurate interpretation of feedback and permission to draw Option Six |
 | STRUCTURE | Draw Option Six; pause for reaction; walk through tasks, then have a separate AI walk them too; propose and apply only agreed changes; record remaining assumptions | [task review](references/task-review.md), [structure](templates/structure.md), [walkthrough](templates/task-walkthrough.md), [judge's note](templates/judge.md) | Rough structure approval AND explicit permission before visual work |
 | VISUAL | Express the approved structure; use focused visual research as needed; principal critique and approved refinement; preserve rough-wire decisions | [visual design](references/visual-design.md), [visual review](templates/visual-review.md) | Visual result ready to export; NOT final approval of the later human-refined frame |

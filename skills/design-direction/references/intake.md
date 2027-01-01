@@ -18,8 +18,8 @@ Infer product-wide, end-to-end feature or bounded experience scope; ask only whe
 Read the relevant product foundations, feature foundations when applicable, and their
 decisions/resume context. A spec may exist at any elevation, including a bounded experience's
 own spec or a named part of the feature spec. Discover linked sources before asking for them.
-Record sources/revisions, scope boundaries, settled choices and gaps. If the spec is missing,
-agree whether to clarify requirements or explore provisionally; no mandatory spec or wireframe.
+Record sources/revisions, scope boundaries, settled choices and gaps. No spec or wireframe is
+required: the build spec normally comes after the design.
 Briefly reflect loaded context and ask only about unresolved design needs. Count onboarding
 questions within the same six-question limit, not as a separate questionnaire or approval gate.
 A bounded experience alone does not imply refinement of an approved design.
@@ -27,11 +27,11 @@ A bounded experience alone does not imply refinement of an approved design.
 ## Existing spec as optional input
 
 When a spec is provided, read it and relevant comments first. Capture its source/revision,
-agreed goals, constraints, tasks, nonvisual requirements and actual design gaps in the brief.
+agreed goals, constraints, tasks, nonvisual requirements and actual design gaps in SESSION.md.
 Ask only about unresolved needs, within the same six-question limit. Do not repeat earlier
 discovery or reopen settled choices just to fill a template. Explicitly surface any proposed
-requirement change for the owner's decision. An existing spec does not skip BRIEF alignment;
-a missing spec does not block the normal idea-first intake.
+requirement change for the owner's decision. An existing spec does not skip the design spec;
+a missing one does not block the normal idea-first intake.
 
 ## Adaptive question bank — not a script to recite
 
@@ -56,13 +56,13 @@ qualifiers such as "usually," "maybe," and "only when something is broken." Do n
 Do not ask again for facts already provided. A short acknowledgment is enough between turns.
 Track question count and covered dimensions in SESSION.md, not a visible questionnaire.
 
-## Brief and checkpoint
+## Design spec and checkpoint
 
-Use [brief template](../templates/brief.md). Propose missing content rather than attributing
+Write `design-spec.md` from [the template](../templates/design-spec.md). Keep it to a page. Propose missing content rather than attributing
 it to the user. Label facts, assumptions and suggestions. Content needs may change after
 structural exploration. Check that the page has a coherent job; propose a split when one
 screen is trying to do unrelated work. Do not silently add a second screen.
 
-Present the brief in a compact form, with the searches you'd run and the five rough layouts that
+Present the design spec in a few lines with a link to the page, with the searches you'd run and the five rough layouts that
 come next. Ask once: "Shall I go ahead and draw five?" See the entry skill's **One yes before the
 five layouts**. Wait. Do not search Mobbin or generate options before this yes.
