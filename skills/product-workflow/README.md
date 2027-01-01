@@ -30,8 +30,8 @@ In Codex, ask it to use the Product Workflow skill.
 | 1 | [Product Foundations](../product-foundations/README.md) | A rough vision |
 | 2 | [Competitive Review](../competitive-review/README.md) | What's out there, and **a strategy you approve** |
 | 3 | [Product Outcomes](../product-outcomes/README.md) | A roadmap of problems to solve |
-| 4 | [Core Experiences](../core-experiences/README.md) | The whole product on one page, and what to design first |
-| 5 | [Inspiration Board](../inspiration-board/README.md) | Examples of great, for that first part |
+| 4 | [Inspiration Board](../inspiration-board/README.md) | Examples of what great looks like, for the problems that come first |
+| 5 | [Core Experiences](../core-experiences/README.md) | The whole product on one page, and what to design first |
 | 6 | [Design Direction](../design-direction/README.md) | **A design you approve** |
 | 7 | [Design-to-Build Handoff](../design-to-build-handoff/README.md) | Everything an engineer or AI needs to build it |
 

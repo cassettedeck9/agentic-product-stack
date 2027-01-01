@@ -22,10 +22,11 @@ Stay high up. Layouts, wording and the steps inside an experience come later. If
 
 ## 1. Read what's already known
 
-Look in the product's folder, usually `docs/product-wiki/products/<product>/`. Read `foundations.md` and `roadmap.md` first, then `decisions.md`, `competitive.md`, and each feature's `foundations.md` if they exist. If there's a `core-experiences.md` already, read [When something changes](#when-something-changes).
+Look in the product's folder, usually `docs/product-wiki/products/<product>/`. Read `foundations.md` and `roadmap.md` first, then `decisions.md`, `competitive.md`, and each feature's `foundations.md` if they exist. Look for an inspiration board too, in `inspiration/*/board.md`. If there's a `core-experiences.md` already, read [When something changes](#when-something-changes).
 
 - **No roadmap?** Work from the foundations, and say that the order of things is less certain without one.
 - **No foundations either?** Ask who it's for, what you promise them and what's hard for them today, one question at a time. Stop when you can draw something. If it's too thin for that, suggest Product Foundations first.
+- **There's a board?** Read every example on it. You'll use them in step 2.
 - **The product already exists?** Look at it, or ask for screenshots. Map what's there before what's missing, and mark each experience Live, Changing or New on a `Today` line.
 
 ## 2. Draw the first version
@@ -57,6 +58,7 @@ Run it from this skill's folder. It says what to fix, writes `core-experiences.h
 
 Before you show it, check it against the files:
 
+- **The board.** Ask what each example would do with this product: join two parts, drop one, start somewhere else, or get to the first useful thing sooner. Draw the strongest idea in, or bring it to the talk if it's a bigger change, and name the example. Borrow how it works, and leave the look and the layouts for the design. When you show the page, say in one line what the board changed. If nothing on it helped, say that.
 - **The roadmap.** Every problem under Now needs an experience that takes it on, and it should come early in the build order. If it doesn't, have a reason ready.
 - **The decisions.** Nothing on the page should break one that's in force. This is easy to miss with the parts every product seems to need. "No settings page" and "No welcome tour" both rule out something you'd add by habit. If you think a decision should bend, leave it as it is on the page and raise it in the talk.
 
@@ -101,7 +103,8 @@ When an experience gets a story map, add its `Story map` line and make the page 
 
 When the work is finished, end with one next step: the skill, why it comes next, and a line they can paste into a new chat, with the file to start from. It's a suggestion, not a question. If you still need an answer, get that first. Skip a step that's already done. If they came here in the middle of other work, send them back to it.
 
-- **Once they've said yes:** Inspiration Board, for the experience that comes first. Name the experience and its most important moment in the line they paste, like `/inspiration-board Start a board for The morning in core-experiences.md. What matters most is seeing one thing to do, and why.`
+- **Once they've said yes, and there's a board:** Design Direction, for the experience that comes first. Name the experience in the line they paste, with `core-experiences.md` and the board. If one of its key moments has no example on the board, say so, and that Inspiration Board can add one or two first.
+- **If there's no board:** Inspiration Board, for the experience that comes first. Name the experience and its most important moment in the line they paste, like `/inspiration-board Start a board for The morning in core-experiences.md. What matters most is seeing one thing to do, and why.`
 - **If that experience has several steps, or a lot that can go wrong:** Story Mapping first, to work through it from start to end. It's optional, so say why it's worth it here.
 - **If the order of the problems turned out to be wrong:** Product Outcomes, to settle that first.
 

@@ -44,10 +44,10 @@ The page is made by a small Python 3 script, with nothing to install. Without Py
 
 ## Works with
 
-- **Product Outcomes** comes before it, and says which problems come first.
+- **Product Outcomes** says which problems come first.
+- **Inspiration Board** comes before it, and shows what great looks like. Without a board, it still works.
 - **Story Mapping** works through one experience step by step, on its own page, linked from this one.
-- **Inspiration Board** comes next, for the experience you'll design first.
-- **Design Direction** reads where that experience begins and ends.
+- **Design Direction** comes next, for the experience you'll design first. It reads where that one begins and ends.
 
 See [a worked example](examples/to-do-app.md).
 

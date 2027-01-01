@@ -64,11 +64,13 @@ Say which board you're using, in a few words. If you were only asked to design s
 
 Ask these in order, and skip any that are already answered:
 
-1. What is this board for? Get the job people are trying to do, and who they are. Read `foundations.md`, `competitive.md` and `core-experiences.md` first if the project has them, so you don't ask what's already written down. If the board is for an experience with a `story-map.md`, the steps marked as mattering most are the moments to find examples for.
+1. What is this board for? Get the job people are trying to do, and who they are. Read `foundations.md`, `roadmap.md`, `competitive.md` and `core-experiences.md` first if the project has them, so you don't ask what's already written down. If the board is for an experience with a `story-map.md`, the steps marked as mattering most are the moments to find examples for.
 2. What's something you already love that does this well? It can be from anywhere, not only an app.
 3. What makes it work? If they say "it's clean", ask what they'd miss if it were gone.
 
 Ask 2 and 3 again until they run out, or until there are about five. Save each one as you go.
+
+**For a whole product,** start from the problems under Now in `roadmap.md`, and say which ones you're using. Find two or three examples for each, or four to six if there's only one. Then add two or three that show a whole product working well: how it gets someone to the first useful thing, how few parts it has, or how one part leads to the next. Look at the flow for those, not one screen. They help decide what the product is made of, before anyone draws it. Name the board for the product. When they choose which part to design first, add what that part still needs to the same board.
 
 If there's a library, skip 2 and 3. Search it by tag, suggest five to eight that fit one screen, or two or three for each key moment in a flow, and say what job each one would do. Starred ones come first. They say yes, swap some, or add their own. Until they do, save the board with "Suggested, not agreed" on its Status line, so a new chat can find it. If the screen already has an agreed design, say so, and ask whether this is for a new direction or for small improvements.
 
@@ -151,6 +153,7 @@ If the same example turns up on several boards, suggest a shared one at `inspira
 
 When the work is finished, end with one next step: the skill, why it comes next, and a line they can paste into a new chat, with the file to start from. It's a suggestion, not a question. If you still need an answer, get that first. Skip a step that's already done. If they came here in the middle of other work, send them back to it.
 
+- **The board is for a whole product, and there's no `core-experiences.md` yet:** Core Experiences, to agree on its main parts with the board open. The line they paste names `roadmap.md` and the board.
 - **There are rivals to learn from:** Design Remix.
 - **Otherwise:** Design Direction, to draw different layouts.
 

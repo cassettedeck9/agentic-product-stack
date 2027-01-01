@@ -112,7 +112,8 @@ Save the draft as `roadmap.md` beside `foundations.md`, with its status as propo
 
 When the work is finished, end with one next step: the skill, why it comes next, and a line they can paste into a new chat, with the file to start from. It's a suggestion, not a question. If you still need an answer, get that first. Skip a step that's already done. If they came here in the middle of other work, send them back to it.
 
-- **Once the order and the strategy are settled:** Core Experiences, to agree on the whole product before any part of it is designed. The line they paste names `roadmap.md`.
+- **Once the order and the strategy are settled:** Inspiration Board, to collect what great looks like for the problems under Now. The line they paste names `roadmap.md`.
+- **If they have a board for the product already:** Core Experiences, to agree on the whole product before any part of it is designed.
 - **If they have `core-experiences.md`, or they're only adding one feature:** Product Foundations, for the feature that takes on the first problem under Now. Name the problem in the line they paste, and leave the feature for them to fill in if they haven't said.
 
 ## Rules

@@ -100,8 +100,8 @@ Product Workflow takes your idea to a design that's ready to build, in seven ste
 | 1 | Get the idea down | Product Foundations |
 | 2 | See what's out there, and **approve your strategy** | Competitive Review |
 | 3 | Put the problems in order | Product Outcomes |
-| 4 | See the whole product | Core Experiences |
-| 5 | Collect what great looks like | Inspiration Board |
+| 4 | Collect what great looks like | Inspiration Board |
+| 5 | See the whole product | Core Experiences |
 | 6 | Design it, and **approve the design** | Design Direction |
 | 7 | Hand it off to be built | Design-to-Build Handoff |
 
