@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Inspiration library</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--bg:#fff;--fg:#111;--mut:#5c5c5c;--line:#d9d9d9;--card:#f4f4f4;--pick:#ffd60a}
+@media(prefers-color-scheme:dark){:root{--bg:#0e0e0e;--fg:#f2f2f2;--mut:#a3a3a3;--line:#333;--card:#1b1b1b}}
+:root[data-theme=light]{--bg:#fff;--fg:#111;--mut:#5c5c5c;--line:#d9d9d9;--card:#f4f4f4}
+:root[data-theme=dark]{--bg:#0e0e0e;--fg:#f2f2f2;--mut:#a3a3a3;--line:#333;--card:#1b1b1b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+button,input,select{font:inherit;color:inherit}
+main,header{max-width:1500px;margin:auto;padding:0 16px}
+h1{font-size:26px;margin:28px 0 4px}header p{margin:0 0 16px;color:var(--mut);max-width:62ch}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar>div{max-width:1500px;margin:auto;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px}
+.bar input,.bar select,.b{min-height:44px;border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:0 12px}
+.bar input{flex:1 1 180px;min-width:0}.bar select{flex:0 1 auto;min-width:0;max-width:100%}
+.seg{display:flex;gap:0}.seg .b{border-radius:0;margin-left:-1px}.seg .b:first-child{border-radius:6px 0 0 6px;margin:0}.seg .b:last-child{border-radius:0 6px 6px 0}.idea::before{content:"Try: ";font-weight:700}.c p.idea{color:var(--fg);margin-top:4px}.b{cursor:pointer}.b[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+#picks[aria-pressed=true],.star[aria-pressed=true]{background:var(--pick);color:#111;border-color:var(--pick)}
+#n{color:var(--mut);margin:14px 0;font-size:14px}
+#g{display:flex;gap:16px;align-items:flex-start;padding-bottom:60px}.col{flex:1;min-width:0;display:grid;gap:22px}
+.c{position:relative}.open{display:block;width:100%;padding:0;border:0;background:var(--card);border-radius:8px;overflow:hidden;cursor:zoom-in}
+.open img{display:block;width:100%;height:auto}
+.t{display:flex;gap:6px;align-items:flex-start;justify-content:space-between;margin-top:6px}.star{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);font-size:20px;cursor:pointer}
+.c h2{font-size:14px;margin:8px 0 2px}.c p{margin:0;font-size:13px;color:var(--mut)}
+:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+dialog{border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);padding:16px;width:min(1000px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto}
+dialog::backdrop{background:rgba(0,0,0,.7)}
+.d{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px}.d img{max-width:100%;max-height:78vh;width:auto;height:auto;margin:auto;border-radius:6px;display:block}
+.d h2{font-size:20px;margin:0 0 8px}.d dt{font-size:13px;color:var(--mut);margin-top:12px}.d dd{margin:0;overflow-wrap:anywhere}.d a{color:inherit}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+@media(max-width:640px){.d{grid-template-columns:1fr}.d img{max-height:58vh}#g{gap:10px}.bar{position:static}}
+</style></head><body>
+<header><h1>Inspiration library</h1><p><b>Patterns</b> are real screens that solve a problem like yours. <b>Sparks</b> are anything that gives you an idea to try. The notes are AI's read, so star the ones you agree with.</p></header>
+<div class="bar"><div>
+<div class="seg" role="group" aria-label="Patterns or sparks"><button class="b" data-u="pattern" aria-pressed="false">Patterns</button><button class="b" data-u="spark" aria-pressed="false">Sparks</button><button class="b" data-u="" aria-pressed="true">Both</button></div>
+<input id="q" type="search" placeholder="Search" aria-label="Search">
+<select id="t" aria-label="What it's great at"><option value="">Great at anything</option></select>
+<button class="b" id="picks" aria-pressed="false">★ My picks (0)</button>
+<button class="b" id="copy" hidden>Copy my picks</button></div></div>
+<main><p id="n" role="status">Loading…</p><div id="g"></div></main>
+<dialog id="dlg" aria-labelledby="dt"></dialog>
+<script type="application/json" id="data">__LIBRARY__</script>
+<script>
+const $=i=>document.getElementById(i),L={};
+const KEY='picks:'+location.pathname;let D=[],P=new Set,cur=[],at=0,only=false,use='';
+let own={};try{own=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const el=(t,p={},...k)=>{const e=document.createElement(t);for(const a in p)a in e?e[a]=p[a]:e.setAttribute(a,p[a]);e.append(...k);return e};
+function flip(id){P.has(id)?P.delete(id):P.add(id);own[id]=P.has(id);try{localStorage.setItem(KEY,JSON.stringify(own))}catch(e){}
+ document.querySelectorAll('.star').forEach(s=>{if(s.dataset.id===id)mark(s,id)});count()}
+function mark(s,id){const on=P.has(id);s.setAttribute('aria-pressed',on);s.textContent=on?'★':'☆'}
+function count(){$('picks').textContent=`★ My picks (${P.size})`;$('copy').hidden=!P.size}
+function star(d){const s=el('button',{className:'star','aria-label':'Pick '+d.title,onclick:()=>flip(d.id)});s.dataset.id=d.id;mark(s,d.id);return s}
+function draw(){const q=$('q').value.trim().toLowerCase(),t=$('t').value;
+ cur=D.filter(d=>(only?P.has(d.id):(!use||d.kind===use))&&(!t||d.tags.includes(t))&&(!q||[d.title,d.why,d.idea||'',d.source,...d.tags].join(' ').toLowerCase().includes(q)));
+ $('n').textContent=cur.length?only?`${cur.length} picked`:`${cur.length} ${use?use+'s':'patterns and sparks'}`.replace(/^1 (pattern|spark)s$/,'1 $1'):only&&!P.size?'No picks yet. Tap a star to add one.':'Nothing matches. Try fewer filters.';
+ const g=$('g'),w=g.clientWidth,n=w<640?2:Math.min(6,Math.max(3,Math.floor(w/235))),h=Array(n).fill(0),c=h.map(()=>el('div',{className:'col'}));
+ cur.forEach((d,i)=>{const j=h.indexOf(Math.min(...h));h[j]+=1;
+  c[j].append(el('article',{className:'c'},el('button',{className:'open','aria-label':'Open '+d.title,onclick:()=>show(i)},el('img',{src:'img/'+encodeURIComponent(d.img),loading:'lazy',alt:''})),el('div',{className:'t'},el('h2',{},d.title),star(d)),el('p',{},d.why),...(d.idea?[el('p',{className:'idea'},d.idea)]:[])))});
+ g.replaceChildren(...c)}
+function show(i){at=(i+cur.length)%cur.length;const d=cur[at],s=el('button',{className:'b star','aria-label':'Pick '+d.title,onclick:()=>flip(d.id)});s.dataset.id=d.id;mark(s,d.id);
+ $('dlg').replaceChildren(el('div',{className:'d'},el('img',{src:'img/'+encodeURIComponent(d.img),alt:d.title}),el('div',{},el('h2',{id:'dt'},d.title),el('div',{},d.why),...(d.idea?[el('p',{className:'idea'},d.idea)]:[]),
+ el('dl',{},el('dt',{},'Great at'),el('dd',{},d.tags.map(x=>x).join(', ')),el('dt',{},'From'),el('dd',{},d.url?el('a',{href:d.url,target:'_blank',rel:'noopener'},d.source):d.source),el('dt',{},'Kind'),el('dd',{},d.kind)),
+ el('div',{className:'row'},s,el('button',{className:'b',onclick:()=>show(at-1)},'Previous'),el('button',{className:'b',onclick:()=>show(at+1)},'Next'),el('button',{className:'b',onclick:()=>$('dlg').close()},'Close')))));
+ if(!$('dlg').open)$('dlg').showModal();$('dlg').scrollTop=0}
+$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
+$('dlg').onclose=()=>{if(only)draw()};
+$('dlg').onkeydown=e=>{if(e.key==='ArrowRight')show(at+1);if(e.key==='ArrowLeft')show(at-1)};
+$('q').oninput=$('t').onchange=draw;
+document.querySelectorAll('[data-u]').forEach(b=>b.onclick=()=>{use=b.dataset.u;document.querySelectorAll('[data-u]').forEach(x=>x.setAttribute('aria-pressed',x===b));if(only){only=false;$('picks').setAttribute('aria-pressed',false)}draw()});
+$('picks').onclick=e=>{only=!only;e.target.setAttribute('aria-pressed',only);draw()};
+$('copy').onclick=async e=>{const s=D.filter(d=>P.has(d.id)).map(d=>'- '+d.title+' ['+d.id+']').join('\n');try{await navigator.clipboard.writeText(s);e.target.textContent='Copied'}catch(x){$('dlg').replaceChildren(el('h2',{id:'dt'},'My picks'),el('pre',{style:'white-space:pre-wrap'},s),el('button',{className:'b',onclick:()=>$('dlg').close()},'Close'));$('dlg').showModal()}setTimeout(()=>e.target.textContent='Copy my picks',1500)};
+let rw=innerWidth;onresize=()=>{if(innerWidth!==rw){rw=innerWidth;draw()}};
+D=JSON.parse($('data').textContent);
+// A star changed in this browser wins over the one saved in the library.
+D.filter(d=>own[d.id]??d.starred).forEach(d=>P.add(d.id));
+[...new Set(D.flatMap(d=>d.tags))].sort().forEach(t=>$('t').append(el('option',{value:t},t)));count();draw();
+</script></body></html>

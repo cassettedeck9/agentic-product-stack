@@ -1,0 +1,182 @@
+{
+  "schema_version": 2,
+  "messages": [
+    {
+      "id": "m1",
+      "text": "The Overview in Option One feels quiet and clear. I like that. The Accounts list feels too flat though; I lose track of which bank owns what. Keep accounts grouped by institution in the new direction."
+    },
+    {
+      "id": "m2",
+      "text": "For Option Two, Connection Health is really helpful when something needs attention. Don't make the healthy page feel like a troubleshooting screen. Only elevate the warning when there is an actionable issue."
+    },
+    {
+      "id": "m3",
+      "text": "Option Three is the strongest for Accounts. Definitely keep the institution grouping. But don't hide reconnection inside an expanded account detail. Recovery should stay visible at the bank level."
+    },
+    {
+      "id": "m4",
+      "text": "Option Four's Management Details are useful, but I don't want them ahead of Accounts. Put access and removal details in a secondary place that is easy to find. I don't need all the explanation on the main page."
+    },
+    {
+      "id": "m5",
+      "text": "Option Five has a nice compact Overview, but the counts might repeat what I already see. I'm not sure we need them. I do want Link Account to remain easy to find. Don't make me go into a bank's detail page to add a different bank."
+    }
+  ],
+  "options": [
+    {
+      "id": "option-1",
+      "status": "reviewed",
+      "viewed_revision": 1,
+      "message_ids": [
+        "m1"
+      ]
+    },
+    {
+      "id": "option-2",
+      "status": "reviewed",
+      "viewed_revision": 1,
+      "message_ids": [
+        "m2"
+      ]
+    },
+    {
+      "id": "option-3",
+      "status": "reviewed",
+      "viewed_revision": 1,
+      "message_ids": [
+        "m3"
+      ]
+    },
+    {
+      "id": "option-4",
+      "status": "reviewed",
+      "viewed_revision": 1,
+      "message_ids": [
+        "m4"
+      ]
+    },
+    {
+      "id": "option-5",
+      "status": "reviewed",
+      "viewed_revision": 1,
+      "message_ids": [
+        "m5"
+      ]
+    }
+  ],
+  "feedback": [
+    {
+      "id": "F1",
+      "message_id": "m1",
+      "quote": "The Overview in Option One feels quiet and clear. I like that.",
+      "scopes": [
+        {
+          "option": "option-1",
+          "section": "overview"
+        }
+      ],
+      "interpretation": "Preserve a quiet orientation; liking it does not require copying it.",
+      "strength": "preference",
+      "treatment": "keep"
+    },
+    {
+      "id": "F2",
+      "message_id": "m1",
+      "quote": "Keep accounts grouped by institution in the new direction.",
+      "scopes": [
+        {
+          "option": "option-1",
+          "section": "accounts"
+        }
+      ],
+      "interpretation": "Group the account collection by institution.",
+      "strength": "direction",
+      "treatment": "keep"
+    },
+    {
+      "id": "F3",
+      "message_id": "m2",
+      "quote": "Only elevate the warning when there is an actionable issue.",
+      "scopes": [
+        {
+          "option": "option-2",
+          "section": "connection-health"
+        }
+      ],
+      "interpretation": "Conditional attention, not a permanent warning-dominated structure.",
+      "strength": "direction",
+      "treatment": "change"
+    },
+    {
+      "id": "F4",
+      "message_id": "m3",
+      "quote": "Definitely keep the institution grouping.",
+      "scopes": [
+        {
+          "option": "option-3",
+          "section": "accounts"
+        }
+      ],
+      "interpretation": "Retain the institution object relationship.",
+      "strength": "direction",
+      "treatment": "keep"
+    },
+    {
+      "id": "F5",
+      "message_id": "m3",
+      "quote": "Recovery should stay visible at the bank level.",
+      "scopes": [
+        {
+          "option": "option-3",
+          "section": "connection-health"
+        }
+      ],
+      "interpretation": "Do not bury bank-level recovery inside account detail.",
+      "strength": "direction",
+      "treatment": "keep"
+    },
+    {
+      "id": "F6",
+      "message_id": "m4",
+      "quote": "Put access and removal details in a secondary place that is easy to find.",
+      "scopes": [
+        {
+          "option": "option-4",
+          "section": "management-details"
+        }
+      ],
+      "interpretation": "Keep details discoverable but secondary to accounts.",
+      "strength": "direction",
+      "treatment": "change"
+    },
+    {
+      "id": "F7",
+      "message_id": "m5",
+      "quote": "I'm not sure we need them.",
+      "scopes": [
+        {
+          "option": "option-5",
+          "section": "overview"
+        }
+      ],
+      "interpretation": "Summary counts may be redundant; this is tentative rather than a removal mandate.",
+      "strength": "uncertainty",
+      "treatment": "explore"
+    },
+    {
+      "id": "F8",
+      "message_id": "m5",
+      "quote": "Don't make me go into a bank's detail page to add a different bank.",
+      "scopes": [
+        {
+          "option": "option-5",
+          "section": "link-account"
+        }
+      ],
+      "interpretation": "Keep linking another institution available on the main page.",
+      "strength": "direction",
+      "treatment": "keep"
+    }
+  ],
+  "illustrative": true
+}

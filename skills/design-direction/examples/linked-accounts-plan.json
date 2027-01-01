@@ -1,0 +1,339 @@
+{
+  "schema_version": 2,
+  "kind": "exploration",
+  "illustrative": true,
+  "title": "Manage Linked Accounts — five rough structures",
+  "scenario": "Existing customer: Cedar Bank needs attention; Harbor Bank is connected. Three linked accounts across two institutions.",
+  "fixtures": [
+    "Cedar Bank: Checking ending 1204 and Savings ending 5590; connection needs attention.",
+    "Harbor Bank: Checking ending 3408; connection healthy.",
+    "All names and account suffixes are fictional. Actions are design proposals, not implemented functionality."
+  ],
+  "essential_requirements": [
+    {
+      "id": "R1",
+      "text": "Identify the three linked accounts and their institutions."
+    },
+    {
+      "id": "R2",
+      "text": "Recognize which institution needs attention and discover a relevant recovery path."
+    },
+    {
+      "id": "R3",
+      "text": "Discover how to link another institution."
+    },
+    {
+      "id": "R4",
+      "text": "Find access/management details at the appropriate institution scope."
+    }
+  ],
+  "section_registry": {
+    "overview": {
+      "name": "Overview",
+      "purpose": "Orient the customer without duplicating the account collection."
+    },
+    "connection-health": {
+      "name": "Connection Health",
+      "purpose": "Explain connection status and the scope of a needed action."
+    },
+    "accounts": {
+      "name": "Accounts",
+      "purpose": "Identify the linked accounts and their relationship to institutions."
+    },
+    "link-account": {
+      "name": "Link Account",
+      "purpose": "Start linking another institution."
+    },
+    "management-details": {
+      "name": "Management Details",
+      "purpose": "Find access information and connection-management consequences."
+    }
+  },
+  "concepts": [
+    {
+      "id": "option-1",
+      "name": "Familiar List",
+      "hypothesis": "Use individual accounts as the primary objects, with a quiet orientation and separate connection guidance.",
+      "tradeoff": "Easy account scanning; the relationship between a bank-level issue and its two accounts may be less obvious.",
+      "covers": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "sections": [
+        {
+          "section": "overview",
+          "body": [
+            "Linked accounts",
+            "See and manage your connections"
+          ]
+        },
+        {
+          "section": "accounts",
+          "body": [
+            "Cedar checking · 1204",
+            "Cedar savings · 5590",
+            "Harbor checking · 3408"
+          ]
+        },
+        {
+          "section": "connection-health",
+          "body": [
+            "Cedar needs attention · affects 2 accounts",
+            "Reconnect Cedar",
+            "Harbor connected"
+          ]
+        },
+        {
+          "section": "link-account",
+          "body": [
+            "Link another bank"
+          ]
+        },
+        {
+          "section": "management-details",
+          "body": [
+            "Manage Cedar / Manage Harbor",
+            "View access and removal details"
+          ]
+        }
+      ],
+      "critical_companions": []
+    },
+    {
+      "id": "option-2",
+      "name": "Attention First",
+      "hypothesis": "Organize the page around the immediate recovery task, followed by the full account collection.",
+      "tradeoff": "Makes the next action clear, but a permanent warning-first hierarchy could overstate problems in a healthy session.",
+      "covers": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "sections": [
+        {
+          "section": "connection-health",
+          "body": [
+            "Cedar connection needs attention",
+            "Checking 1204 + Savings 5590 affected",
+            "Reconnect Cedar"
+          ]
+        },
+        {
+          "section": "accounts",
+          "body": [],
+          "groups": [
+            {
+              "label": "Cedar Bank",
+              "body": [
+                "Checking · 1204",
+                "Savings · 5590"
+              ]
+            },
+            {
+              "label": "Harbor Bank · connected",
+              "body": [
+                "Checking · 3408"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "link-account",
+          "body": [
+            "Link another bank"
+          ]
+        },
+        {
+          "section": "management-details",
+          "body": [
+            "Manage access by institution",
+            "Cedar / Harbor details"
+          ]
+        }
+      ],
+      "critical_companions": []
+    },
+    {
+      "id": "option-3",
+      "name": "Institution Hub",
+      "hypothesis": "Group accounts, health and management under the institution that owns the connection.",
+      "tradeoff": "The scope of each action is clearer; repeating institution metadata could make large collections longer.",
+      "covers": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "sections": [
+        {
+          "section": "overview",
+          "body": [
+            "Your connected institutions"
+          ]
+        },
+        {
+          "section": "link-account",
+          "body": [
+            "Link another bank"
+          ]
+        },
+        {
+          "section": "accounts",
+          "body": [],
+          "groups": [
+            {
+              "label": "Cedar Bank · needs attention",
+              "body": [
+                "Checking · 1204",
+                "Savings · 5590",
+                "Reconnect Cedar / Manage Cedar"
+              ]
+            },
+            {
+              "label": "Harbor Bank · connected",
+              "body": [
+                "Checking · 3408",
+                "Manage Harbor"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "management-details",
+          "body": [
+            "Manage bank → access and removal details"
+          ]
+        }
+      ],
+      "critical_companions": []
+    },
+    {
+      "id": "option-4",
+      "name": "Control First",
+      "hypothesis": "Lead with institution-level control and access information before account and connection details.",
+      "tradeoff": "Makes controls discoverable, but routine account checks must pass secondary information.",
+      "covers": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "sections": [
+        {
+          "section": "management-details",
+          "body": [
+            "Review access and connection controls"
+          ],
+          "groups": [
+            {
+              "label": "Cedar Bank",
+              "body": [
+                "Access details / removal consequences"
+              ]
+            },
+            {
+              "label": "Harbor Bank",
+              "body": [
+                "Access details / removal consequences"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "accounts",
+          "body": [],
+          "groups": [
+            {
+              "label": "Cedar Bank",
+              "body": [
+                "Checking · 1204",
+                "Savings · 5590"
+              ]
+            },
+            {
+              "label": "Harbor Bank",
+              "body": [
+                "Checking · 3408"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "connection-health",
+          "body": [
+            "Cedar needs attention → Reconnect",
+            "Harbor connected"
+          ]
+        },
+        {
+          "section": "link-account",
+          "body": [
+            "Link another bank"
+          ]
+        }
+      ],
+      "critical_companions": []
+    },
+    {
+      "id": "option-5",
+      "name": "Overview Then Detail",
+      "hypothesis": "Start with a compact connection overview and keep detailed management one level deeper.",
+      "tradeoff": "Reduces initial density, but extra navigation can hide details and repeat summary information.",
+      "covers": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "sections": [
+        {
+          "section": "overview",
+          "body": [
+            "2 institutions · 3 accounts",
+            "1 connection needs attention"
+          ]
+        },
+        {
+          "section": "connection-health",
+          "body": [
+            "Cedar needs attention → Reconnect"
+          ]
+        },
+        {
+          "section": "accounts",
+          "body": [],
+          "groups": [
+            {
+              "label": "Open Cedar Bank",
+              "body": [
+                "Checking 1204 · Savings 5590"
+              ]
+            },
+            {
+              "label": "Open Harbor Bank · connected",
+              "body": [
+                "Checking 3408"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "link-account",
+          "body": [
+            "Link another bank"
+          ]
+        },
+        {
+          "section": "management-details",
+          "body": [
+            "Institution detail → access and management"
+          ]
+        }
+      ],
+      "critical_companions": []
+    }
+  ]
+}

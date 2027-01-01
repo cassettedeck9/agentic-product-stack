@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "kind": "figma_return",
+  "status": "pending",
+  "observed_at": "",
+  "export_record_sha256": "",
+  "frame_url": "",
+  "file_key": "",
+  "node_id": "",
+  "selected_by_user": "",
+  "source_option": null,
+  "derivation": "",
+  "fresh_inspection": {
+    "read_current_frame": false,
+    "design_context_ref": "",
+    "screenshot_ref": "",
+    "structure_ref": ""
+  },
+  "snapshot": {
+    "path": "returned-snapshot.json",
+    "sha256": ""
+  },
+  "changes": [],
+  "task_recheck_completed": false,
+  "unresolved_blockers": [],
+  "next_action": "awaiting_return_approval",
+  "app_writes_authorized": false
+}

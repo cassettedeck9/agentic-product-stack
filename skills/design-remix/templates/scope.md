@@ -1,0 +1,16 @@
+# Design Remix scope: [product or program]
+
+**Status:** Draft / Confirmed · **Date:** [date]
+
+- **Customer and purpose:** [who this is for and what should improve]
+- **Feature areas:** [list, in priority order]
+- **Starting with:** [one feature area]
+- **Customer jobs:** [jobs within the starting area]
+- **Competitors:** [direct] · **Also learn from:** [adjacent or analogous]
+- **Reference sources:** [library, screenshots, public pages; access confirmed or not]
+- **Design system source:** [location, or "not yet available"]
+- **Platform and screen size:** [for example, iOS at 390 px]
+- **Output format and location:** [HTML pages in the feature's `remix/` folder]
+- **Related strategy:** [Product Foundations or other links]
+- **Out of scope:** [list]
+- **Open questions:** [list]

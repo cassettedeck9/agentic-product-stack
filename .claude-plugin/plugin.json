@@ -1,0 +1,16 @@
+{
+  "name": "product-skills",
+  "description": "Twelve skills that help you decide what to build, design it and hand it off. AI does the work, and you make the decisions.",
+  "author": {
+    "name": "Brenden Fitzgerald"
+  },
+  "homepage": "https://cassettedeck9.github.io/product-skills/",
+  "repository": "https://github.com/cassettedeck9/agentic-product-stack",
+  "keywords": [
+    "product-strategy",
+    "product-management",
+    "design",
+    "roadmap",
+    "ux"
+  ]
+}

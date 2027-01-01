@@ -1,0 +1,36 @@
+# Design Direction
+
+**Explore the possibilities. Keep the design yours.**
+
+A designer-led way to get from a design problem to a finished screen. AI researches and draws five rough layouts, you critique them, and together you shape a sixth.
+
+## The experience
+
+- Begin at **product-wide**, **end-to-end feature**, or **bounded experience** scope. Read linked strategy and any applicable specification; no starting wireframe is required.
+- Ask no more than **six adaptive, open-ended questions** one at a time; respect prior decisions.
+- Research **experience/content** and **structure/presentation**, using authorized reference tools and direct, adjacent, or analogous examples; make borrow/adapt/reject choices explicit.
+- Develop **five meaningfully divergent rough structures** from the same essentials; capture narrated critique and obtain synthesis approval before drawing **Option Six**.
+- Check real customer task scenarios, obtain distinct visual-work approval, refine and conduct embedded design critique.
+- When a write-capable Figma connection is available and authorized, export the six actual options as **editable design layers**, verify the result, and stop for human fine-tuning.
+- On return, freshly inspect the chosen final frame, reconcile accepted changes into the specification, and prepare a build handoff. **No app writes are authorized by design approval alone.**
+
+## Usage
+
+Type `/design-direction` in Claude Code, or ask Codex to use the Design Direction skill. Session work is saved in your project, in the feature's own `direction/` folder beside its strategy. One "Current design" link in the product wiki's `INDEX.md` always opens the latest agreed design.
+
+## What you need
+
+Nothing extra for research and rough layouts. The helper scripts use Python 3.10 or later, with nothing to install. Figma and Mobbin are separate: connect them yourself if you want editable Figma layers or Mobbin's examples. A Figma connection that can only read can't create layers.
+
+## Known limits
+
+- It brings back one finished Figma frame, so a flow with several screens takes more than one pass.
+- Approving a design doesn't approve building it.
+
+## Install
+
+Copy this whole folder to one of these places, then start a new session:
+
+- `~/.claude/skills/design-direction/` to use it in every project on your computer
+- `<your-project>/.claude/skills/design-direction/` to share it with one project
+- `<your-project>/.agents/skills/design-direction/` for Codex

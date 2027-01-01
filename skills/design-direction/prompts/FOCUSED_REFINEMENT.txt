@@ -1,0 +1,11 @@
+/design-direction refine <screen-slug>
+
+Use the existing approved design as the baseline. I want a bounded refinement of
+<named section and issue>. Keep <fixed requirements, grouping and other decisions> intact.
+
+Inspect the baseline and confirm the scope with me before changing it. Reuse our research;
+only propose a targeted search if it could change this decision. Show one proposed revision
+at the current fidelity, then let me dictate feedback. Do not restart intake or five concepts.
+
+Preserve the editable Figma handoff and final-frame return. Ask separately before modifying
+Figma or my native application. Refinement is not build authorization.

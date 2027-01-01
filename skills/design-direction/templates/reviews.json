@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "messages": [],
+  "options": [
+    {
+      "id": "option-1",
+      "status": "pending",
+      "viewed_revision": null,
+      "message_ids": []
+    },
+    {
+      "id": "option-2",
+      "status": "pending",
+      "viewed_revision": null,
+      "message_ids": []
+    },
+    {
+      "id": "option-3",
+      "status": "pending",
+      "viewed_revision": null,
+      "message_ids": []
+    },
+    {
+      "id": "option-4",
+      "status": "pending",
+      "viewed_revision": null,
+      "message_ids": []
+    },
+    {
+      "id": "option-5",
+      "status": "pending",
+      "viewed_revision": null,
+      "message_ids": []
+    }
+  ],
+  "feedback": []
+}

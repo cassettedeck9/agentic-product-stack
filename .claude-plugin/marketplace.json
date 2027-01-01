@@ -1,0 +1,14 @@
+{
+  "name": "agentic-product-stack",
+  "description": "Product skills for Claude Code and Codex, by Brenden Fitzgerald.",
+  "owner": {
+    "name": "Brenden Fitzgerald"
+  },
+  "plugins": [
+    {
+      "name": "product-skills",
+      "source": "./",
+      "description": "Twelve skills that help you decide what to build, design it and hand it off."
+    }
+  ]
+}

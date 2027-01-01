@@ -1,0 +1,9 @@
+/design-direction return-from-figma <screen-slug> <link-to-my-final-Figma-frame>
+
+I've finished my refinements in Figma. Use this specific frame as my proposed final design.
+Read its current design structure and screenshot through the Figma MCP; do not use the
+older local Option Six as the build source. Summarize meaningful changes and flag any
+conflicts with our agreed customer tasks or requirements.
+
+Confirm the exact frame and implementation plan with me. Do not change my app until I
+explicitly authorize the proposed file changes.

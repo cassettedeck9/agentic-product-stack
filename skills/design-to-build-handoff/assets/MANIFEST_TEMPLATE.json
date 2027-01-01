@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "feature": "FEATURE_SLUG",
+  "design_version": "v1",
+  "prepared_at": "YYYY-MM-DD",
+  "status": "BLOCKED_ASSETS",
+  "approval": "pending",
+  "package_files": [
+    "DESIGN_HANDOFF.md",
+    "DECISION_LOG.md",
+    "CLAUDE_CODE_KICKOFF.md"
+  ],
+  "artifacts": [
+    {
+      "path": "prototype/approved-prototype.html",
+      "role": "approved_source",
+      "required": true,
+      "status": "missing",
+      "sha256": null,
+      "provenance": "Approved design output — recover original, do not recreate as the original"
+    },
+    {
+      "path": "reference/approved-mobile.png",
+      "role": "final_render",
+      "required": true,
+      "status": "missing",
+      "sha256": null,
+      "provenance": "Final-version render, not an inspiration image"
+    }
+  ],
+  "notes": "Set status to READY_FOR_SPEC only after verifying assets, documenting any approved exceptions, and passing manual review."
+}

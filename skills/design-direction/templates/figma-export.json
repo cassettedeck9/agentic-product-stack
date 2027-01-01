@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "kind": "figma_export",
+  "status": "pending",
+  "observed_at": "",
+  "method": "",
+  "destination": {
+    "file_url": "",
+    "page_node_id": "",
+    "user_authorization": ""
+  },
+  "source_revisions": {
+    "SYNTHESIS": 0,
+    "STRUCTURE": 0,
+    "VISUAL": 0
+  },
+  "options": [
+    {
+      "option_id": 1,
+      "title": "",
+      "source_artifact": "",
+      "source_sha256": "",
+      "frame_url": "",
+      "node_id": "",
+      "fidelity": "rough",
+      "section_names": [],
+      "editability": {
+        "native_text": false,
+        "separate_ui_layers": false,
+        "named_sections": false,
+        "layout_editable": false,
+        "fonts_checked": false,
+        "resize_checked": false,
+        "not_flattened": false,
+        "auto_layout": "unchecked",
+        "layout_exception": "",
+        "node_inspection_ref": "",
+        "visual_inspection_ref": "",
+        "unresolved_issues": []
+      }
+    },
+    {
+      "option_id": 2,
+      "title": "",
+      "source_artifact": "",
+      "source_sha256": "",
+      "frame_url": "",
+      "node_id": "",
+      "fidelity": "rough",
+      "section_names": [],
+      "editability": {
+        "native_text": false,
+        "separate_ui_layers": false,
+        "named_sections": false,
+        "layout_editable": false,
+        "fonts_checked": false,
+        "resize_checked": false,
+        "not_flattened": false,
+        "auto_layout": "unchecked",
+        "layout_exception": "",
+        "node_inspection_ref": "",
+        "visual_inspection_ref": "",
+        "unresolved_issues": []
+      }
+    },
+    {
+      "option_id": 3,
+      "title": "",
+      "source_artifact": "",
+      "source_sha256": "",
+      "frame_url": "",
+      "node_id": "",
+      "fidelity": "rough",
+      "section_names": [],
+      "editability": {
+        "native_text": false,
+        "separate_ui_layers": false,
+        "named_sections": false,
+        "layout_editable": false,
+        "fonts_checked": false,
+        "resize_checked": false,
+        "not_flattened": false,
+        "auto_layout": "unchecked",
+        "layout_exception": "",
+        "node_inspection_ref": "",
+        "visual_inspection_ref": "",
+        "unresolved_issues": []
+      }
+    },
+    {
+      "option_id": 4,
+      "title": "",
+      "source_artifact": "",
+      "source_sha256": "",
+      "frame_url": "",
+      "node_id": "",
+      "fidelity": "rough",
+      "section_names": [],
+      "editability": {
+        "native_text": false,
+        "separate_ui_layers": false,
+        "named_sections": false,
+        "layout_editable": false,
+        "fonts_checked": false,
+        "resize_checked": false,
+        "not_flattened": false,
+        "auto_layout": "unchecked",
+        "layout_exception": "",
+        "node_inspection_ref": "",
+        "visual_inspection_ref": "",
+        "unresolved_issues": []
+      }
+    },
+    {
+      "option_id": 5,
+      "title": "",
+      "source_artifact": "",
+      "source_sha256": "",
+      "frame_url": "",
+      "node_id": "",
+      "fidelity": "rough",
+      "section_names": [],
+      "editability": {
+        "native_text": false,
+        "separate_ui_layers": false,
+        "named_sections": false,
+        "layout_editable": false,
+        "fonts_checked": false,
+        "resize_checked": false,
+        "not_flattened": false,
+        "auto_layout": "unchecked",
+        "layout_exception": "",
+        "node_inspection_ref": "",
+        "visual_inspection_ref": "",
+        "unresolved_issues": []
+      }
+    },
+    {
+      "option_id": 6,
+      "title": "",
+      "source_artifact": "",
+      "source_sha256": "",
+      "frame_url": "",
+      "node_id": "",
+      "fidelity": "rough",
+      "section_names": [],
+      "editability": {
+        "native_text": false,
+        "separate_ui_layers": false,
+        "named_sections": false,
+        "layout_editable": false,
+        "fonts_checked": false,
+        "resize_checked": false,
+        "not_flattened": false,
+        "auto_layout": "unchecked",
+        "layout_exception": "",
+        "node_inspection_ref": "",
+        "visual_inspection_ref": "",
+        "unresolved_issues": []
+      }
+    }
+  ],
+  "unresolved_blockers": [],
+  "next_action": "awaiting_designer_refinement",
+  "app_writes_authorized": false
+}

@@ -1,0 +1,141 @@
+{
+  "schema_version": 2,
+  "kind": "synthesis",
+  "illustrative": true,
+  "title": "Manage Linked Accounts — illustrative Option Six",
+  "scenario": "Existing customer: Cedar Bank needs attention; Harbor Bank is connected. Three linked accounts across two institutions.",
+  "fixtures": [
+    "Cedar Bank: Checking ending 1204 and Savings ending 5590; connection needs attention.",
+    "Harbor Bank: Checking ending 3408; connection healthy.",
+    "All names and account suffixes are fictional. Actions are design proposals, not implemented functionality."
+  ],
+  "essential_requirements": [
+    {
+      "id": "R1",
+      "text": "Identify the three linked accounts and their institutions."
+    },
+    {
+      "id": "R2",
+      "text": "Recognize which institution needs attention and discover a relevant recovery path."
+    },
+    {
+      "id": "R3",
+      "text": "Discover how to link another institution."
+    },
+    {
+      "id": "R4",
+      "text": "Find access/management details at the appropriate institution scope."
+    }
+  ],
+  "section_registry": {
+    "overview": {
+      "name": "Overview",
+      "purpose": "Orient the customer without duplicating the account collection."
+    },
+    "connection-health": {
+      "name": "Connection Health",
+      "purpose": "Explain connection status and the scope of a needed action."
+    },
+    "accounts": {
+      "name": "Accounts",
+      "purpose": "Identify the linked accounts and their relationship to institutions."
+    },
+    "link-account": {
+      "name": "Link Account",
+      "purpose": "Start linking another institution."
+    },
+    "management-details": {
+      "name": "Management Details",
+      "purpose": "Find access information and connection-management consequences."
+    }
+  },
+  "concepts": [
+    {
+      "id": "option-6",
+      "name": "Institution Groups, Conditional Attention",
+      "hypothesis": "Group accounts by bank, surface the one actionable connection issue, and keep management details secondary.",
+      "tradeoff": "Grouping adds some length, but preserves action scope without making controls dominate normal use.",
+      "covers": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "sections": [
+        {
+          "section": "overview",
+          "body": [
+            "Linked accounts"
+          ]
+        },
+        {
+          "section": "connection-health",
+          "body": [
+            "Cedar needs attention · 2 accounts affected",
+            "Reconnect Cedar"
+          ]
+        },
+        {
+          "section": "accounts",
+          "body": [],
+          "groups": [
+            {
+              "label": "Cedar Bank",
+              "body": [
+                "Checking · 1204",
+                "Savings · 5590",
+                "Manage Cedar"
+              ]
+            },
+            {
+              "label": "Harbor Bank · connected",
+              "body": [
+                "Checking · 3408",
+                "Manage Harbor"
+              ]
+            }
+          ]
+        },
+        {
+          "section": "link-account",
+          "body": [
+            "Link another bank"
+          ]
+        },
+        {
+          "section": "management-details",
+          "body": [
+            "Manage bank → access details and consequences"
+          ]
+        }
+      ],
+      "critical_companions": [
+        {
+          "name": "No connections yet",
+          "why_decision_relevant": "Checks whether the first-time linking task still has a clear path when the main collection does not exist; shown only for the selected direction.",
+          "sections": [
+            {
+              "section": "overview",
+              "body": [
+                "Linked accounts",
+                "No banks connected yet"
+              ]
+            },
+            {
+              "section": "link-account",
+              "body": [
+                "Link your first bank"
+              ]
+            },
+            {
+              "section": "management-details",
+              "body": [
+                "Explain what linking provides and what access is requested; confirm real behavior before final copy."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
