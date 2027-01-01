@@ -172,6 +172,6 @@ Or [open an issue](https://github.com/cassettedeck9/agentic-product-stack/issues
 
 ## About
 
-Made by Brenden Fitzgerald. A license that says how you can use and share these is coming soon.
+Made by Brenden Fitzgerald. There is no open-source license for now.
 
 The skills stop at a design that's ready to build. For writing specs, tickets and code, the workflow uses [Matt Pocock's skills](https://github.com/mattpocock/skills), which are separate and have their own license. Product names mentioned here belong to their owners, and none of them endorse this project.
