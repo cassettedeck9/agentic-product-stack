@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:#111;font:15px/1.5 "JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+main{max-width:1440px;margin:auto;padding:40px 24px 80px}
+h1{font-size:34px;line-height:1.1;margin:0 0 14px}h2{font-size:26px;line-height:1.2;margin:0 0 14px}p{margin:0 0 6px}a{color:inherit}
+small{display:block;font-size:12px;color:#666}
+.how{margin:22px 0 14px;font-size:13px}.how b{background:#ffe600;padding:1px 6px}
+.row-of{display:grid;grid-template-columns:repeat(__COUNT__,minmax(158px,1fr));grid-template-rows:auto auto;gap:0 14px;border-top:3px solid #111;padding:18px 3px 3px;overflow-x:auto}
+.exp{display:grid;grid-row:1/-1;grid-template-rows:subgrid}
+button{font:inherit;color:#111;text-align:left;background:#fff;border:1px solid #111;padding:12px;cursor:pointer;display:flex;flex-direction:column;position:relative}
+button:before{content:"";position:absolute;top:-19px;left:50%;height:18px;border-left:3px solid #111}
+button b{font-size:16px;line-height:1.25;margin:2px 0 8px}button span{font-size:13px;line-height:1.45;margin-bottom:14px}.order{margin-top:auto}
+.best b{background:#ffe600;align-self:flex-start;padding:1px 6px;margin-left:-6px}
+button[aria-pressed=true]{outline:3px solid #111}button:focus-visible{outline:3px dashed #111;outline-offset:2px}
+.screens{padding-top:22px;display:flex;flex-direction:column;align-items:center}
+figure{margin:0 0 34px;width:150px;position:relative}figcaption{font-size:12px;line-height:1.35;text-align:center;margin-top:8px}
+figure+figure:before{content:"↓";position:absolute;top:-29px;left:0;right:0;text-align:center;font-size:16px;line-height:1}
+figure.other:before{content:"or";font-size:12px;color:#666;top:-26px}
+.screen{height:250px;border:2px solid #111;border-radius:16px;padding:22px 12px 12px;display:flex;flex-direction:column;gap:8px;overflow:hidden}
+.screen i{display:block;flex:none;border-radius:4px;background:#ddd}
+.screen .title{height:14px;width:70%;background:#aaa}
+.screen .text{height:22px;background:repeating-linear-gradient(#ddd 0 7px,#fff 7px 14px)}
+.screen .field,.screen .second,.screen .row{height:26px;border:1.5px solid #aaa;background:#fff}
+.screen .button{height:26px;background:#111}.screen .card{height:78px}.screen .gap{height:44px;background:none}
+.screen .row{border-width:0 0 1.5px;border-radius:0}
+.screen .row:after,.screen .switch:after{content:"";display:block;height:8px;width:65%;background:#ddd;margin-top:8px}
+.screen .switch{height:26px;background:none;position:relative}
+.screen .switch:before{content:"";position:absolute;right:0;top:4px;width:26px;height:14px;border-radius:9px;background:#aaa}
+.screen .tick{width:38px;height:38px;border-radius:50%;border:2px solid #aaa;background:#fff;align-self:center}
+.screen .keys{height:76px;margin:auto -12px -12px;border-radius:0;background:repeating-linear-gradient(90deg,#ccc 0 11px,transparent 11px 14.6px) 1.5px 0,#eee;border:solid #eee;border-width:8px 3px}
+.computer figure{width:100%;max-width:230px}.computer .screen{height:150px;border-radius:6px;padding:16px 14px 10px;gap:7px}
+.computer .screen .card{height:38px}.computer .screen .button,.computer .screen .second{width:45%;height:20px}.computer .screen .gap{height:14px}.computer .screen .keys{display:none}.computer .screen .row{height:18px}.computer .screen .row:after{margin-top:4px}
+.leads{font-size:12px;line-height:1.4;text-align:center;border-top:1px solid #111;padding-top:8px;width:100%}
+section{display:none;margin-top:48px;border-top:3px solid #111;padding-top:18px}section.on{display:block}.back{float:right;font-size:13px}
+dl{display:grid;grid-template-columns:200px 1fr;margin:0}dt,dd{margin:0;padding:9px 0;border-top:1px solid #ddd}dt{color:#666}
+.open{margin-top:48px;border-top:3px solid #111;padding-top:18px}.open ul{margin:0;padding-left:20px}.open li{margin:6px 0}
+@media(max-width:900px){
+main{padding:24px 16px 60px}h1{font-size:26px}
+.row-of{grid-template-columns:1fr;grid-template-rows:none;gap:10px;border-top:0;border-left:3px solid #111;padding:3px 3px 3px 16px;overflow:visible}
+.exp{display:block;grid-row:auto}.exp button{width:100%}button span{margin-bottom:8px}
+button:before{top:24px;left:-17px;height:0;width:16px;border-left:0;border-top:3px solid #111}
+.screens{flex-direction:row;align-items:flex-start;gap:30px;overflow-x:auto;padding:14px 0 18px}
+figure,.computer figure{flex:none;width:130px;margin:0}.screen{height:220px}.computer figure{width:200px}
+figure+figure:before{content:"→";top:100px;left:-30px;right:auto;width:30px}figure.other:before{top:102px}.computer figure+figure:before{top:66px}
+.leads{flex:none;width:110px;border:0;text-align:left;margin-top:80px}.computer .leads{margin-top:50px}
+dl{display:block}dt{padding-bottom:0}dd{border:0;padding-top:0}
+}
+</style>
+</head>
+<body>
+<main id="top" class="__SHAPE__">
+<h1>__TITLE__</h1>
+<p>__PROMISE__</p>
+<p><small>__STATUS__</small></p>
+<p class="how">Everything this product needs, in the order someone meets it. The blank screens show what's in each one, not how it will look. Pick an experience to read more. <b>Yellow</b> is where you choose to be the best.</p>
+<div class="row-of">__ROW__</div>
+__PANELS__
+<div class="open"><h2>Still open</h2><ul>__OPEN__</ul></div>
+</main>
+<script>
+const all=s=>document.querySelectorAll(s);
+all('button').forEach(b=>b.onclick=()=>{
+  all('button').forEach(o=>o.setAttribute('aria-pressed',o===b));
+  all('section').forEach(s=>s.classList.toggle('on',s.dataset.i===b.dataset.i));
+  document.querySelector('section.on').scrollIntoView({behavior:'smooth'});
+});
+</script>
+</body>
+</html>

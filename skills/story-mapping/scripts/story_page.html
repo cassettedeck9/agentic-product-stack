@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:#111;font:15px/1.5 "JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+main{max-width:1440px;margin:auto;padding:40px 24px 80px}
+h1{font-size:34px;line-height:1.1;margin:0 0 14px}p{margin:0 0 6px}a{color:inherit}small{font-size:12px;color:#666}
+.back{font-size:13px;margin-bottom:18px}.how{margin:22px 0 14px;font-size:13px}.how b{background:#ffe600;padding:1px 6px}
+dl{display:grid;grid-template-columns:110px 1fr;margin:18px 0 0}dt,dd{margin:0;padding:7px 0;border-top:1px solid #ddd}dt{color:#666}
+.map{display:grid;grid-template-columns:130px repeat(__COUNT__,minmax(180px,1fr));grid-template-rows:repeat(5,auto);border-top:3px solid #111;border-bottom:1px solid #111;overflow-x:auto}
+.col{display:grid;grid-row:1/-1;grid-template-rows:subgrid;border-left:1px solid #ddd}.labels{border:0}
+.col>*{margin:0;padding:12px;border-bottom:1px solid #ddd;font-size:14px;line-height:1.45}.col>:last-child{border-bottom:0}
+.col h2{font-size:16px;line-height:1.3}.labels i{font-style:normal;font-size:13px;color:#666;padding-left:0}.col small{display:none}
+ol{list-style:none}li{margin:0}ol li{border:1px solid #111;padding:6px 10px;margin-bottom:8px}ol li:last-child{margin:0}li.key{font-weight:700;background:#ffe600}
+.open{margin-top:48px;border-top:3px solid #111;padding-top:18px}.open h2{font-size:26px;margin:0 0 14px}.open ul{margin:0;padding-left:20px}.open li{margin:6px 0}
+@media(max-width:900px){
+main{padding:24px 16px 60px}h1{font-size:26px}dl{display:block}dt{padding-bottom:0}dd{border:0;padding-top:0}
+.map{display:block;border-bottom:0}.col.labels{display:none}.col{display:block;border:0;border-bottom:1px solid #111}.col small{display:block}
+}
+</style>
+</head>
+<body>
+<main>
+__BACK__
+<h1>__TITLE__</h1>
+<p><small>__STATUS__</small></p>
+<dl>__FACTS__</dl>
+<p class="how">One person's story, from left to right. Read across the first version to check that it gets them all the way to the end. <b>Yellow</b> is where you choose to be the best.</p>
+<div class="map">__MAP__</div>
+<div class="open"><h2>Still open</h2><ul>__OPEN__</ul></div>
+</main>
+</body>
+</html>

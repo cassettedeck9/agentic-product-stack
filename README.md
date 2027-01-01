@@ -1,8 +1,8 @@
 # Product Skills
 
-**Twelve skills that help you decide what to build, design it and hand it off to be built.** They work in Claude Code and Codex. AI does the research and the drafting, and you make the decisions.
+**Fifteen skills that help you decide what to build, design it and hand it off to be built.** They work in Claude Code and Codex. AI does the research and the drafting, and you make the decisions.
 
-[Install](#install) · [Try your first one](#try-your-first-one) · [Pick a skill](#pick-a-skill) · [Fix a problem](#if-something-doesnt-work) · [Website](https://cassettedeck9.github.io/product-skills/)
+[Install](#install) · [Start](#start-with-the-full-workflow) · [Pick a skill](#pick-a-skill) · [Fix a problem](#if-something-doesnt-work) · [Website](https://cassettedeck9.github.io/product-skills/)
 
 ## What's a skill?
 
@@ -12,7 +12,7 @@ Each of these skills is a guided conversation. The AI asks a question at a time,
 
 ## Install
 
-Pick the app you use. You only do this once, and you get all twelve.
+Pick the app you use. You only do this once, and you get all fifteen.
 
 ### Claude Code
 
@@ -22,7 +22,7 @@ Open Claude Code, type this and press Enter:
 /plugin install product-skills --marketplace cassettedeck9/agentic-product-stack
 ```
 
-To check it worked, type `/product-foundations`. It should show up as you type.
+To check it worked, type `/product-workflow`. It should show up as you type.
 
 ### Codex
 
@@ -33,7 +33,7 @@ codex plugin marketplace add cassettedeck9/agentic-product-stack
 codex plugin add product-skills@agentic-product-stack
 ```
 
-Then start a new Codex session. To check it worked, type `$` and look for `product-foundations`.
+Then start a new Codex session. To check it worked, type `$` and look for `product-workflow`.
 
 <details>
 <summary><strong>Claude on the web, or the Claude desktop app</strong></summary>
@@ -74,30 +74,42 @@ To share them with your team, copy them into the same place inside your project 
 
 </details>
 
-## Try your first one
+## Start with the full workflow
+
+Product Workflow takes your idea to a design that's ready to build, in seven steps. It tells you which step you're on, and starts the next skill for you.
 
 1. Make a new folder for your idea, and open Claude Code or Codex in it.
-2. Start Product Foundations, and say your idea in a sentence:
+2. Start Product Workflow, and say your idea in a sentence:
 
    **Claude Code**
 
    ```text
-   /product-foundations I have an idea for a to-do app that tells you what to do first.
+   /product-workflow I have an idea for a to-do app that tells you what to do first.
    ```
 
    **Codex**
 
    ```text
-   Use the Product Foundations skill. I have an idea for a to-do app that tells you what to do first.
+   Use the Product Workflow skill. I have an idea for a to-do app that tells you what to do first.
    ```
 
 3. Answer its questions in your own words. Short answers are fine, and so is "I don't know."
 
-It saves your strategy as `foundations.md` in your project. Every other skill reads that file first.
+| Step | What you do | Skill |
+| --- | --- | --- |
+| 1 | Get the idea down | Product Foundations |
+| 2 | See what's out there, and **approve your strategy** | Competitive Review |
+| 3 | Put the problems in order | Product Outcomes |
+| 4 | See the whole product | Core Experiences |
+| 5 | Collect what great looks like | Inspiration Board |
+| 6 | Design it, and **approve the design** | Design Direction |
+| 7 | Hand it off to be built | Design-to-Build Handoff |
+
+You can skip a step or stop anytime. It saves your place, so you can start it again another day and carry on.
 
 ## Pick a skill
 
-New idea? Start with Product Foundations. Otherwise, start where you're stuck. You can use any of them on its own.
+Only need one thing? Start where you're stuck. You can use any of them on its own.
 
 ### From idea to build
 
@@ -106,6 +118,7 @@ New idea? Start with Product Foundations. Otherwise, start where you're stuck. Y
 | "I have an idea. Is it the right one?" | [Product Foundations](skills/product-foundations/README.md)<br>`/product-foundations` | A strategy to build on |
 | "It makes sense, but nobody feels it." | [Product Narrative](skills/product-narrative/README.md)<br>`/product-narrative` | A story from the customer's side |
 | "Everything looks like a priority." | [Product Outcomes](skills/product-outcomes/README.md)<br>`/product-outcomes` | A roadmap of problems to solve |
+| "What do we actually need to build?" | [Core Experiences](skills/core-experiences/README.md)<br>`/core-experiences` | One page with every part of your product, and what to build first |
 | "How do we beat what's out there?" | [Design Remix](skills/design-remix/README.md)<br>`/design-remix` | A design brief, from the best of your rivals' screens |
 | "How should we lay this out?" | [Design Direction](skills/design-direction/README.md)<br>`/design-direction` | A finished design, chosen from five layouts |
 | "It's approved. How do I hand it over?" | [Design-to-Build Handoff](skills/design-to-build-handoff/README.md)<br>`/design-to-build-handoff` | Everything an engineer or AI needs to build it |
@@ -117,6 +130,7 @@ New idea? Start with Product Foundations. Otherwise, start where you're stuck. Y
 | "What does great look like?" | [Inspiration Board](skills/inspiration-board/README.md)<br>`/inspiration-board` | Great examples, and why each one works |
 | "We're new to this field." | [Domain Deep Dive](skills/domain-deep-dive/README.md)<br>`/domain-deep-dive` | The few findings that should change your approach |
 | "Who are we up against?" | [Competitive Review](skills/competitive-review/README.md)<br>`/competitive-review` | Your rivals, and where there's room for you |
+| "What happens, step by step?" | [Story Mapping](skills/story-mapping/README.md)<br>`/story-mapping` | One person's story, and a complete first version |
 | "Why would anyone come back?" | [Behavioral Psychology](skills/behavioral-psychology/README.md)<br>`/behavioral-psychology` | Yes-or-no checks for how people really act |
 | "It's good. Make it great." | [Score to Beat](skills/score-to-beat/README.md)<br>`/score-to-beat` | The best version yet, after rounds of scoring |
 | "Will people get it?" | [Synthetic Users](skills/synthetic-users/README.md)<br>`/synthetic-users` | Where people could get stuck, and what to ask real ones |
@@ -135,6 +149,7 @@ your-project/
     ├── INDEX.md              The page your AI reads first
     └── products/your-product/
         ├── foundations.md    Your strategy
+        ├── workflow.md       Which step you're on
         ├── decisions.md      What you decided, and why
         ├── roadmap.md        Problems to solve: now, next and later
         ├── competitive.md    Your rivals

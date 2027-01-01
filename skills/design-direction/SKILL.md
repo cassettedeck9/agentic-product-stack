@@ -201,6 +201,12 @@ document for every interaction or require a full feature design before exploring
    use a picture that `behavior.md` says is out of date.
    When there is a `behavior.md` beside either one, its checks are requirements every option must
    pass, and the lines the user drew there stay where they are.
+   When the product has a `core-experiences.md`, read the part about this experience: what it's for,
+   where it begins and ends, and whether it's one to be the best at. Keep to those edges. If it has
+   no foundations of its own, that part and the product's foundations are enough to start. When the
+   experience has a `story-map.md`, every option has to get someone through its first version, and
+   the steps marked as mattering most get the most care. The blank screens there aren't a layout, so
+   don't copy them.
    Follow parent links, and read relevant `decisions.md` and `session-state.md` files when present.
    Read the product's `research/domain.md` when present: it lists what the team decided applies
    from its deep dives. Use it as context for the brief.

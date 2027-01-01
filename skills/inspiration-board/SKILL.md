@@ -64,7 +64,7 @@ Say which board you're using, in a few words. If you were only asked to design s
 
 Ask these in order, and skip any that are already answered:
 
-1. What is this board for? Get the job people are trying to do, and who they are. Read `foundations.md` or `competitive.md` first if the project has them, so you don't ask what's already written down.
+1. What is this board for? Get the job people are trying to do, and who they are. Read `foundations.md`, `competitive.md` and `core-experiences.md` first if the project has them, so you don't ask what's already written down. If the board is for an experience with a `story-map.md`, the steps marked as mattering most are the moments to find examples for.
 2. What's something you already love that does this well? It can be from anywhere, not only an app.
 3. What makes it work? If they say "it's clean", ask what they'd miss if it were gone.
 
