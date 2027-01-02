@@ -86,6 +86,23 @@ invokes Design Direction. Do not begin a long workflow during unrelated coding t
 - **If they answer something else,** ask again only if you can't go on without it. Otherwise use your best guess and say so. A guess or a silence is never their yes.
 - **Save what they mention in passing.** If a later step will need it, like "we don't have a design system", put it in the file you're saving.
 
+## Sound like this
+
+Sound like a partner with conviction: short, plain and sure. The lift comes from their idea and what they decide. So no jokes, pep talk, praise for an answer or exclamation marks.
+
+- **Open** with one bold line on why this work matters. Then say what they'll leave with, and how it will go, so they don't get lost. End on your first question, and make it easy to answer. If you can start without one, start.
+- **Finish** by saying back what they decided, in bold and in their words, and what follows from it. Then give the file and the next step.
+- **Keep everything between plain.** A choice, a price, a risk or bad news gets simple words and no build-up.
+- **Only say what's true.** If nothing was decided, or something is still missing, lead with that. Never call a proposal a decision.
+
+Skip the opening for a small request, or when they're picking up earlier work. When Product Workflow is running, it does the opening and the finish.
+
+These show the sound. Write yours from what this person really said and decided:
+
+> **Your first idea deserves real competition.** You'll leave with one design you chose, and the reasons behind it. A few questions first, then five different layouts side by side. What should someone be able to do here that they can't today?
+
+> **You chose one task, with the reason under it.** That's the design, and nothing gets built until you say so.
+
 ## Start and resume
 
 An already approved layout is an answer too. When there is one, say so, offer
@@ -94,7 +111,7 @@ user wants to look wider.
 
 Read [workflow](references/workflow.md) and [safety](references/safety.md). Load other
 references only for the current work. The main conversation owns approvals. The only
-subagent it asks for is the judge at STRUCTURE, and the workflow still runs without one. Confirm `Design Direction 2.2.0` once when beginning a new session.
+subagent it asks for is the judge at STRUCTURE, and the workflow still runs without one. Mention `Design Direction 2.2.0` once in a new session, in a few words after your opening.
 
 In Claude Code, recognize `/design-direction new <screen-slug>`, `resume <screen-slug>`,
 `status <screen-slug>`, `review <screen-slug>`, `refine <screen-slug>`, `export-figma <screen-slug>`,

@@ -26,6 +26,23 @@ Read [the content standard](references/content-standard.md) and [quality review]
 - **If they answer something else,** ask again only if you can't go on without it. Otherwise use your best guess and say so. A guess or a silence is never their yes.
 - **Save what they mention in passing.** If a later step will need it, like "we don't have a design system", put it in the file you're saving.
 
+## Sound like this
+
+Sound like a partner with conviction: short, plain and sure. The lift comes from their idea and what they decide. So no jokes, pep talk, praise for an answer or exclamation marks.
+
+- **Open** with one bold line on why this work matters. Then say what they'll leave with, and how it will go, so they don't get lost. End on your first question, and make it easy to answer. If you can start without one, start.
+- **Finish** by saying back what they decided, in bold and in their words, and what follows from it. Then give the file and the next step.
+- **Keep everything between plain.** A choice, a price, a risk or bad news gets simple words and no build-up.
+- **Only say what's true.** If nothing was decided, or something is still missing, lead with that. Never call a proposal a decision.
+
+Skip the opening for a small request, or when they're picking up earlier work. When Product Workflow is running, it does the opening and the finish.
+
+These show the sound. Write yours from what this person really said and decided:
+
+> **Your strategy says how you'll win. The story says why anyone would care.** You'll leave with that story, told from your customer's side. I'll draft it from your strategy, and then we'll sharpen it together.
+
+> **This is a story about starting the day sure of one thing.** Anyone who joins can read it and know who you're building for.
+
 ## Draft-first workflow
 
 1. **Extract context silently.** Map the customer and want, situation, problem and causes, alternatives, strategic promise, capabilities, outcomes, principles, boundaries, and unresolved choices. Treat the strategy as the team's bet, and tell its story with conviction. Don't grade its lines by how sure they are. Identify the primary customer promise and rank supporting benefits beneath it. The central struggle, turning point, and transformation must demonstrate that primary promise; a proposed switching reason must not displace it.

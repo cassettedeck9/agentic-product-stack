@@ -1,6 +1,6 @@
 # Product Workflow
 
-Start here if you want the whole path. It takes an idea from a first thought to a design that's ready to build, in seven steps. It tells you which step you're on, runs the right skill for it, and hands over to the next.
+Start here if you want the whole path. It takes an idea from a first thought to a design that's ready to build, in seven steps. It shows you the whole path first, tells you which step you're on, runs the right skill for it, and hands over to the next.
 
 ## Start it
 
