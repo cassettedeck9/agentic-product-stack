@@ -35,7 +35,7 @@ The most valuable line in either place is why something works, in the person's w
 Do this when they ask for a library, or for the best examples for a whole product. One feature can start with a board.
 
 1. **Find the moments that matter.** Start with the project's `INDEX.md` if it has one, then the strategy, such as `foundations.md`. Name the five or so things this product has to do well, like "say why, in a way people can check". Show the list with where you'll look and where you'll save. Their yes covers downloading pictures from public pages. Connecting a tool still needs its own yes.
-2. **Gather widely.** Follow [the gathering guide](references/gathering.md). Collect about four times what you'll keep, mostly patterns.
+2. **Gather widely.** Follow [the gathering guide](references/gathering.md). Collect about four times what you'll keep, mostly patterns. If the rivals are [already in there](#when-the-rivals-are-already-in-the-library), look mostly beyond them.
 3. **Look at every picture.** Keep only what you'd call great, and crop it to the useful part.
 4. **Fill in one line for each** in `inspiration/library/library.jsonl`, beside the product's `competitive.md`, or at the top of the project if there isn't one: what makes it great, its kind and its tags. A spark also gets an idea to try. The gathering guide has the format.
 5. **Make the page.** Run `python3 scripts/library_page.py <path to inspiration/library>` from this skill's folder. It checks every line and writes `index.html`, where they can browse, filter and star.
@@ -48,6 +48,17 @@ Your reasons are guesses until they agree. Say so once when you share the page, 
 **If they want a library and a board at once,** share the page and suggest the board in the same message. The board is the question. Stars can come later.
 
 **Learn from the stars.** Once there are enough to see a pattern, often 10 to 20, tell them in two or three lines what their picks have in common, and ask if that's right. Save what they agree with at the top of the next board, under "What we love", and look for more like it.
+
+## When the rivals are already in the library
+
+Competitive Review saves the rivals' best screens as it goes. Those lines say `"place": "our industry"`, and nobody has picked them yet. So that half has a head start.
+
+- **Say so in a line:** how many are there, and that you'll look beyond the rivals now.
+- **Look mostly everywhere else:** the same feature in other products, and other fields altogether. Go back to a rival only for a moment that matters and that nothing in the library covers, or if the person asks.
+- **Don't let them decide the look.** A board made only of rivals ends up looking like them. Keep them to about two in five to eight, or a quarter of a bigger board, unless the person wants more.
+- **They're suggestions, like anything you found.** Give each one a job or leave it in the library. None of them has to make the board.
+
+If there's a `competitive.md` but none of its screens are in the library, look in `competitors/screens/` before you search for rivals again. Save the best few to the library first.
 
 ## Find the right board
 
@@ -72,7 +83,11 @@ Ask 2 and 3 again until they run out, or until there are about five. Save each o
 
 **For a whole product,** start from the problems under Now in `roadmap.md`, and say which ones you're using. Find two or three examples for each, or four to six if there's only one. Then add two or three that show a whole product working well: how it gets someone to the first useful thing, how few parts it has, or how one part leads to the next. Look at the flow for those, not one screen. They help decide what the product is made of, before anyone draws it. Name the board for the product. When they choose which part to design first, add what that part still needs to the same board.
 
-If there's a library, skip 2 and 3. Search it by tag, suggest five to eight that fit one screen, or two or three for each key moment in a flow, and say what job each one would do. Starred ones come first. They say yes, swap some, or add their own. Until they do, save the board with "Suggested, not agreed" on its Status line, so a new chat can find it. If the screen already has an agreed design, say so, and ask whether this is for a new direction or for small improvements.
+**If the library holds only rivals' screens,** it isn't enough to fill a board. Still ask 2 and 3, because what they love is the part nobody else can give you. Stop asking if they say that's all, or tell you to find the rest. Then [find more](#find-more) beyond the rivals, save what you found to the library, and suggest the best of both together: enough to bring the board to five to eight, counting theirs, or to the numbers above for a whole product.
+
+**If the library is wider than that,** skip 2 and 3. Search it by tag, suggest five to eight that fit one screen, two or three for each key moment in a flow, or the numbers above for a whole product, and say what job each one would do. Starred ones come first. They say yes, swap some, or add their own.
+
+**Either way,** save the board with "Suggested, not agreed" on its Status line until they say yes, so a new chat can find it. Say which ones are their own picks. If the screen already has an agreed design, say so, and ask whether this is for a new direction or for small improvements.
 
 For each one that makes it onto the board, fill in the example file from its line in the library. Link to the picture there instead of copying it. Turn its first tag into a board tag, so "says why" becomes `#says-why`. Draft the parts the library doesn't have.
 
@@ -107,7 +122,7 @@ Work on one job at a time, such as "finish signing up without giving up halfway"
 2. Put the job in plain words without the product in it. "Get someone through a dull list" also describes a pre-flight check and a recipe. That's how you find ideas from other industries.
 3. Look for the best in each field, not the easiest page to open. Show the screen people use every day, not a sign-up form or a marketing page, unless that's the job. App store pages often have large pictures of the real screens. Leave out anything you wouldn't call great yourself.
 4. Suggest six to eight, with some from each of three places:
-   - **Our industry:** rivals doing the same job.
+   - **Our industry:** rivals doing the same job. If their best screens are already in the library, suggest up to two of those, and find the rest in the other two places.
    - **The same feature in other products:** a main screen, a checkout or a search, in any kind of product.
    - **Anywhere else:** other fields, everyday objects and places, like a departure board.
 
@@ -115,7 +130,7 @@ Work on one job at a time, such as "finish signing up without giving up halfway"
 5. Show each one with its picture or link, what makes it great, and why you think it works. Your reason is a guess until they agree.
 6. Ask which ones stay. If they change your reason for one, use their words. Save those. Put the rest under Turned down with their reason, so they don't come back.
 
-Nothing you found goes on the board until they pick it. If there's a library, save the ones they liked but didn't need there.
+Nothing you found goes on an agreed board until they pick it. A new board that says "Suggested, not agreed" can list it. If there's a library, save the ones they liked but didn't need there.
 
 ## Use it in design
 
@@ -172,6 +187,6 @@ Saving one example doesn't need a next step.
 
 The board keeps the examples. `competitive.md` keeps the conclusions: who the rivals are, what they do well and the gap they leave.
 
-Its "Visual inspiration" part holds three or four lines, each linking to an example on a board. If it already has full entries, offer to move them to the board, and change nothing without a yes.
+Competitive Review puts the rivals' best screens in the library and lists them under "Visual inspiration" as waiting for a pick. Once the person agrees to a board, replace that list with three or four links to examples on it. That's part of saving the board, so it doesn't need another yes. The ones they didn't pick stay in the library. If it already has full entries, offer to move them to the board, and change nothing without a yes.
 
 See [a worked example](examples/bakery-pickup.md) for the size to aim for.

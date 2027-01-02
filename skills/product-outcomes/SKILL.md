@@ -41,7 +41,31 @@ Put every problem through two tests:
 
 An outcome can fail the same way. "People use the new dashboard" is a feature being used. "They know where they stand without asking" is something getting better.
 
-## 3. Look into what could change the order
+## 3. Define each problem
+
+A sentence in the customer's voice names a problem. It doesn't define it. Say what they're up against and how it shows up in their life, precisely enough that somebody who has never met these customers would recognize it when it happens.
+
+| Part | What to write |
+| --- | --- |
+| **The villain** | What keeps causing this, in plain words a customer would use. Don't coin a name for it. It's a cause, not the symptom, and it's never the customer or another person. "They're disorganized" blames them. "Nothing says which one comes first" doesn't |
+| **When it takes hold** | The moment, the place and what sets it off |
+| **What it costs** | What goes wrong that anyone could see: time, money, something dropped, somebody let down |
+| **In the body** | Tiredness, pain, lost sleep, full hands |
+| **How it feels** | The feeling in that moment, and what they start to believe about themselves |
+| **What they should be able to expect** | Why it isn't fair or right, in a sentence they'd nod at. Don't inflate it |
+| **What they do today** | How they get by, why that makes sense, and what it leaves unsolved |
+| **What it isn't** | The nearest different problem, so nobody solves that one by mistake |
+
+- **Be exact.** "It's frustrating" fits any problem. "They'd seen it at seven, and got chased for it at eleven" fits one.
+- **Leave out a side that isn't real here.** Few problems have a physical side, and a made-up one weakens the rest. The villain, what it costs, how it feels and what it isn't always belong.
+- **Name one cause.** "It's dull, or scary, or there's no time" is three causes. Write what they share, and ask which it is under Still open.
+- **Give each problem its own villain.** If two share one, they may be the same problem, or one may cause the other. Say which.
+- **Match the story.** Check the villain against what `foundations.md` says people already know and do. If `narrative/` has a villain portrait or a canvas, the problem it describes keeps the same villain, in the same words. If you think the story has it wrong, tell the person. Don't write a second version.
+- **Write it as a bet.** Say it plainly and don't grade how proven it is. Say when a moment is made up, and never pass one off as something a customer said.
+
+Give the problems under Now the most detail. The rest can be shorter.
+
+## 4. Look into what could change the order
 
 You don't need permission to research. Before you recommend anything, pick the two or three beliefs that the order rests on, and look for what supports each one and what argues **against** it. Check how rivals handle the first problem today, even if `competitive.md` covers it, because those notes go out of date.
 
@@ -50,9 +74,9 @@ You don't need permission to research. Before you recommend anything, pick the t
 - Read from tools that are already connected if they help. Ask before connecting a new one.
 - If you can't search, say so and carry on. The strategy is enough for a draft.
 
-Each problem on the roadmap is a bet. Say why you believe it in the reason, and link what you researched. Don't grade the evidence, and don't hold a problem back because nobody has proven it. If what you found argues against a problem, say so under "What would change our mind".
+Look for how the problem shows up in people's lives too, not only whether it exists. Each problem on the roadmap is a bet. Say why you believe it in the reason, and link what you researched. Don't grade the evidence, and don't hold a problem back because nobody has proven it. If what you found argues against a problem, say so under "What would change our mind".
 
-## 4. Compare a few ways to order them
+## 5. Compare a few ways to order them
 
 Pick the two or three that suit this product. For each, name the problem it would put first.
 
@@ -67,9 +91,11 @@ If they all put the same problem first, say so, because that's a strong sign. If
 
 Then recommend one. Weigh three things, in words and not points: how much solving the problem helps the customer, how well it fits the strategy, and which other problems it eases. Being the loudest isn't a reason, and neither is being easy to build.
 
-## 5. Write the roadmap
+## 6. Write the roadmap
 
-Fill in [the template](templates/roadmap.md). Now, next and later show attention, not dates:
+Fill in [the template](templates/roadmap.md). It follows [the standard layout](references/standard-layout.md) that every strategy file shares: the order comes first, then each problem is a section with the same five parts. What you researched goes in What we know, with its link. The definition, the outcome, the reasons and what would change our mind go in What we're betting. A roadmap that's already laid out another way stays as it is until the person asks.
+
+Now, next and later show attention, not dates:
 
 - **Now:** the few problems that matter most to the strategy today. One to three. If everything is now, nothing is.
 - **Next:** what deserves attention once those outcomes improve.
@@ -79,11 +105,11 @@ A problem can stay in now through many different solutions. If there's a real de
 
 A trade-off names what this product gives up, or who waits. "Doing two things slows both" is true of any roadmap, so it says nothing.
 
-Keep solutions out, even good ones. If one comes up, tell the person and leave it for the design work. Keep each line to a sentence or two, so people read it.
+Keep solutions out, even good ones. If one comes up, tell the person and leave it for the design work. Keep each line to three sentences at most, so people read it. Someone who reads only "In short" should come away knowing the villain and what gets better.
 
 Before you show it, have it checked. Give a helper (a subagent) that hasn't seen this conversation [the judge's note](templates/judge.md) with the roadmap and the foundations. Fix what fails. If the app has no helpers, go through its questions yourself, one at a time, once the draft is saved. Fix what fails, and tell the person that nobody else checked it.
 
-## 6. Recommend it, then ask one question
+## 7. Recommend it, then ask one question
 
 In the conversation, and short enough to read in a minute:
 
@@ -94,7 +120,7 @@ In the conversation, and short enough to read in a minute:
 
 If they push back with a reason, change the order and say what moved. If they push back without one, say what you'd lose, once, and then do it their way. The order is theirs.
 
-Save the draft as `roadmap.md` beside `foundations.md`, with its status as proposed. If an approved roadmap is already there, show what would change and wait for a yes before you replace it. Mark it approved only when the person says so, with their name and the date. Then put the approved now, next and later on the project's start page, as [keeping decisions and files in step](references/decisions.md#keep-the-start-page-true) describes. Approving the roadmap doesn't approve building anything.
+Save the draft as `roadmap.md` beside `foundations.md`, with its status as proposed. If an approved roadmap is already there, show what would change and wait for a yes before you replace it. Mark it approved only when the person says so, with their name and the date, on the order and each problem's place. Then put the approved now, next and later on the project's start page, as [keeping decisions and files in step](references/decisions.md#keep-the-start-page-true) describes. Approving the roadmap doesn't approve building anything.
 
 **Then check the strategy.** If `foundations.md` is still a draft, nobody has said yes to what the roadmap rests on. Once the order is settled, ask for that in its own message: say the choices it makes in a few plain lines, the one thing that would change them, and ask, "Do you approve this strategy?" With a yes, mark those answers approved in `foundations.md`, including who it's for and the problem, with their name and the date, and record them in `decisions.md`. If they'd rather wait, leave it as a draft and say so.
 

@@ -18,5 +18,29 @@ Use first person by default. Do not retain these instructions or turn the
 canvas fields into mechanical story headings.]
 
 ## Working notes
-[Choices you made, proposed capabilities, source links, and unresolved choices.
-Keep these outside the story.]
+
+**What is this built on?**
+
+### In short
+
+[One or two sentences]
+
+### What we know
+
+| Part | What we say |
+| --- | --- |
+| **[Source]** | [What it says, with its link] |
+
+### What we're betting
+
+| Part | What we say |
+| --- | --- |
+| **[Choice or proposed capability]** | [What the story takes for granted] |
+
+### What it means for us
+
+- [What the story must not promise yet]
+
+### Still open
+
+- [Choices nobody has made]

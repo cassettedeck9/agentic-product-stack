@@ -72,6 +72,8 @@ Other companies' screenshots belong in a private repo. Never publish them.
 
 ## Works with
 
+**Competitive Review** gives it a head start. It saves your rivals' best screens to the library, so this skill can look mostly beyond them. You still pick what goes on a board.
+
 These look for a board on their own:
 
 - **Design Remix** starts its inventory with the screens on your board.

@@ -20,6 +20,7 @@ In Codex, ask it to use the Product Outcomes skill.
 | --- | --- |
 | Start from strategy | "Create a roadmap from our foundations." |
 | Start from a feature list | "Here's our backlog. What problems are behind it?" |
+| Sharpen a problem | "What's the villain here, and how does it show up for them?" |
 | Challenge it | "Why isn't trust first?" |
 | Update it | "We learned something new. Does the order change?" |
 | Change your mind | "Actually, let's not do that anymore." It offers to fix every file that says the old thing |
@@ -29,6 +30,7 @@ In Codex, ask it to use the Product Outcomes skill.
 | AI | You |
 | --- | --- |
 | Names the problems, and the outcome for each | Say what's missing or wrong |
+| Defines each one: the villain, when it takes hold, what it costs, how it feels and what people should be able to expect | Correct what doesn't sound like your customers |
 | Researches what could change the order | Share what only you know |
 | Recommends an order, with the best case against it | Decide what comes first, and what waits |
 | Records what moved, and why | Approve it |
@@ -44,7 +46,7 @@ The roadmap, beside your foundations. When you make or change a decision, it goe
 ```text
 docs/product-wiki/products/your-product/
 ├── foundations.md
-├── roadmap.md      The problems, the outcomes, the order and why
+├── roadmap.md      The order and why, then each problem defined, with its outcome
 └── decisions.md    What's decided, what it replaced, and any files left to update
 ```
 

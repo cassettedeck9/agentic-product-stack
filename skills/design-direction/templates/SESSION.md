@@ -24,6 +24,7 @@ Questions asked: 0 of at most 6
 Answered dimensions and transcript/message references:
 Remaining assumptions:
 Searches to run and where:
+Flow: [the one they chose in flows.md and their words, or "one flow, nothing to choose"]
 
 ## Stable names
 Option One:

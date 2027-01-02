@@ -2,7 +2,7 @@
 
 - For: [the screen, flow or product, and the device it's for]
 - Status: Draft / Approved by [name], [YYYY-MM-DD] / Matches the final design, [YYYY-MM-DD]
-- Builds on: [the files it rests on, such as foundations.md, roadmap.md, core-experiences.md, story-map.md]
+- Builds on: [the files it rests on, such as foundations.md, roadmap.md, core-experiences.md, story-map.md, flows.md]
 - Final design: [link, once there is one]
 
 <!-- One page that a person can read in two minutes. It says what the design has to do, never what

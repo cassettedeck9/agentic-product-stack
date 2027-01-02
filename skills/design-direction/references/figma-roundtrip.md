@@ -78,7 +78,7 @@ IDs and inspect native node structure AND rendered appearance for every option:
   spacing, clipping, missing elements and critical state. Report any conversion differences.
 - A FigJam diagram, Figma Make/code layer, screenshot, or a whole-screen flattened SVG does
   not meet this deliverable. SVG upload is only suitable for genuine vector artwork; do not
-  use the included wire SVG as a whole-screen editable-text substitute.
+  use a picture of the included screens as a whole-screen editable-text substitute.
 
 Prefer small scoped edits and readback. Avoid batch writes that silently truncate results.
 Keep partial frame IDs in a progress log; when retrying inspect those nodes first. Do not

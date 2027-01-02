@@ -22,6 +22,13 @@ change, implicit approval or automatic focused-refinement mode is introduced.
 On resume reuse recorded scope and continue the current milestone, checking material source
 changes rather than restarting onboarding.
 
+## Comparing flows within BRIEF
+
+When the entry skill's **Compare flows, when it matters** applies, the choice comes after intake and
+before the design spec is submitted. It adds no milestone and nothing to the helper. Record the user's words in
+SESSION.md and the choice in `decisions.md`. A different flow later means reopening BRIEF, because
+it changes what all five options have to solve.
+
 ## When someone brings a specification
 
 Read an existing spec before intake when supplied; retain its source/revision and settled
@@ -64,6 +71,7 @@ Suggested layout:
 <screen-workspace>/             # .../features/<feature>/direction/
   design-spec.md                # what the design has to do, always the latest
   SESSION.md                    # where it stands, with the current design at the top
+  flows.md                      # only when flows were compared, with flows.html beside it
   state.json                    # helper mode only
   RESUME.md                     # helper-generated only
   artifacts/

@@ -30,4 +30,31 @@ updated: '[YYYY-MM-DD]'
 [Counterexamples, excluded situations, and problems the product cannot solve.]
 
 ## Working notes
-[Source links. If a situation is made up, say so once.]
+
+**What is this built on?**
+
+### In short
+
+[One or two sentences]
+
+### What we know
+
+| Part | What we say |
+| --- | --- |
+| **[Source]** | [What it says, with its link] |
+
+### What we're betting
+
+| Part | What we say |
+| --- | --- |
+| **[Choice or proposed capability]** | [What the story takes for granted] |
+
+### What it means for us
+
+- [What the story must not promise yet]
+
+### Still open
+
+- [Choices nobody has made]
+
+[If a situation is made up, say so once.]

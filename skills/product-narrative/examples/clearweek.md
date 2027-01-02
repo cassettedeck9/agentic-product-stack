@@ -8,41 +8,197 @@ ClearWeek is a proposed planning product for independent consultants. This exper
 
 ## 1. Narrative canvas
 
-### Who it's for
+In a file of its own, each heading below moves up one level.
 
-- **The person and the moment:** An independent consultant preparing the next week's client commitments.
-- **What they want:** To give each client a promise they can realistically keep.
+### 1. Who it's for
 
-### What's in their way
+**Who is this about, and what do they want?**
 
-- **The villain:** Promises get made one at a time. Each sounds reasonable, and nobody looks at them together.
-- **What it costs:** Several deliverables depend on the same limited working time or on inputs that have not arrived.
-- **How it feels:** The consultant feels caught between appearing unreliable now and discovering an impossible week later.
-- **What they should be able to expect:** A conscientious professional should be able to make an honest commitment without having to pretend uncertainty does not exist.
+#### In short
 
-### Who helps
+An independent consultant who wants to make promises they can keep.
 
-- **What you understand:** Planning becomes difficult when each client conversation shows only one part of the week.
-- **Why they'd believe you:** The proposed capability brings commitments and uncertain dependencies into one review.
+#### What we know
 
-### How they get there
+Nothing yet.
 
-- **The steps:** Assemble the week's promises; review collisions and dependencies; decide which commitments to confirm or discuss.
-- **What you promise:** The customer retains the decision about what to promise. This follows the fictional foundations constraint. Do not imply unestablished privacy or reliability guarantees.
+#### What we're betting
 
-### Their move
+| Part | What we say |
+| --- | --- |
+| **The person and the moment** | An independent consultant preparing the next week's client commitments. |
+| **What they want** | To give each client a promise they can realistically keep. |
 
-- **The next step:** Start a weekly commitment review.
-- **A smaller way in:** Try a sample commitment review. This is a proposed offer.
+#### What it means for us
 
-### What gets better
+- Open on one real promise being made, not on a dashboard.
 
-- **What changes:** The consultant leaves with promises they can explain and a short set of conversations to resolve.
-- **Who they become:** From “I say yes and hope the week works” to “I make and renegotiate commitments deliberately.”
+#### Still open
 
-### What they keep
+- Which consultants feel this most.
 
-A client's confidence in their word, which is at risk when an overlap surfaces after the client has already relied on the promise.
+### 2. What's in their way
+
+**What stands between them and what they want?**
+
+#### In short
+
+Promises get made one at a time, and nobody looks at them together.
+
+#### What we know
+
+Nothing yet.
+
+#### What we're betting
+
+| Part | What we say |
+| --- | --- |
+| **The villain** | Promises get made one at a time. Each sounds reasonable, and nobody looks at them together. |
+| **What it costs** | Several deliverables depend on the same limited working time or on inputs that have not arrived. |
+| **How it feels** | The consultant feels caught between appearing unreliable now and discovering an impossible week later. |
+| **What they should be able to expect** | A conscientious professional should be able to make an honest commitment without having to pretend uncertainty does not exist. |
+
+#### What it means for us
+
+- The obstacle is how promises are made. It's never the clients, or the consultant.
+
+#### Still open
+
+- How often it ends in an impossible week.
+
+### 3. Who helps
+
+**Why would they trust you to help?**
+
+#### In short
+
+It sees the whole week when each conversation shows only a part.
+
+#### What we know
+
+Nothing yet.
+
+#### What we're betting
+
+| Part | What we say |
+| --- | --- |
+| **What you understand** | Planning becomes difficult when each client conversation shows only one part of the week. |
+| **Why they'd believe you** | The proposed capability brings commitments and uncertain dependencies into one review. |
+
+#### What it means for us
+
+- Show how it helps. Don't claim results.
+
+#### Still open
+
+- What they could see for themselves on the first day.
+
+### 4. How they get there
+
+**What's the path, and what makes it feel safe?**
+
+#### In short
+
+Gather the promises, see where they collide, then decide which to confirm.
+
+#### What we know
+
+Nothing yet.
+
+#### What we're betting
+
+| Part | What we say |
+| --- | --- |
+| **What you promise** | The customer retains the decision about what to promise. This follows the fictional foundations constraint. Approved, in the fictional foundations. |
+| **The steps** | Assemble the week's promises; review collisions and dependencies; decide which commitments to confirm or discuss. |
+
+#### What it means for us
+
+- The consultant makes every decision in the story.
+
+#### Still open
+
+- Privacy and reliability guarantees. Nobody has decided on any, so don't imply any.
+
+### 5. Their move
+
+**What do you ask them to do?**
+
+#### In short
+
+Start a weekly review, or try a sample one first.
+
+#### What we know
+
+Nothing yet.
+
+#### What we're betting
+
+| Part | What we say |
+| --- | --- |
+| **The next step** | Start a weekly commitment review. |
+| **A smaller way in** | Try a sample commitment review. This is a proposed offer. |
+
+#### What it means for us
+
+- Don't write the sample review as if it exists.
+
+#### Still open
+
+- Whether to offer a sample review at all.
+
+### 6. What gets better
+
+**How is life different afterwards?**
+
+#### In short
+
+They stop hoping the week works, and start making promises on purpose.
+
+#### What we know
+
+Nothing yet.
+
+#### What we're betting
+
+| Part | What we say |
+| --- | --- |
+| **What changes** | The consultant leaves with promises they can explain and a short set of conversations to resolve. |
+| **Who they become** | From “I say yes and hope the week works” to “I make and renegotiate commitments deliberately.” |
+
+#### What it means for us
+
+- The week stays full at the end. What changes is the promise.
+
+#### Still open
+
+- Whether the review changes real decisions.
+
+### 7. What they keep
+
+**What would they lose if nothing changed?**
+
+#### In short
+
+A client's confidence in their word.
+
+#### What we know
+
+Nothing yet.
+
+#### What we're betting
+
+| Part | What we say |
+| --- | --- |
+| **What they keep** | A client's confidence in their word, which is at risk when an overlap surfaces after the client has already relied on the promise. |
+
+#### What it means for us
+
+- Keep the stakes to one client's trust. Nothing here is a catastrophe.
+
+#### Still open
+
+- How often a late surprise really costs a client's confidence.
 
 ### Connected narrative
 
@@ -133,3 +289,34 @@ Being dependable begins to mean something more practical to me. It is not the ab
 ## Review notes
 
 The same want, obstacle, scope, and transformation appear across the three artifacts. The product provides visibility and structure, not extra capacity. The story illustrates proposed behavior, not measured effectiveness. Proof beyond the proposed mechanism, actual demand, and the emotional interpretation remain unverified. The sample review is a proposal. This shorter example demonstrates bounded scope; use the narrative length guidance for a full product-level draft.
+
+## Working notes
+
+**What is this built on?**
+
+### In short
+
+One fictional set of foundations. The same want, obstacle, scope and change run through all three artifacts.
+
+### What we know
+
+Nothing yet.
+
+### What we're betting
+
+| Part | What we say |
+| --- | --- |
+| **Who decides** | The customer decides what to change. The product gives visibility and structure, not extra capacity. Approved, in the fictional foundations. |
+| **What the story shows** | What the product would do, not a result anyone has had. |
+| **The feelings** | How the consultant feels is ours to imagine. |
+| **The sample review** | An offer that doesn't exist yet. |
+
+### What it means for us
+
+- Never quote this story as a customer's experience.
+
+### Still open
+
+- Whether to offer the sample review.
+
+This shorter example shows a bounded scope. Use the narrative length guidance for a full product-level draft.

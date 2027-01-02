@@ -5,6 +5,10 @@ selected hierarchy; do not redesign the page's job while polishing it. When visu
 uncovers a structural problem, flag it and reopen the relevant decision rather than silently
 changing the approved experience.
 
+The approved drawing already has the type sizes, spacing and parts at a neutral level. Visual design
+brings the brand: color, typeface, imagery, character and motion, with the real design system where
+there is one. Treat the neutral style as a starting point, not a decision anyone made.
+
 Use actual project tokens, native conventions and accessibility requirements when available.
 Research remaining visual questions with a bounded plan; the early seven lenses remain a
 checklist, not a requirement to rerun a large report. Mobbin can inform composition and detail

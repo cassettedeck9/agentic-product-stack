@@ -48,7 +48,7 @@ Aim for mostly patterns, with about one spark for every three. 150 to 300 pictur
 - `idea` is for sparks only. Write something you could try tomorrow.
 - `tags` name what it's good at, starting with the moments that matter for this product. Use the same words each time, and about 15 in all. Patterns and sparks share them, so one search finds both.
 - `by` is `ai` if you found it, or `them` if they did.
-- `place` is optional: `our industry`, `same feature` or `anywhere else`. It helps when a board needs a mix.
+- `place` is `our industry`, `same feature` or `anywhere else`. Fill it in, because a board needs a mix. Competitive Review saves rivals' screens as `our industry`. A library from before this may not have it.
 
 The file is made to be searched, not read. To find examples for a task, search it for a tag, read the matching lines, and open only the pictures that fit.
 

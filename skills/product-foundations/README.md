@@ -1,4 +1,4 @@
-# Product Foundations Skill — v2.7
+# Product Foundations Skill — v2.8
 
 One canonical, reusable **Product Foundations Skill** for discovering, researching, and refining durable product strategy. It preserves the V3 13-domain content standard and supports both new products and feature-level deltas.
 
@@ -10,7 +10,7 @@ One canonical, reusable **Product Foundations Skill** for discovering, researchi
 
 A strategy file, `foundations.md`, and a start page, `INDEX.md`: one short page with the strategy and the rules in force, which every builder's AI reads first.
 
-In `foundations.md`, page one is six answers: vision, customers, the problem, strategic choices, success and principles. Each one is a bet, marked proposed until you approve it. The detail behind them follows in the same file.
+In `foundations.md`, page one is six answers: vision, customers, the problem, strategic choices, success and principles. Each one is a bet, marked proposed until you approve it. The detail behind them follows in the same file, in 13 sections that are all laid out the same way: in short, what we know, what we're betting, what it means for us and still open.
 
 ## One source of truth, multiple hosts
 
@@ -71,9 +71,11 @@ Copy this whole folder to one of these places, then start a new session:
 - `<your-project>/.claude/skills/product-foundations/` to share it with one project
 - `<your-project>/.agents/skills/product-foundations/` for Codex
 
-Version: **2.7** · 2026-12-31
+Version: **2.8** · 2026-12-31
 
 Revision 2.7: treats every answer as a bet you approve. The labels for how strong the evidence is are gone. Each bet says why you believe it and what would change your mind.
+
+Revision 2.8: every section has the same five parts in the same order, with shorter names. What you researched and what you're betting on are now apart. The old section names changed, but their numbers didn't.
 
 Revision 2.6: writes a start page for every builder's AI, and keeps it in step with your decisions.
 

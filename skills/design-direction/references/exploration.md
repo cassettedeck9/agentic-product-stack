@@ -1,10 +1,19 @@
-# Five rough structural alternatives
+# Five structural alternatives
 
 Start only once REFERENCES is approved, on its own or under the yes to the design spec. Create exactly five alternatives by default. A user can
 explicitly request a different count, but the supplied renderer and review validator intentionally
 support the five-option default; use another artifact method for an agreed different count.
 
 ## Make the divergence substantive
+
+The five can differ in how they work, not only in where things sit. What's on the screen first, what
+takes a tap, what the product does by itself and how someone answers are all open, as long as each
+option still does every essential.
+
+- **If they compared flows,** all five follow the one they chose.
+- **If they didn't,** make one or two of the five work in a way the others don't, when you have an idea you'd defend.
+  It can use different screens or steps. Start its description with "Works differently:" and say how,
+  so nobody takes it for a new arrangement. If they like it, change the design spec with their yes.
 
 Keep outcome, essential requirements, fixture data and primary scenario comparable. Vary the
 organizing principle, grouping, hierarchy, disclosure, primary action location or task emphasis.
@@ -38,23 +47,35 @@ Do not reopen BRIEF for a wording refinement, but material new tasks/outcomes re
 
 The renderer's `essential_requirements` and every concept's `covers` list must match the
 approved shared essentials exactly. The validator checks declarations, NOT whether a drawing
-actually supports a task. Review real wires against the named section/path matrix. Keep that
+actually supports a task. Review the real drawings against the named section/path matrix. Keep that
 matrix available but do not demand the user score or fill it out.
 
 ## Fidelity and presentation
 
-Use plain rectangles, short text labels, rough grouping and sparse emphasis. No branded colors,
-logos, realistic buttons, shadows, fancy typography, polished cards or production components.
-Use meaningful sample content, not every line labeled Lorem ipsum. Keep the drawing style and
-viewport consistent, but do not compress a long concept to hide its density. Overflow can be a
-structural observation. Do not make subtle visual polish the deciding variable.
+Draw the five as **detailed black and white screens**, side by side. Each should look like a real app
+someone could be holding, with everything but the brand, so people can feel how the ideas differ.
 
-SVG wire images, Figma rough boxes (with write permission), or readable inline box diagrams are
-valid. The included [renderer](../assets/wires/USAGE.md) is an optional static-document tool.
-It does not require Node, npm, React, hosting or a running server. Do not build an interactive app
-or interpret document rendering as permission to write application code. Its compact stacked
-box vocabulary is not a limit on the designer; use another drawing method when nested, split
-or cross-screen structure needs richer representation.
+- **Real words everywhere:** headings, buttons and true-to-life content. No gray lines standing in for
+  text, and no Lorem ipsum.
+- **Real parts:** buttons, fields, list rows, cards, sheets, tab bars, simple line icons, and initials for
+  people. One main button in solid black.
+- **Black, white and gray only.** No color, brand, photos or illustrations. Those belong to visual
+  design. If a photo matters to the idea, leave a gray space with an icon.
+- **One shared style.** All five use the same type, parts and finish, and the same people, dates and
+  items. Only the idea should differ, because people fall for whichever looks most finished. Don't
+  restyle a part to help one option. Option Six uses the same style.
+- **Draw every essential.** If one is a tap away, list it under the drawing as not on this screen.
+- **Don't invent features.** A believable detail is fine. A new thing the product does isn't, unless
+  all five have it or you say so.
+
+They're pictures, not something to click. Look at the page yourself before showing it: no cut-off
+words, nothing overlapping, and no screen that only works because the content is short. If a screen
+runs long, let it. That's worth seeing.
+
+Use the included [screen maker](../assets/wires/USAGE.md): write what goes inside each phone in simple
+HTML with its shared parts, and it makes the page. Figma frames (with write permission) or another
+drawing tool are fine too, at the same level of detail. If someone wants a quicker, rougher look,
+redraw all five, never only one. None of this is permission to write application code.
 
 ## Critical states only
 

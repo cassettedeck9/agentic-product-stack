@@ -249,7 +249,11 @@
 
 ## Visual inspiration
 
-{Empty until the person says yes to one.}
+**Saved to the library, waiting for your pick**
+
+- [{Company: what it shows}](inspiration/library/img/{picture}): {what makes it great}
+
+{Once they've picked, replace the list with three or four links to the board:}
 
 - [{Example on the board}](inspiration/{body-of-work}/{example}.md): {what makes it great}
 

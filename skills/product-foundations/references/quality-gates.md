@@ -15,6 +15,7 @@ The **13 dimensions are a content rubric, not 13 mandatory interview questions**
 
 ## Final review questions
 
+- Does every section have its question and the same five parts, in order? Are the facts in What we know linked to a source, with everything else in What we're betting?
 - Do the six answers on page one match the deeper sections? Do they fit on one page?
 - Would a new product leader, designer, or engineer understand the intended product *without having attended the sessions*?
 - Can an agent identify why a proposed feature conflicts with strategy, without imagining an unstated requirement?

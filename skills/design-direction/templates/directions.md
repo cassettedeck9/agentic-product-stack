@@ -26,6 +26,8 @@ Pending priority disagreements: [no model-assigned priority is automatically man
 | Four | | | | | |
 | Five | | | | | |
 
+The flow: [its name in flows.md, which all five follow, or its steps in a line]
+Options that work differently, only if flows weren't compared: [which, and how]
 Shared fixture data and viewport:
 Shared representative scenario:
 Critical companions, only if decision-changing, with why:

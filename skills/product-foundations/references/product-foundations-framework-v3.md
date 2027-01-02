@@ -1,6 +1,6 @@
 ---
 artifact_type: product_foundations
-framework_version: '3.0'
+framework_version: '3.1'
 product: '[Product or initiative]'
 initiative_type: '[new product | feature | enhancement]'
 status: draft
@@ -44,202 +44,227 @@ In `decisions.md`, `Approved` is `APPROVED CHOICE` and `Proposed` is `PROPOSED C
 
 ---
 
-## 1. Strategic setting, vision, and reason to exist
+## The 13 sections
 
-**Strategic setting:** What change in customer circumstances, market behavior, technology, competition, or organizational priorities creates the opportunity? Distinguish enduring drivers from temporary trends, and link what you researched.
+Every section uses [the standard layout](standard-layout.md): its question, then **In short**, **What we know**, **What we're betting**, **What it means for us** and **Still open**. The parts to cover are listed here. A researched fact goes in What we know with its link, what the team believes or has chosen goes in What we're betting, and what nobody has answered goes in Still open. Use these names and this order every time. Leave out a part marked "if it matters" when it doesn't, and list any other gap under Still open.
 
-**Vision:** Describe the customer’s improved world without mentioning UI components, implementation, or a release. Say where this could be in about five years, not only what the first release does. Test: Would the statement survive a complete redesign of the solution? Would it still be worth wanting if the first release went perfectly?
+## 1. Vision and timing
 
-**Mission / role:** What will this product consistently do to advance that vision? How does it relate to any parent product/company strategy?
+**What better future are we creating, and why now?**
 
-**Why now:** What is the cost of waiting? What newly makes progress possible? If there's no special reason for now, say so.
+| Part | What to say |
+| --- | --- |
+| **Vision** | The customer's improved world, without mentioning screens, implementation or a release. Say where this could be in about five years, not only what the first release does. Would it survive a complete redesign of the solution? Would it still be worth wanting if the first release went perfectly? |
+| **The setting** | What change in people's lives, the market, technology, competition or priorities creates the opportunity? Separate lasting drivers from passing trends. |
+| **What the product always does** | The lasting role it plays in getting to that vision, and how that relates to any parent product. |
+| **The hard part** | The specific obstacle to overcome, and why existing approaches haven't solved it. Specific enough to disagree with. |
+| **Another explanation** | What else might be just as plausible, and why are we betting on ours? |
+| **Why now** | What newly makes progress possible, and what waiting costs. If there's no special reason for now, say so. |
 
-**Strategic diagnosis / crux:** What specific obstacle must be overcome? Why have existing approaches not solved it?
+## 2. Market
 
-**Alternative diagnosis:** What other explanation might be equally plausible, and why are we betting on ours?
+**How big is the opportunity, and what do people use today?**
 
-**Quality bar:** The vision is something to want. The diagnosis is specific enough to disagree with. The mission is the lasting role. The timing is a reason and not hype.
+| Part | What to say |
+| --- | --- |
+| **The opportunity** | Who is underserved, in which situations, how often and with what consequence. |
+| **Size, frequency and cost** | Real numbers, and where they came from. Without one, describe the size in words. Never make up a market size. |
+| **Market forces** | If they matter: how people find it, networks, regulation, privacy, switching and habits. |
+| **What must be true** | The conditions that make this worth pursuing. |
 
-## 2. Opportunity and market context
+**What they use today:** a table with one row each for doing nothing, human workarounds, nearby products and direct competitors. Compare them on what the customer wants to happen, not on feature lists.
 
-**Opportunity thesis:** Who is underserved, in which concrete situations, with what frequency and consequence?
+| Alternative | What it does well | Where it leaves them |
+| --- | --- | --- |
 
-**Opportunity sizing:** Reach, severity, frequency, and economic importance. Use real numbers and say where they came from. Without one, describe the size in words. Never make up a market figure.
+## 3. Customers
 
-**Alternatives and competitive frame:** Include doing nothing, human workarounds, adjacent products, and direct competitors. Compare on the customer's desired outcome, not just feature checklists.
+**Who comes first, and why them?**
 
-**Structural forces:** Adoption channels, potential distribution advantage, network effects, regulation, privacy expectations, switching friction, and category conventions (only those relevant).
+| Part | What to say |
+| --- | --- |
+| **First** | One group, defined by behavior, situation, motivation and how much they need it, not only by age or income. |
+| **Why them** | Why this group before the others. |
+| **Their moment** | What just happened that makes this urgent? What are they trying to decide or do? |
+| **Not first, or not for** | Who else differs, how, and why they wait or aren't served. |
+| **Others affected** | If it matters: who uses it, who pays, who approves, who runs it and who benefits, when they aren't the same person. |
+| **Access** | If it matters: money, language, disability, household or digital skills, without stereotypes. |
 
-**What must be true:** Name the conditions under which the opportunity is sufficiently important to pursue.
+If you make up a person to show the point, say so once.
 
-## 3. Customer selection, segments, and stakeholders
+## 4. Today
 
-**Primary customer segment:** Define by behavior, situation, motivation, and need intensity, not only demographics.
+**What happens now, step by step?**
 
-**Customer’s entry moment:** What just happened that makes the problem urgent? What are they trying to decide or accomplish now?
+| Part | What to say |
+| --- | --- |
+| **Where it breaks down** | Where time, effort, uncertainty, cost, risk or lost trust builds up. What's only annoying, and what has consequences? |
+| **What surprised us** | What people do that contradicts what we expected. Record the exceptions too. |
 
-**Secondary, underserved, and excluded segments:** Who differs, how, and why choose not to target some segments at first?
+**One story:** a specific, recent one if you have it. Otherwise a made-up example that says so.
 
-**Distinct stakeholders:** Separate user, buyer/payer, approver, administrator, and beneficiary if not the same person.
-
-**Access and inclusion:** Relevant financial, language, disability, household, digital-literacy, or other circumstances without stereotyping.
-
-**Why them:** What makes us believe this group is the right one to bet on?
-
-## 4. Customer situation and current journey
-
-Give at least one **specific recent real customer story** if you have one. Otherwise write a scenario, and say once that it's made up.
-
-| Phase | Customer action | Thought/question | Emotion or risk | Workaround/touchpoint |
-|---|---|---|---|---|
+| Phase | What they do | What they think | How it feels | What they fall back on |
+| --- | --- | --- | --- | --- |
 | Trigger | | | | |
 | Attempt | | | | |
 | Decision | | | | |
 | Aftermath | | | | |
 
-**Breakdowns:** Where do time, effort, uncertainty, cost, risk, or trust accumulate? What is merely inconvenient versus consequential?
+## 5. The problem
 
-**Non-obvious behavior:** What do customers do that surprised us?
+**What's really standing in their way?**
 
-## 5. Problem architecture, pains, gains, and the villain
+| Part | What to say |
+| --- | --- |
+| **What gets in their way** | The villain, in words the customer or your team would say out loud. It's an obstacle, not a person. Describe it. Don't give it a name. |
+| **The problem, literally** | Who meets what barrier, in what circumstance, with what consequence you could see? |
+| **What comes first** | The top one to three needs, and why: how bad, how often, how poor the alternatives are, and how well it fits the strategy. |
+| **If we're wrong** | What if it isn't about information, but about ability, money, motivation or something else? |
 
-**Villain:** [What gets in their way, in words the customer or your team would say out loud. It's an obstacle, not a person. Describe it. Don't give it a name.]
+**Needs and pains**
 
-**Literal problem statement:** [Who experiences what barrier, in what circumstance, with what observable consequence?]
-
-| ID | Need / pain / desired gain | Underlying cause | Severity / frequency | Present workaround | Why we believe it |
-|---|---|---|---|---|---|
+| ID | Need or pain | Cause | How bad, how often | What they do now | Why we believe it |
+| --- | --- | --- | --- | --- | --- |
 | OPP-01 | | | | | |
 
-**Opportunity priority rationale:** Explicitly justify the top 1–3 opportunities using severity, frequency, dissatisfaction with alternatives, and strategic fit.
+## 6. Their goal
 
-**Counter-theory:** What if the problem is not awareness/information but inability to act, lack of resources, low motivation, or something else?
+**What are they trying to get done?**
 
-## 6. Jobs to Be Done and customer progress
+| Part | What to say |
+| --- | --- |
+| **Main job (JOB-01)** | When [situation], I want to [progress, whatever the solution], so I can [what it makes possible]. |
+| **How they want to feel** | What they want to stop feeling, start feeling, or feel that fits reality. |
+| **How they want to be seen** | If it matters: the relationship, identity or reputation at stake. |
+| **Smaller jobs** | What they also have to learn, decide, coordinate, recover from or check. |
+| **What great looks like to them** | How the customer would recognize excellent progress: time, effort, accuracy, confidence, cost or access. |
 
-**Core functional job (JOB-01):** When [circumstance/trigger], I want to [progress independent of solution], so I can [meaningful outcome].
+A job isn't a feature. "Know what's still due" can be a job. "Tap the Bills tab" can't.
 
-**Emotional job:** What does the person want to stop feeling, start feeling, or feel *appropriately* based on reality?
+## 7. Our advantage
 
-**Social job (if relevant):** What relationship, identity, or reputation outcome matters?
+**Why this over what they have, and what's hard to copy?**
 
-**Supporting jobs:** What must the customer learn, decide, coordinate, recover from, or verify?
+| Part | What to say |
+| --- | --- |
+| **The promise** | For [who, in what situation], this helps [job] by [how it's different], unlike [the best they have now], with [what they gain]. |
+| **Why us** | Real capabilities, real customer stories, reach or an insight others don't have. Not a list of adjectives. |
+| **Hard to copy** | What a rival couldn't match in a few months, and what builds it up over time. A feature usually isn't it. If there's nothing yet, say so, say how the strategy could earn something in the first two years, and list it under Still open. |
+| **What switching costs them** | What they must stop doing, learn, trust, connect, pay or risk, and which habits hold them where they are. |
+| **What we won't claim** | What we'll never promise, and whom we won't try to serve. |
 
-**Desired outcome criteria:** How would *the customer* recognize excellent progress? Include time, effort, predictability, accuracy, confidence, cost, or access as relevant.
+**What they gain**
 
-**Important distinction:** A job is not a proposed feature. “Know what remains due” can be a job; “tap the Bills tab” cannot.
+| Need | What they gain | Why it beats today | What would change our mind |
+| --- | --- | --- | --- |
+| JOB-01, OPP-01 | | | |
 
-## 7. Value proposition and meaningful differentiation
+## 8. Strategic choices
 
-**Customer promise:** For [segment in situation], [product] helps [job] by [distinct approach], unlike [best current alternative], with [meaningful benefit].
+**Where will we play, how will we win, and what do we give up?**
 
-| Priority job / need | Customer gain | Why better than current alternative? | What would change our mind? |
-|---|---|---|---|
-| JOB-01 / OPP-01 | | | |
+| Part | What to say |
+| --- | --- |
+| **The bet** | What we believe that most others in this space don't. If it was chosen from several strategies, link them and say why the others lost. |
+| **What winning means** | The valuable result for customers and the business. |
+| **Where we play** | Which group, moment, place and problem get priority. |
+| **How we win** | The different approach or advantage we're betting on. |
+| **How the choices fit together** | How the customer, the problem, the advantage and the principles make each other stronger. |
+| **The cost we accept** | What gets worse, or who waits, because of these choices. |
+| **What we need to be good at** | What must be true of the product to deliver the advantage. Not a technical spec. |
+| **What comes first** | What to earn first, then next. Not a roadmap. |
+| **What we say no to** | The tempting opportunities nearby that we decline on purpose. |
 
-**Reasons to believe, and why us:** Actual capabilities, real customer stories, distribution advantages or an insight others don't have—not a generic list of adjectives.
+**The choices**
 
-**Hard to copy:** What would a rival be unable to match in a few months, and what builds it up over time? A feature usually isn't it. If there's nothing yet, say so, say how the strategy could earn something in the first two years, and list it as an open question.
-
-**Adoption / switching calculus:** What must the customer stop doing, learn, trust, connect, pay, or risk? What habits or switching costs defend their current alternative?
-
-**Positioning boundaries:** What we will explicitly not claim, and whom we will not try to serve.
-
-## 8. Strategic choices and coherent product thesis
-
-**The bet:** What do we believe that most others in this space don't? If this was chosen from several strategies, link them and say why the others lost.
-
-**Winning aspiration:** What valuable result are we trying to create for customers and the business?
-
-**Where to play:** Which segment, moment, geography/channel, and problem space get priority?
-
-**How to win:** Which differentiated approach or advantage are we betting on?
-
-**Required capabilities (strategic, not technical specifications):** What must be true of our product/service to deliver that advantage?
-
-**Reinforcing choices:** How do the chosen segment, problem, differentiation, and experience principles strengthen one another?
-
-**Tradeoff ledger:**
-
-| Choice | We choose | Instead of | Why / condition for changing |
-|---|---|---|---|
+| ID | We choose | Instead of | Why, and what would change it |
+| --- | --- | --- | --- |
 | STR-01 | | | |
 
-**Strategic sequence:** What do we need to earn first, then next, before expanding? Do not present proposed horizons as committed roadmaps.
+## 9. Success
 
-**Anti-strategy:** Which tempting adjacent opportunities do we intentionally decline?
+**How will we know it's working?**
 
-## 9. Outcomes, value exchange, and causal logic
+| Part | What to say |
+| --- | --- |
+| **For the person (OUT-01)** | A change you could see in what they can do, how they act, how well-placed their confidence is, or how life goes. Not features shipped. |
+| **For the business (OUT-02)** | A plausible, specific benefit, and why it follows from the customer's success. |
+| **How one leads to the other** | `OPP-01 eased, so JOB-01 done, so OUT-01 better, so OUT-02 better`. Say why you believe each link. |
+| **Early sign** | What people do early on that shows the job got done. |
+| **Signs it's failing** | A signal that looks good but could hide harm, confusion, worry, low quality, exclusion or a bad incentive. |
 
-**Customer outcome (OUT-01):** Observable change in the person's ability, behavior, confidence *calibration*, or lived result—not number of features shipped.
+**What we'd measure**
 
-**Business outcome (OUT-02):** Plausible, specific business benefit, plus the value exchange linking it to customer success (retention, preference, engagement of a helpful kind, revenue, cost reduction, etc.).
+| ID | Signal | What it means | Today | Target | What could fool us |
+| --- | --- | --- | --- | --- | --- |
+| MET-01 | | | Not measured yet | Not set yet | |
 
-**Causal chain:** `OPP-01 relieved → JOB-01 completed → OUT-01 improved → OUT-02 improved`. Say why you believe each link.
+Don't make up targets to look mature. Say who sets them, and when.
 
-| ID | Outcome / metric | Operational definition | Baseline | Target | Source / owner | Countermetric |
-|---|---|---|---|---|---|---|
-| MET-01 | | | Not measured yet | Not set yet | | |
+## 10. Principles
 
-**Leading indicators:** What observable early behavior indicates the job was completed?
+**What won't we trade away?**
 
-**Guardrails:** What seemingly positive signal could conceal harm, confusion, anxiety, low quality, exclusion, or an incentive mismatch?
+| Part | What to say |
+| --- | --- |
+| **Character** | How it should feel to deal with, given the situation people are in. |
+| **Trust** | What it does and doesn't do with people's trust, choices and dignity. |
+| **Hard limits** | Only real policy, safety or business limits, each with its source and owner. A worry nobody has settled is an open question, not a limit. |
+| **What would betray the promise** | What it must never do, even if more people used it. |
 
-**Decision thresholds:** Who will set them and when? Do not invent KPIs to make a strategy look mature.
+**The principles:** three to six, each one a rule that settles an argument.
 
-## 10. Experience philosophy, principles, and hard boundaries
+| ID | Principle | What it settles |
+| --- | --- | --- |
+| PRIN-01 | | |
 
-List 3–6 product principles phrased as **decision rules**, each with the tradeoff it resolves.
+## 11. Situations
 
-| ID | Principle | Why it matters | Example when it changes a decision | Status |
-|---|---|---|---|---|
-| PRIN-01 | | | | PROPOSED |
+**Where does the strategy have to hold up?**
 
-**Brand/experience character:** The desired emotional texture and relationship with the customer, grounded in the situation.
+| Part | What to say |
+| --- | --- |
+| **How things get in** | For a main screen, or anything that shows people their own things. |
+| **The first time, before there's anything there** | What someone finds, and what happens for them. |
+| **Ways it could help** | Several ways the product might deliver this, without choosing one. |
+| **Not part of this bet** | What belongs to nearby products or later opportunities, and anything decided against, with the reason. |
 
-**Trust, agency, dignity, inclusion:** Which are core to this product and why?
+**The situations:** two to five. Include one that goes well, one it doesn't serve and one where something fails.
 
-**Non-negotiable boundaries:** Record only genuine approved policy, safety, or business constraints with a source and owner; unresolved concerns are risks, not phantom requirements.
+| ID | Situation | Good outcome | Where it could fail |
+| --- | --- | --- | --- |
+| SCN-01 | | | |
 
-**Anti-vision:** What product behavior would violate the intended promise even if it increased engagement?
+## 12. The bets
 
-## 11. Strategic scenarios and boundaries of scope
+**What does this rest on, and what would change our mind?**
 
-Include 2–5 representative customer situations, especially a successful normal case, an excluded/underserved case, and a failure/degraded-data case.
+| Part | What to say |
+| --- | --- |
+| **What we've learned** | What you researched, with links and dates, and what customers said or did: who, how many and when. Keep quotes real, and say who said them. |
+| **The best case against us** | What a smart person who disagrees would say. |
 
-| ID | Situation | Meaningful customer decision | Success state | What could go wrong | Relevant job/outcome |
-|---|---|---|---|---|---|
-| SCN-01 | | | | | JOB-01 / OUT-01 |
-
-**Strategic non-goals:** What belongs to adjacent products or later opportunities rather than this bet?
-
-**Possible value mechanisms:** Multiple ways the product might deliver value, without pretending one implementation is selected.
-
-**What matters most now:** What's essential to deliver the promise, and what can wait?
-
-## 12. What the bets rest on
+**The bets:** three to five, the one that matters most first. A reason can be something customers said, something you researched, experience or a conviction. Say which in a few words.
 
 | ID | We're betting that | Why we believe it | What would change our mind |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | BET-01 | | | |
 
-Put the bet that matters most first. Three to five is usually enough. A reason can be something customers said, something you researched, experience or a conviction. Say which in a few words.
+## 13. Next decisions
 
-**Sources:** Link anything you researched, with its date. Keep real quotes exact, and say who said them.
+**What's still undecided, and who decides?**
 
-**The best case against us:** What would a smart person who disagrees say?
+| Part | What to say |
+| --- | --- |
+| **The next decision** | One question, who decides and the real alternatives. |
 
-## 13. Open questions and decisions
-
-**Open questions:** Up to three, the ones that could change a choice first.
+**The questions:** up to three under Still open, the ones that could change a choice first.
 
 | Question | What it could change | Who decides |
-|---|---|---|
+| --- | --- | --- |
 | | | |
 
-**Next product decision:** [One question, its owner, and the real alternatives.]
-
-**Decision history:** Record major proposed, approved, rejected, or superseded strategic choices with date, owner and rationale.
+Decisions and their history live in `decisions.md`. Link it here.
 
 ---
 

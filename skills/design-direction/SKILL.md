@@ -1,11 +1,11 @@
 ---
 name: design-direction
-description: "Designer-led mobile UX: write a one-page design spec, compare five rough layouts, shape a sixth or refine a design, then finish in Figma. Also for just a design spec. Never builds without a yes."
-compatibility: "Codex, Claude or Claude Code. Optional Python 3.10+ helpers; Mobbin and Figma require separately available authorized tools. No npm dependencies for rough-wire exploration."
+description: "Designer-led mobile UX: compare flows, write a design spec, compare five layouts, shape a sixth or refine a design, then finish in Figma. Also for just a design spec. Never builds without a yes."
+compatibility: "Codex, Claude or Claude Code. Optional Python 3.10+ helpers; Mobbin and Figma require separately available authorized tools. No npm dependencies for drawing layouts."
 metadata:
   version: "2.2.0"
   updated: "2026-11-10"
-  adaptation: "Product Skills library adaptation: strategy-tree onboarding and a design spec"
+  adaptation: "Product Skills library adaptation: strategy-tree onboarding, flows and a design spec"
 ---
 
 # Design Direction · 2.2.0
@@ -24,9 +24,9 @@ invokes Design Direction. Do not begin a long workflow during unrelated coding t
    questions, one per turn. Use normal conversational text, not option buttons or a
    selection-question tool. Optional dimensions are thinking prompts, never answer menus.
    Accept long answers; retain nuance; skip anything already answered. Count follow-ups.
-3. **Structure before style or code.** In full exploration, first produce five low-fidelity box-wire alternatives.
-   Use plain boxes, concise real labels, grouping and rough priority. Do not start a React
-   gallery, install packages, build native components, or polish UI in this phase.
+3. **Structure before style or code.** In full exploration, first draw five layouts as detailed
+   black and white screens, side by side, with real words and real parts. All five share one
+   style, so only the idea differs. No color or brand yet. Do not start a React gallery, install packages, build native components, or polish UI in this phase.
 4. **Only decision-critical states.** Default to one shared representative scenario across
    all five options. Add a companion only when it can change a structural decision. No
    exhaustive state toolbar, every-state permutation, or simulated bank interactions.
@@ -39,7 +39,7 @@ invokes Design Direction. Do not begin a long workflow during unrelated coding t
    component shopping list, ratings, drag-and-drop mixer, or mandatory structured answers.
 7. **Synthesize with permission.** After the five reviews (or explicit user skips), read
    back one consolidated synthesis brief. Pause for approval BEFORE making Option Six.
-   Reconcile feedback into one coherent rough structure, not a collage.
+   Reconcile feedback into one coherent structure, not a collage.
 8. **Test structure against tasks before visual work.** Walk Option Six through key customer
    situations, resolve blockers, and get structural approval. A walkthrough is not real
    customer research. Do not treat approval of structure alone as permission to start visual
@@ -142,7 +142,7 @@ it's missing, and leave the rest of the page alone.
   newer design. Never leave two for the same design. Two experiences in one feature get a
   named link each.
 - Link what they'd open to show someone: a page, a picture or a Figma frame. Not a folder, a
-  note or a script. Say in a few words what it is, such as "approved rough layout" or "final".
+  note or a script. Say in a few words what it is, such as "approved layout" or "final".
 - After RETURN it's the confirmed Figma frame. If the user agreed changes that Figma doesn't
   have yet, link the version they agreed and say that Figma is behind.
 - Put the same link on the "Current design" line of SESSION.md in the same edit.
@@ -259,13 +259,56 @@ Don't update that specification when the design changes. List the lines that no 
 give the list to whoever writes the build spec. Design approval alone does not approve a
 conflicting product requirement or authorize implementation.
 
+## Compare flows, when it matters
+
+Five layouts of one flow are still one idea. So for the right experience, compare what happens
+before you write down what each screen needs. A flow says which screens there are, what's on each
+one and where each tap goes. It doesn't say where things sit, which is what layouts are for.
+
+**Compare two or three when** the experience is one they want to be the best at, or when two ways
+of doing it would need different screens, or ask something different of the person or the product.
+**Otherwise use one.** That covers settings, sign-in and anything else that only has to work, a
+change to a design they've approved, a whole product, and an experience with an approved story map
+or a flow they've already described. Put that flow in the design spec, and don't mention this step.
+One or two of the five layouts can still work differently. **They can also ask for other ways it could
+work at any point,** even while they're looking at layouts. Then compare flows, whatever this list says.
+
+1. **Write them** with [the template](templates/flows.md), after intake and before the design spec.
+   Save it as `flows.md` beside `design-spec.md`.
+   - Change who decides, who starts it, when it happens, or what the product does by itself. If two
+     flows have the same things on their screens, they're one flow.
+   - Keep to what's decided. At most one may bend a decision, when you think it's the better idea.
+     Say which decision, on its `It would change` line.
+   - Argue each one as if you wanted it to win. Give each its catch, and what the product has to
+     know for it to work. That line often finds the thing that could sink the idea.
+   - If you can't find a second flow you'd defend, use one and go on.
+2. **Make the page** and show it, or a picture of it. Run this from the skill's folder. Without
+   Python, draw the same boxes in the chat.
+
+   ```bash
+   python3 scripts/flows_page.py <path to flows.md>
+   ```
+
+3. **Ask them to choose.** Give each flow one line, say which you'd pick and why, and ask, "Which
+   flow should we design?" It gets its own message, and it isn't one of the six intake questions.
+   If they mix two, draw the mix as one flow and check that it still works from start to end.
+4. **Save the choice.** Mark it in `flows.md` and make the page again. Record it in `decisions.md`,
+   with the others under Turned down and why, as [keeping decisions and files in step](references/decisions.md)
+   describes. If the product has a `core-experiences.md`, its blank screens for this experience were
+   a first guess. Replace them with the chosen flow's, make that page again if Core Experiences is
+   installed, and say so in a line. If the flow also moves where the experience begins, ends or
+   leads to, show both and ask before you change that.
+
+Choosing a flow isn't a yes to the design spec or to draw. Write the design spec from it, then ask
+the usual question. If a later comment on a layout is really about the flow, say so and come back here.
+
 ## The design spec
 
 `design-spec.md` is one page that says what the design has to do, from
 [the template](templates/design-spec.md). It never says what it looks like, and it has nothing
 about code. Write it after intake, from what the files and the user have already said. Take what
 each screen needs from `core-experiences.md` and `story-map.md` when they exist, and keep their
-names for things. Keep your sources, assumptions and the search plan in SESSION.md, so the page
+names for things. When they've chosen a flow, its screens are the screens here. Keep your sources, assumptions and the search plan in SESSION.md, so the page
 stays easy to read.
 
 **If they only want the design spec,** or want to use Design Remix before any layouts, leave the
@@ -297,7 +340,7 @@ in one short message:
 - **What you'll research:** the questions, and where you'd look, such as public pages or a
   connected Mobbin. Leave out a search that can't teach anything new, such as a library already
   gone through for this feature.
-- **What they'll get:** five rough layouts in plain boxes.
+- **What they'll get:** five layouts as detailed black and white screens, side by side.
 
 End with one question: "Shall I go ahead and draw five?" That yes covers the design spec, the
 searches you named, choosing the five ideas and drawing them. Nothing runs before it. After
@@ -318,12 +361,12 @@ before this one.
 
 | Milestone | Produce / do | Read now | Pause for |
 |---|---|---|---|
-| BRIEF | Open-ended intake; the design spec: who it's for, key moments, what each screen needs, what's out of scope, what's still open | [intake](references/intake.md), [design spec](templates/design-spec.md) | One yes to the design spec, the searches and drawing five layouts, asked together |
+| BRIEF | Open-ended intake; two or three flows to choose from, when it matters; the design spec: who it's for, key moments, what each screen needs, what's out of scope, what's still open | [intake](references/intake.md), [flows](templates/flows.md), [design spec](templates/design-spec.md) | The flow, if there's a choice. Then one yes to the design spec, the searches and drawing five layouts, asked together |
 | SEARCH | Two-pass research questions (experience/content, structure/presentation), focused evidence and direct/adjacent/analogous Mobbin search descriptions | [research](references/research.md), [search plan](templates/research-search.md) | Nothing, when the yes to the design spec covers it |
 | REFERENCES | Two insights per inspected reference, borrow/adapt/reject decisions, shared priorities and five structural ideas | [Mobbin](references/mobbin.md), [reference review](templates/reference-review.md), [directions](templates/directions.md) | Nothing, when the yes to the design spec covers it. What shaped the five is shown with them |
-| SYNTHESIS | Render five rough options; show overview; stop for open-ended critique of each; capture feedback; consolidate synthesis brief | [exploration](references/exploration.md), [dictation review](references/dictation-review.md), [review template](templates/reviews.json), [synthesis brief](templates/synthesis-brief.md) | Accurate interpretation of feedback and permission to draw Option Six |
-| STRUCTURE | Draw Option Six; pause for reaction; walk through tasks, then have a separate AI walk them too; propose and apply only agreed changes; record remaining assumptions | [task review](references/task-review.md), [structure](templates/structure.md), [walkthrough](templates/task-walkthrough.md), [judge's note](templates/judge.md) | Rough structure approval AND explicit permission before visual work |
-| VISUAL | Express the approved structure; use focused visual research as needed; principal critique and approved refinement; preserve rough-wire decisions | [visual design](references/visual-design.md), [visual review](templates/visual-review.md) | Visual result ready to export; NOT final approval of the later human-refined frame |
+| SYNTHESIS | Draw five options; show overview; stop for open-ended critique of each; capture feedback; consolidate synthesis brief | [exploration](references/exploration.md), [dictation review](references/dictation-review.md), [review template](templates/reviews.json), [synthesis brief](templates/synthesis-brief.md) | Accurate interpretation of feedback and permission to draw Option Six |
+| STRUCTURE | Draw Option Six; pause for reaction; walk through tasks, then have a separate AI walk them too; propose and apply only agreed changes; record remaining assumptions | [task review](references/task-review.md), [structure](templates/structure.md), [walkthrough](templates/task-walkthrough.md), [judge's note](templates/judge.md) | Structure approval AND explicit permission before visual work |
+| VISUAL | Express the approved structure; use focused visual research as needed; principal critique and approved refinement; preserve the approved layout's decisions | [visual design](references/visual-design.md), [visual review](templates/visual-review.md) | Visual result ready to export; NOT final approval of the later human-refined frame |
 | FIGMA | Export the five alternatives plus synthesized sixth at their existing approved fidelity; validate native editability, labels and all six frame links | [Figma round trip](references/figma-roundtrip.md), [export report](templates/figma-export.md) | Authorized destination BEFORE writes; verified export receipt, then stop for manual refinement |
 | RETURN | On the user's return only: freshly inspect the exact chosen frame, preserve its snapshot, summarize changes, reconcile requirements | [Figma round trip](references/figma-roundtrip.md), [return review](templates/figma-return.md) | Confirmation of the user-refined authoritative frame; no app writes |
 | HANDOFF | Native component/data/state contracts from the returned frame, implementation plan, exact proposed app files, acceptance checks | [native handoff](references/native-handoff.md), [handoff](templates/handoff.md) | Handoff approval only; app writes require separate authorization |
@@ -390,16 +433,15 @@ After coverage of all five or documented user skips, consolidate directions, pre
 rejections, conflicts and open questions. Ask only about decision-changing ambiguity.
 Do not treat "I like it" as "include it unchanged." See [review guidance](references/dictation-review.md).
 
-## Rough-wire delivery
+## How the layouts are made
 
-Preferred deliverables are annotated SVG/image wires or accessible box diagrams, not a
-coded app. The optional [wire renderer](assets/wires/USAGE.md) creates SVG documents and
-an inert HTML contact sheet from JSON using Python's standard library. This is a document
-renderer, not an interactive prototype: no React, package installation, server, network,
-state controls, selectors, forms, or app source. Use an existing drawing tool when available.
-Do not make this renderer a mandatory format or confuse its output with native validation.
+They're pictures of screens, not a coded app. The included [screen maker](assets/wires/USAGE.md)
+takes a plan and a small piece of HTML for each phone, adds one shared black and white style, and
+makes a page with all five side by side. It lists anything that isn't on the screen. It needs only
+Python: no packages, server, network, forms or app source. Use an existing drawing tool when that's
+better, at the same level of detail.
 
-For each option show: name, organizing idea, one rough wire, stable section labels,
+For each option show: name, organizing idea, one drawing, stable section labels,
 main tradeoff, and the same representative scenario. Reveal a critical companion only when
 it helps the current discussion. Do not bury all five in a long prose description.
 

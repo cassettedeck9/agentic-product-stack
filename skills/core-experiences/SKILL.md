@@ -48,6 +48,8 @@ For each one, write what the template asks for: its job in one line, how it begi
 
 Then give it one to five blank screens. They're grey boxes with a name, there to show how someone moves through the product. Don't put words or a layout in them.
 
+Draw one flow for each, your best guess. Don't offer other versions here, because most would leave the rest of the page as it is. Design Direction compares flows later, for the experiences that deserve it. The exception is a choice that would add, drop or join an experience. Bring that to the talk.
+
 Save it as `core-experiences.md` beside `foundations.md`, from [the template](templates/core-experiences.md), and make the page:
 
 ```bash
@@ -96,6 +98,8 @@ Then record what would still be true after every screen was redrawn, as [keeping
 ## When something changes
 
 Start from the saved file, not from scratch. Say what the change touches, show it, and ask before you replace anything approved. Keep the names of experiences steady, because folders and other files use them. If one has to change, list the files that use the old name and offer to fix them.
+
+When Design Direction settles the flow for an experience, its screens replace the blank ones here. That needs no new yes for the page, unless it moves where the experience begins, ends or leads to.
 
 When an experience gets a story map, add its `Story map` line and make the page again, so people can open it from here.
 

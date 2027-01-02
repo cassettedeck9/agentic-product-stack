@@ -1,6 +1,6 @@
 ---
 name: competitive-review
-description: Research who a product is up against and keep it current. Finds the competitors, shows what each one promises, what it offers and what it's like to use, with real screenshots, looks at the business behind it, compares them feature by feature with the user's product, and helps the user decide where to be different. Use whenever someone asks who their competitors or rivals are, wants a competitive analysis, a market landscape, a feature comparison or a profile of one company, asks how they compare or where there's room for them, or wants to add or refresh a rival in `competitive.md`. Not for a full inventory of screens for one feature, which is Design Remix, and not for saving examples of great design, which is Inspiration Board.
+description: Research who a product is up against and keep it current. Finds the competitors, shows what each one promises, what it offers and what it's like to use, with real screenshots, looks at the business behind it, compares them feature by feature with the user's product, saves the rivals' best screens for the inspiration board, and helps the user decide where to be different. Use whenever someone asks who their competitors or rivals are, wants a competitive analysis, a market landscape, a feature comparison or a profile of one company, asks how they compare or where there's room for them, or wants to add or refresh a rival in `competitive.md`. Not for a full inventory of screens for one feature, which is Design Remix, and not for saving examples of great design, which is Inspiration Board.
 ---
 
 # Competitive Review
@@ -37,7 +37,7 @@ Search first, then suggest a list in four groups:
 
 Say in one line why each is there, and recommend four to six to profile. Mix the groups, and always include the two or three products most customers would name. A review of tiny apps with the same promise isn't a landscape, however close they are. If a tiny one matters, profile it beside the big ones. The rest get one line under "Also in this market". What people do instead gets a line in the comparison, and a profile only if a company makes it.
 
-Ask if this is the right list to study. If they already named the companies, don't make them choose again. Start on those, still search for the same promise, and mention anyone important they left out.
+Ask if this is the right list to study, and say that you'll save screenshots from public pages in the project as you go. If they already named the companies, don't make them choose again. Start on those, still search for the same promise, and mention anyone important they left out.
 
 ## 3. Profile each one
 
@@ -64,6 +64,8 @@ An advantage is something a rival can't copy in a few months: people who'd lose 
 Read reviews for what customers praise and complain about. Review sites usually show more, and newer ones, than an app store page. A few reviews are a few people, so say how many you read and how old they are.
 
 If the app has helpers (subagents), give each one a company, the template, the walkthrough guide, the moments, the rows of the feature table and the rules below. Each helper sees only one company, so fill in "Only here" yourself once they're all back, and look at every picture they saved.
+
+**Keep the best screens.** Once all the profiles are done, save the few screens that do something great to the product's inspiration library: up to two for each company, and about ten in all. [Saving the best screens](references/best-screens.md) says what earns a place and how to save it. They don't need a yes, because the library is only a collection. Nothing goes on a board until the person picks it.
 
 ### Money
 
@@ -122,7 +124,7 @@ Before you show anything:
 
 Many people can't see pictures inside a Markdown file. If they can't, offer the same page as one private file with the pictures in it. Never publish it.
 
-In the conversation, keep it short enough to read in a minute: who they're really up against, the one or two findings that surprised you, the bets, and your question. Say what you couldn't open. Link the files for the rest.
+In the conversation, keep it short enough to read in a minute: who they're really up against, the one or two findings that surprised you, the bets, one line on the screens you saved for inspiration, and your question. Say what you couldn't open. Link the files for the rest.
 
 ## Keep it current
 
@@ -130,7 +132,7 @@ Start from the saved files, never from scratch.
 
 - **The saved review doesn't say what each product is like to use:** it was made with an older version of this skill. Say so, and offer to fill in what's missing.
 - **Add a rival:** if they didn't name one, look for the closest promise first (step 2) and say why you picked it. Write its profile, add its section and its place in every table, and update the counts. If a conclusion no longer holds, mark that line "(out of date, waiting for your yes)" and ask.
-- **Refresh one:** check prices, releases, money and news since the date on the profile. Update what moved, and add a line under "What changed" with the date.
+- **Refresh one:** check prices, releases, money and news since the date on the profile. Update what moved, save any new screen that earns a place in the library, and add a line under "What changed" with the date.
 - **Something they just did:** say what it means for the person's choice, in a sentence. Most news changes nothing, and that's worth saying.
 
 Suggest a refresh when a profile you're relying on is more than three months old. Ask before you change a conclusion or anything the person decided. Past six companies, ask which one to move to "Also in this market". Its profile stays.
@@ -139,11 +141,13 @@ Never remove an old number: move it to "What changed", because the direction it 
 
 ## Working with the inspiration board
 
-They're two sides of the same coin. The review keeps what's true about each company. The board keeps what's worth borrowing.
+They're two sides of the same coin. The review keeps what's true about each company. The board keeps what's worth borrowing. They stay two steps, because people need to know their rivals before they choose a strategy, and inspiration helps most once they know what they're solving.
 
-- When you find something a rival does brilliantly, suggest it for the board, up to three each time, with one line on what makes it great. Save it only with a yes, the way the Inspiration Board skill does. If that skill isn't here, a yes puts a link under "Visual inspiration" instead. Until then, leave that part empty.
-- "Visual inspiration" in `competitive.md` holds three or four links to examples on the board. Don't describe them twice.
+- **You save the rivals' half.** Their best screens go in the library as you review them, as [saving the best screens](references/best-screens.md) describes. Inspiration Board starts from those and looks mostly beyond the rivals.
+- **The person picks.** Never star a screen for them, or put one on a board yourself.
+- **"Visual inspiration" in `competitive.md`** lists what you saved, one line each, until they pick. After that it links to the examples on the board, three or four at most.
 - If `competitive.md` already has full entries there, leave them, and offer to move them.
+- **The review was made before this and the library has none of its screens:** offer to choose them from `competitors/screens/`. Don't research the companies again for it.
 
 ## Fix the files yourself
 

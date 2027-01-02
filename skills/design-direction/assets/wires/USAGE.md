@@ -1,11 +1,48 @@
-# Optional rough-wire document renderer
+# Drawing the layouts
 
-This replaces the v1 React gallery. It produces SVG box wires and an inert HTML overview/focus
-page. There is no JavaScript, form, component picker, state toolbar, bank action, audio capture,
-server, npm install or application build. Normal dictation stays in the Claude conversation.
-Using a drawing tool instead is fine; do not let this renderer dictate the information architecture.
+Two scripts, both plain Python with nothing to install. Neither makes JavaScript, forms, a server or an
+app. People react in the conversation, by voice or text. Another drawing tool is fine too.
 
-## Run from the skill directory
+- **`screens_page.py`** makes detailed black and white phone screens. Use this one.
+- **`render_wires.py`** draws plain boxes from the plan alone. Use it only when you can't write HTML,
+  or someone asks for something rougher. It also checks the plan for both.
+
+## Detailed screens
+
+```
+python3 scripts/screens_page.py --plan examples/morning-layouts/plan.json --screens examples/morning-layouts --out /actual/new/layouts
+```
+
+Write the plan (below), then one small HTML file for each option: `option-1.html` to `option-5.html`,
+or `option-6.html` alone for the sixth. Each holds only what's inside the phone. The script adds the
+phone, the time (`"time": "7:04"` in the plan), the shared style, the captions and a page for each option
+with its parts named. Then open the page, look at it, and fix anything cut off or crowded.
+
+Mark each part with `data-section="…"`, using the section IDs in the plan. A section you don't mark is
+listed under the drawing as not on this screen, so leave one out only when it's a tap away.
+
+| To draw | Write |
+| --- | --- |
+| Words | `<div class="title">`, `title big`, `title small`, `strong`, `note` |
+| Buttons | `<div class="button">Done</div>`, `button quiet`, `button plain` |
+| Somewhere to type | `<div class="field">Add something</div>`, `field large` |
+| A list | `<div class="item"><div class="circle"></div><div>Library books<small>Due today</small></div></div>` |
+| Ticks and switches | `circle`, `circle on`, `square`, `switch`, `switch on` |
+| A card, or a pile of them | `card`, with `card behind` twice before it for a pile |
+| A sheet pulled up from the bottom | `sheet`, last on the screen |
+| A bar at the bottom | `<div class="tabs"><div class="on">…</div><div>…</div></div>` |
+| A person, a label, a photo | `<div class="person">ML</div>`, `person big`, `pill`, `photo` |
+| Progress | `<div class="bar"><div style="width:40%"></div></div>` |
+| An icon | `<i data-icon="check"></i>`. A wrong name lists them all. |
+| Arranging | `row`, `apart`, `stack`, `fill` (pushes the rest down), `gap-s`, `gap`, `gap-l`, `line` |
+
+Use a `style` for size and position only. The script refuses color, links, pictures, scripts and forms,
+and says which line to fix. Don't change `screens.css` for one option: the shared style is what makes the
+comparison fair.
+
+If an option has a critical companion, draw it in `option-2-also-1.html`. It shows on that option's page.
+
+## Plain boxes
 
 ```
 python3 scripts/render_wires.py --plan examples/linked-accounts-plan.json --validate-only
@@ -33,8 +70,7 @@ beside the wire as review annotations. Each concept supplies `name`, `hypothesis
 ID plus `body` (text lines) and/or `groups` (objects containing label and body lines).
 
 Change ordering, grouping, information priority and action context; do not merely rename the
-same boxes. This deliberately simple stacked/nested box vocabulary is not a full design tool.
-Use another artifact method for split layouts, navigation maps or other richer structures.
+same parts.
 
 `critical_companions` is normally empty. Each item must have `name`, `why_decision_relevant`
 and its own sections. At most two companions per option without an actual

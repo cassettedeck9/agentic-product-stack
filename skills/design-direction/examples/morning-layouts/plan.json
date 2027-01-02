@@ -1,0 +1,284 @@
+{
+  "schema_version": 2,
+  "kind": "exploration",
+  "illustrative": true,
+  "title": "The morning: five layouts",
+  "scenario": "Same flow and same content. Only what leads, and where things are, is different.",
+  "time": "7:04",
+  "fixtures": [
+    "A made-up parent on a Tuesday at 7:04, with 12 things on the list.",
+    "“Ms. Lee needs the trip form back” was added on Sunday."
+  ],
+  "essential_requirements": [
+    {
+      "id": "R1",
+      "text": "See one thing, and a true reason it is first."
+    },
+    {
+      "id": "R2",
+      "text": "Say it is done, or not now."
+    },
+    {
+      "id": "R3",
+      "text": "Add something."
+    },
+    {
+      "id": "R4",
+      "text": "Get to the whole list."
+    }
+  ],
+  "section_registry": {
+    "one-thing": {
+      "name": "The One Thing",
+      "purpose": "What to do first."
+    },
+    "reason": {
+      "name": "The Reason",
+      "purpose": "Why it comes first."
+    },
+    "actions": {
+      "name": "Done and Not Now",
+      "purpose": "How they answer it."
+    },
+    "add": {
+      "name": "Add",
+      "purpose": "Put something new in."
+    },
+    "whole-list": {
+      "name": "Whole List",
+      "purpose": "Everything else, still there."
+    }
+  },
+  "concepts": [
+    {
+      "id": "option-1",
+      "name": "One thing only",
+      "hypothesis": "Nothing on the screen but the one thing.",
+      "tradeoff": "The calmest, but less sign that the rest is safe.",
+      "covers": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "sections": [
+        {
+          "section": "whole-list",
+          "body": [
+            "12 things"
+          ]
+        },
+        {
+          "section": "one-thing",
+          "body": [
+            "Ms. Lee needs the trip form back"
+          ]
+        },
+        {
+          "section": "reason",
+          "body": [
+            "Ms. Lee is waiting",
+            "You added this on Sunday"
+          ]
+        },
+        {
+          "section": "actions",
+          "body": [
+            "Done",
+            "Not now"
+          ]
+        },
+        {
+          "section": "add",
+          "body": [
+            "Add something"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "option-2",
+      "name": "Reason first",
+      "hypothesis": "Who’s waiting leads. What to do follows.",
+      "tradeoff": "Hard to ignore, but weaker when the reason is only a date.",
+      "covers": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "sections": [
+        {
+          "section": "reason",
+          "body": [
+            "Ms. Lee is waiting",
+            "You added this on Sunday"
+          ]
+        },
+        {
+          "section": "one-thing",
+          "body": [
+            "Ms. Lee needs the trip form back"
+          ]
+        },
+        {
+          "section": "actions",
+          "body": [
+            "Done",
+            "Not now"
+          ]
+        },
+        {
+          "section": "add",
+          "body": [
+            "Add something"
+          ]
+        },
+        {
+          "section": "whole-list",
+          "body": [
+            "12 things"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "option-3",
+      "name": "Folded list",
+      "hypothesis": "Everything else waits below, and pulls up.",
+      "tradeoff": "Shows nothing is lost, but it can pull people back in.",
+      "covers": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "sections": [
+        {
+          "section": "one-thing",
+          "body": [
+            "Ms. Lee needs the trip form back"
+          ]
+        },
+        {
+          "section": "reason",
+          "body": [
+            "Ms. Lee is waiting",
+            "You added this on Sunday"
+          ]
+        },
+        {
+          "section": "actions",
+          "body": [
+            "Done",
+            "Not now"
+          ]
+        },
+        {
+          "section": "whole-list",
+          "body": [
+            "12 things"
+          ]
+        },
+        {
+          "section": "add",
+          "body": [
+            "Add something"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "option-4",
+      "name": "Type first",
+      "hypothesis": "Somewhere to type is always at the top.",
+      "tradeoff": "Fastest for adding, but the morning comes second.",
+      "covers": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "sections": [
+        {
+          "section": "add",
+          "body": [
+            "Add something"
+          ]
+        },
+        {
+          "section": "one-thing",
+          "body": [
+            "Ms. Lee needs the trip form back"
+          ]
+        },
+        {
+          "section": "reason",
+          "body": [
+            "Ms. Lee is waiting",
+            "You added this on Sunday"
+          ]
+        },
+        {
+          "section": "actions",
+          "body": [
+            "Done",
+            "Not now"
+          ]
+        },
+        {
+          "section": "whole-list",
+          "body": [
+            "12 things"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "option-5",
+      "name": "The pile",
+      "hypothesis": "Everything is one pile. “Not now” sends it to the back.",
+      "tradeoff": "One idea explains it all, but a pile can feel heavy.",
+      "covers": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "sections": [
+        {
+          "section": "reason",
+          "body": [
+            "Ms. Lee is waiting",
+            "You added this on Sunday"
+          ]
+        },
+        {
+          "section": "one-thing",
+          "body": [
+            "Ms. Lee needs the trip form back"
+          ]
+        },
+        {
+          "section": "actions",
+          "body": [
+            "Done",
+            "Not now"
+          ]
+        },
+        {
+          "section": "whole-list",
+          "body": [
+            "12 things"
+          ]
+        },
+        {
+          "section": "add",
+          "body": [
+            "Add something"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -58,11 +58,14 @@ Track question count and covered dimensions in SESSION.md, not a visible questio
 
 ## Design spec and checkpoint
 
+If what happens is still a real choice, compare flows first, as the entry skill's **Compare flows, when
+it matters** says. Most experiences don't need it.
+
 Write `design-spec.md` from [the template](../templates/design-spec.md). Keep it to a page. Propose missing content rather than attributing
 it to the user. Label facts, assumptions and suggestions. Content needs may change after
 structural exploration. Check that the page has a coherent job; propose a split when one
 screen is trying to do unrelated work. Do not silently add a second screen.
 
-Present the design spec in a few lines with a link to the page, with the searches you'd run and the five rough layouts that
+Present the design spec in a few lines with a link to the page, with the searches you'd run and the five layouts that
 come next. Ask once: "Shall I go ahead and draw five?" See the entry skill's **One yes before the
 five layouts**. Wait. Do not search Mobbin or generate options before this yes.

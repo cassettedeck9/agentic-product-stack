@@ -373,7 +373,12 @@ You chose the first one: ready at the minute people asked for. The review suppor
 
 ## Visual inspiration
 
-- [Crumbline order screen](inspiration/order-pickup/crumbline-order-screen.md): A photo of the right door
+**Saved to the library, waiting for your pick**
+
+- [Crumbline: which door to use](inspiration/library/img/crumbline-pickup-door.jpg): Shows a photo of the right door, so you don't have to look for it
+- [Plateful: a window you can plan around](inspiration/library/img/plateful-window.jpg): Gives a start and an end time before you pay
+
+Nothing from Tillwell. Its screens are for the shop, and none of them stood out.
 
 ## What changed
 

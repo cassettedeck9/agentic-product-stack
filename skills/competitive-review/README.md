@@ -37,7 +37,7 @@ In Codex, ask it to use the Competitive Review skill.
 | Finds the competitors | Pick which ones to study |
 | Profiles each one, with links and dates | Add what you know that isn't public |
 | Suggests two or three bets, and argues against each one | Choose where you'll be different |
-| Spots what a rival does brilliantly | Decide what goes on the inspiration board |
+| Saves the rivals' best screens to your inspiration library | Pick which ones go on a board |
 
 ## What it saves
 
@@ -46,18 +46,20 @@ In your product's folder, usually `docs/product-wiki/products/<product>/`:
 ```text
 your-product/
 ├── competitive.md       The whole review, with a short version on page one
-└── competitors/
-    ├── rival-one.md     The evidence, with sources and dates
-    ├── rival-two.md
-    └── screens/         Their screenshots. Keep these in a private repo
+├── competitors/
+│   ├── rival-one.md     The evidence, with sources and dates
+│   ├── rival-two.md
+│   └── screens/         Their screenshots
+└── inspiration/
+    └── library/         Their best few screens, ready for Inspiration Board
 ```
 
-`competitive.md` stands on its own, so you don't have to open the profiles. Every section has the same five parts as your foundations. The profiles hold the evidence, and grow over time.
+`competitive.md` stands on its own, so you don't have to open the profiles. Every section has the same five parts as your foundations. The profiles hold the evidence, and grow over time. Keep all of it in a private repo, because the screenshots belong to other companies.
 
 ## Works with
 
 - **Product Foundations** tells it who your customer is and how you plan to win.
-- **Inspiration Board** keeps the examples worth borrowing. The review keeps the facts about each company.
+- **Inspiration Board** starts with the rivals' best screens from this review, so it can spend its time on great work from everywhere else. You pick what stays.
 - **Design Remix** goes deeper on the screens for one feature. Start it with the companies you've already reviewed.
 
 ## Good to know

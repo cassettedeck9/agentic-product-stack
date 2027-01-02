@@ -2,7 +2,7 @@
 
 ## 1. Narrative canvas
 
-Develop all seven parts explicitly; depth follows the available strategic substance.
+Develop all seven sections explicitly; depth follows the available strategic substance. Each one uses [the standard layout](standard-layout.md), with the names below as its lines. An approved choice from the foundations says so and keeps its number, such as “Approved, STR-04”.
 
 1. **Who it's for:**
    - **The person and the moment:** Who is the customer in a specific situation?
