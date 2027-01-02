@@ -12,17 +12,20 @@ Each of these skills is a guided conversation. The AI asks a question at a time,
 
 ## Install
 
-Pick the app you use. You only do this once, and you get all fifteen.
+Pick the one you use. You only do this once, and you get all fifteen. Use one way only, or you'll see every skill twice.
 
-### Claude Code
+### Claude
 
-Open Claude Code, type this and press Enter:
+Add them to your Claude account. They'll work in Claude Code, in the desktop app and on the web.
 
-```text
-/plugin install product-skills --marketplace cassettedeck9/agentic-product-stack
-```
+1. Open [your plugins page](https://claude.ai/customize/plugins).
+2. Choose **Add**, then **Add marketplace**, then **Add from a repository**.
+3. Enter `cassettedeck9/agentic-product-stack`, and choose **Sync**.
+4. Open **product-skills** in the list, and add it.
 
-To check it worked, type `/product-workflow`. It should show up as you type.
+If you don't see these options, your company may have turned them off. The skills save files as they go, so Claude Code is the best place to use them.
+
+To check it worked, start a new Claude Code session and type `/product-workflow`. It shows up as `/product-skills:product-workflow`.
 
 ### Codex
 
@@ -36,14 +39,13 @@ codex plugin add product-skills@agentic-product-stack
 Then start a new Codex session. To check it worked, type `$` and look for `product-workflow`.
 
 <details>
-<summary><strong>Claude on the web, or the Claude desktop app</strong></summary>
+<summary><strong>Claude Code, on this computer only</strong></summary>
 
-1. Open **Customize** in the sidebar, then **Plugins**.
-2. Click **Add**, then **Add marketplace**, then **Add from a repository**.
-3. Enter `cassettedeck9/agentic-product-stack`.
-4. Add **product-skills** from the list.
+Open Claude Code in your terminal, type this and press Enter:
 
-If you don't see these options, your company may have turned them off. The skills save files as they go, so Claude Code and Codex are the best places to use them.
+```text
+/plugin install product-skills --marketplace cassettedeck9/agentic-product-stack
+```
 
 </details>
 
@@ -135,7 +137,7 @@ Only need one thing? Start where you're stuck. You can use any of them on its ow
 | "It's good. Make it great." | [Score to Beat](skills/score-to-beat/README.md)<br>`/score-to-beat` | The best version yet, after rounds of scoring |
 | "Will people get it?" | [Synthetic Users](skills/synthetic-users/README.md)<br>`/synthetic-users` | Where people could get stuck, and what to ask real ones |
 
-The `/name` commands are for Claude Code. In Codex, type `$` and pick the skill. In either one, you can also just say what you need, like "Who are our competitors?"
+The `/name` commands are for Claude Code. Type one and pick it from the list, where it starts with `product-skills:`. In Codex, type `$` and pick the skill. In either one, you can also just say what you need, like "Who are our competitors?"
 
 [The Workflow](https://cassettedeck9.github.io/product-skills/idea-to-design-to-build.html) shows how they fit together, from idea to code.
 
