@@ -206,8 +206,8 @@ document for every interaction or require a full feature design before exploring
    where it begins and ends, and whether it's one to be the best at. Keep to those edges. If it has
    no foundations of its own, that part and the product's foundations are enough to start. When the
    experience has a `story-map.md`, every option has to get someone through its first version, and
-   the steps marked as mattering most get the most care. The blank screens there aren't a layout, so
-   don't copy them.
+   the steps marked as mattering most get the most care. The screens there are a first guess at
+   what's on each one. They aren't a layout or agreed wording, so don't copy them.
    Follow parent links, and read relevant `decisions.md` and `session-state.md` files when present.
    Read the product's `research/domain.md` when present: it lists what the team decided applies
    from its deep dives. Use it as context for the design spec.
@@ -294,7 +294,7 @@ work at any point,** even while they're looking at layouts. Then compare flows, 
    If they mix two, draw the mix as one flow and check that it still works from start to end.
 4. **Save the choice.** Mark it in `flows.md` and make the page again. Record it in `decisions.md`,
    with the others under Turned down and why, as [keeping decisions and files in step](references/decisions.md)
-   describes. If the product has a `core-experiences.md`, its blank screens for this experience were
+   describes. If the product has a `core-experiences.md`, its screens for this experience were
    a first guess. Replace them with the chosen flow's, make that page again if Core Experiences is
    installed, and say so in a line. If the flow also moves where the experience begins, ends or
    leads to, show both and ask before you change that.

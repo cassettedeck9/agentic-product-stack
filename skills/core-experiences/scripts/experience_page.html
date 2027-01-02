@@ -11,7 +11,7 @@ main{max-width:1440px;margin:auto;padding:40px 24px 80px}
 h1{font-size:34px;line-height:1.1;margin:0 0 14px}h2{font-size:26px;line-height:1.2;margin:0 0 14px}p{margin:0 0 6px}a{color:inherit}
 small{display:block;font-size:12px;color:#666}
 .how{margin:22px 0 14px;font-size:13px}.how b{background:#ffe600;padding:1px 6px}
-.row-of{display:grid;grid-template-columns:repeat(__COUNT__,minmax(158px,1fr));grid-template-rows:auto auto;gap:0 14px;border-top:3px solid #111;padding:18px 3px 3px;overflow-x:auto}
+.row-of{display:grid;grid-template-columns:repeat(__COUNT__,minmax(var(--wide),1fr));grid-template-rows:auto auto;gap:0 20px;border-top:3px solid #111;padding:18px 3px 3px;overflow-x:auto}
 .exp{display:grid;grid-row:1/-1;grid-template-rows:subgrid}
 button{font:inherit;color:#111;text-align:left;background:#fff;border:1px solid #111;padding:12px;cursor:pointer;display:flex;flex-direction:column;position:relative}
 button:before{content:"";position:absolute;top:-19px;left:50%;height:18px;border-left:3px solid #111}
@@ -19,23 +19,31 @@ button b{font-size:16px;line-height:1.25;margin:2px 0 8px}button span{font-size:
 .best b{background:#ffe600;align-self:flex-start;padding:1px 6px;margin-left:-6px}
 button[aria-pressed=true]{outline:3px solid #111}button:focus-visible{outline:3px dashed #111;outline-offset:2px}
 .screens{padding-top:22px;display:flex;flex-direction:column;align-items:center}
-figure{margin:0 0 34px;width:150px;position:relative}figcaption{font-size:12px;line-height:1.35;text-align:center;margin-top:8px}
+main{--wide:206px}main.computer{--wide:214px}
+figure{margin:0 0 34px;width:100%;max-width:210px;position:relative}figcaption{font-size:12px;line-height:1.35;text-align:center;margin-top:8px}
 figure+figure:before{content:"↓";position:absolute;top:-29px;left:0;right:0;text-align:center;font-size:16px;line-height:1}
 figure.other:before{content:"or";font-size:12px;color:#666;top:-26px}
-.screen{height:250px;border:2px solid #111;border-radius:16px;padding:22px 12px 12px;display:flex;flex-direction:column;gap:8px;overflow:hidden}
-.screen i{display:block;flex:none;border-radius:4px;background:#ddd}
-.screen .title{height:14px;width:70%;background:#aaa}
-.screen .text{height:22px;background:repeating-linear-gradient(#ddd 0 7px,#fff 7px 14px)}
-.screen .field,.screen .second,.screen .row{height:26px;border:1.5px solid #aaa;background:#fff}
-.screen .button{height:26px;background:#111}.screen .card{height:78px}.screen .gap{height:44px;background:none}
-.screen .row{border-width:0 0 1.5px;border-radius:0}
-.screen .row:after,.screen .switch:after{content:"";display:block;height:8px;width:65%;background:#ddd;margin-top:8px}
-.screen .switch{height:26px;background:none;position:relative}
-.screen .switch:before{content:"";position:absolute;right:0;top:4px;width:26px;height:14px;border-radius:9px;background:#aaa}
-.screen .tick{width:38px;height:38px;border-radius:50%;border:2px solid #aaa;background:#fff;align-self:center}
-.screen .keys{height:76px;margin:auto -12px -12px;border-radius:0;background:repeating-linear-gradient(90deg,#ccc 0 11px,transparent 11px 14.6px) 1.5px 0,#eee;border:solid #eee;border-width:8px 3px}
-.computer figure{width:100%;max-width:230px}.computer .screen{height:150px;border-radius:6px;padding:16px 14px 10px;gap:7px}
-.computer .screen .card{height:38px}.computer .screen .button,.computer .screen .second{width:45%;height:20px}.computer .screen .gap{height:14px}.computer .screen .keys{display:none}.computer .screen .row{height:18px}.computer .screen .row:after{margin-top:4px}
+.screen{min-height:380px;border:2px solid #111;border-radius:24px;padding:20px 14px 16px;display:flex;flex-direction:column;gap:9px;overflow:hidden;font:13px/1.35 Inter,Helvetica,Arial,sans-serif;overflow-wrap:anywhere}
+.screen i{display:block;flex:none;font-style:normal;border-radius:7px}
+.side{display:flex;gap:9px}.screen .side i{flex:1}
+.screen .title{font-size:18px;line-height:1.2;font-weight:700}.screen .note{font-size:12px;color:#555}
+.screen .button,.screen .second,.screen .field,.screen .card{border:1.5px solid #111;padding:9px 10px}
+.screen .button,.screen .second{text-align:center;font-weight:700}.screen .button{background:#111;color:#fff}
+.screen .field{border-color:#777;color:#555}.screen .link{text-align:center;text-decoration:underline;padding-top:3px}
+.screen .row,.screen .check,.screen .switch{display:flex;align-items:center;gap:9px;border-bottom:1px solid #bbb;border-radius:0;padding:6px 0 9px}
+.screen .row:after{content:"›";margin-left:auto;font-size:18px;line-height:1;color:#555}
+.screen .check:before{content:"";flex:none;width:15px;height:15px;border:1.5px solid #111;border-radius:4px}
+.screen .switch:after{content:"";flex:none;margin-left:auto;width:28px;height:16px;border-radius:9px;background:radial-gradient(circle at 20px 8px,#fff 5px,#111 6px)}
+.screen .tab{text-align:center;font-size:12px;border-top:1px solid #bbb;border-radius:0;padding-top:8px}
+.screen .picture{height:90px;border:1.5px solid #777;background:linear-gradient(to top right,#0000 49.5%,#777 49.5% 50.5%,#0000 50.5%),linear-gradient(to bottom right,#0000 49.5%,#777 49.5% 50.5%,#0000 50.5%)}
+.screen .line{height:1px;background:#bbb}.screen .gap{flex:1;min-height:6px}
+.screen .tick{width:44px;height:44px;border:2px solid #111;border-radius:50%;display:grid;place-items:center}
+.screen .tick:before{content:"";width:16px;height:8px;border:solid #111;border-width:0 0 2.5px 2.5px;transform:rotate(-45deg) translate(1px,-2px)}
+.screen .keys{height:110px;margin:auto -14px -16px;border-radius:0;background:linear-gradient(#ddd,#ddd) 0 0/100% 8px no-repeat,repeating-linear-gradient(#0000 0 24px,#ddd 24px 32px) 0 8px,repeating-linear-gradient(90deg,#fff 0 15px,#ddd 15px 20px)}
+.screen .blank{min-height:28px}.screen .title.blank,.screen .text.blank,.screen .note.blank,.screen .link.blank{min-height:12px;background:#ddd}
+.computer .screen{min-height:200px;border-radius:8px;padding:16px;font-size:12px}.computer .screen .title{font-size:16px}
+.computer .screen .button,.computer .screen .second{align-self:flex-start;padding:6px 14px}.computer .screen .keys{display:none}.computer .screen .picture{height:60px}
+.computer figure{max-width:290px}
 .leads{font-size:12px;line-height:1.4;text-align:center;border-top:1px solid #111;padding-top:8px;width:100%}
 section{display:none;margin-top:48px;border-top:3px solid #111;padding-top:18px}section.on{display:block}.back{float:right;font-size:13px}
 dl{display:grid;grid-template-columns:200px 1fr;margin:0}dt,dd{margin:0;padding:9px 0;border-top:1px solid #ddd}dt{color:#666}
@@ -46,9 +54,9 @@ main{padding:24px 16px 60px}h1{font-size:26px}
 .exp{display:block;grid-row:auto}.exp button{width:100%}button span{margin-bottom:8px}
 button:before{top:24px;left:-17px;height:0;width:16px;border-left:0;border-top:3px solid #111}
 .screens{flex-direction:row;align-items:flex-start;gap:30px;overflow-x:auto;padding:14px 0 18px}
-figure,.computer figure{flex:none;width:130px;margin:0}.screen{height:220px}.computer figure{width:200px}
-figure+figure:before{content:"→";top:100px;left:-30px;right:auto;width:30px}figure.other:before{top:102px}.computer figure+figure:before{top:66px}
-.leads{flex:none;width:110px;border:0;text-align:left;margin-top:80px}.computer .leads{margin-top:50px}
+figure{flex:none;width:200px;margin:0}.computer figure{width:260px}
+figure+figure:before{content:"→";top:175px;left:-30px;right:auto;width:30px}figure.other:before{top:177px}.computer figure+figure:before{top:90px}
+.leads{flex:none;width:110px;border:0;text-align:left;margin-top:160px}.computer .leads{margin-top:75px}
 dl{display:block}dt{padding-bottom:0}dd{border:0;padding-top:0}
 }
 </style>
@@ -58,9 +66,10 @@ dl{display:block}dt{padding-bottom:0}dd{border:0;padding-top:0}
 <h1>__TITLE__</h1>
 <p>__PROMISE__</p>
 <p><small>__STATUS__</small></p>
-<p class="how">Everything this product needs, in the order someone meets it. The blank screens show what's in each one, not how it will look. Pick an experience to read more. <b>Yellow</b> is where you choose to be the best.</p>
+<p class="how">Everything this product needs, in the order someone meets it. __NOTE__ Pick an experience to read more. <b>Yellow</b> is where you choose to be the best.</p>
 <div class="row-of">__ROW__</div>
 __PANELS__
+__CHANGED__
 <div class="open"><h2>Still open</h2><ul>__OPEN__</ul></div>
 </main>
 <script>

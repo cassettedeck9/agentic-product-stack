@@ -1,4 +1,4 @@
-# Product Foundations Skill — v2.8
+# Product Foundations Skill — v2.9
 
 One canonical, reusable **Product Foundations Skill** for discovering, researching, and refining durable product strategy. It preserves the V3 13-domain content standard and supports both new products and feature-level deltas.
 
@@ -11,6 +11,8 @@ One canonical, reusable **Product Foundations Skill** for discovering, researchi
 A strategy file, `foundations.md`, and a start page, `INDEX.md`: one short page with the strategy and the rules in force, which every builder's AI reads first.
 
 In `foundations.md`, page one is six answers: vision, customers, the problem, strategic choices, success and principles. Each one is a bet, marked proposed until you approve it. The detail behind them follows in the same file, in 13 sections that are all laid out the same way: in short, what we know, what we're betting, what it means for us and still open.
+
+For a product, you also get a first sketch: the whole product in simple black and white screens, drawn from the strategy alone. It's there to react to, and nobody has approved it. Core Experiences redraws it once you have a roadmap. The page needs that skill installed too. Without it, you get a table in the chat.
 
 ## One source of truth, multiple hosts
 
@@ -53,6 +55,7 @@ docs/product-wiki/
         ├── foundations.md
         ├── research/            strategies.md is the three you chose from
         ├── decisions.md
+        ├── first-sketch.md      a guess at the whole product, and the page made from it
         └── features/<feature>/foundations.md
 ```
 
@@ -71,7 +74,9 @@ Copy this whole folder to one of these places, then start a new session:
 - `<your-project>/.claude/skills/product-foundations/` to share it with one project
 - `<your-project>/.agents/skills/product-foundations/` for Codex
 
-Version: **2.8** · 2026-12-31
+Version: **2.9** · 2027-01-01
+
+Revision 2.9: draws a first sketch of the whole product from the strategy, so you can see it before you approve it.
 
 Revision 2.7: treats every answer as a bet you approve. The labels for how strong the evidence is are gone. Each bet says why you believe it and what would change your mind.
 

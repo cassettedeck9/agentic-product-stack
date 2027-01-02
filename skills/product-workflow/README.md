@@ -28,7 +28,7 @@ In Codex, ask it to use the Product Workflow skill.
 | Step | Skill | You end up with |
 | --- | --- | --- |
 | 1 | [Product Foundations](../product-foundations/README.md) | A rough vision |
-| 2 | [Competitive Review](../competitive-review/README.md) | What's out there, and **a strategy you approve** |
+| 2 | [Competitive Review](../competitive-review/README.md) | What's out there, **a strategy you approve**, and a first sketch of the product |
 | 3 | [Product Outcomes](../product-outcomes/README.md) | A roadmap of problems to solve |
 | 4 | [Inspiration Board](../inspiration-board/README.md) | Examples of what great looks like, for the problems that come first |
 | 5 | [Core Experiences](../core-experiences/README.md) | The whole product on one page, and what to design first |

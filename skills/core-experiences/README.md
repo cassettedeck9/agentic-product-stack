@@ -17,11 +17,12 @@ One page, with:
 
 - **Every experience,** from getting started to settings, in the order someone meets them.
 - **Where each one begins and ends,** and the roadmap problem it helps with.
-- **Blank placeholder screens** under each one, so you can see how someone moves through the product.
+- **Simple black and white screens** under each one, with the words written out, so you can read your way through the product.
+- **What changed since the first sketch,** if Product Foundations drew you one.
 - **The one to three you want to be the best at,** in yellow.
 - **A build order,** and the questions that are still open.
 
-It stays high up. There are no layouts, no wording and no step-by-step detail.
+It stays high up. The words are a first guess, and nobody's deciding the layout or the look yet.
 
 ## Who does what
 
@@ -44,6 +45,7 @@ The page is made by a small Python 3 script, with nothing to install. Without Py
 
 ## Works with
 
+- **Product Foundations** ends with a first sketch of the product. This skill redraws it once you know more.
 - **Product Outcomes** says which problems come first.
 - **Inspiration Board** comes before it, and shows what great looks like. Without a board, it still works.
 - **Story Mapping** works through one experience step by step, on its own page, linked from this one.
